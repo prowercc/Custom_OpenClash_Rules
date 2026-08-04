@@ -1,0 +1,21 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4Ab_Y5",
+    "number": 69,
+    "title": "更新",
+    "body": "1. 增加 Twitter (aka X) 相关策略组。\r\n2. 完善 Wiki。\r\n3. 增加 Telegram 频道和群组链接，欢迎加入。",
+    "bodyHTML": "<ol dir=\"auto\">\n<li>增加 Twitter (aka X) 相关策略组。</li>\n<li>完善 Wiki。</li>\n<li>增加 Telegram 频道和群组链接，欢迎加入。</li>\n</ol>",
+    "createdAt": "2024-10-18T14:33:17Z",
+    "updatedAt": "2024-10-18T16:10:58Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/69",
+    "author": {
+      "login": "Aethersailor"
+    },
+    "category": {
+      "name": "Announcements",
+      "slug": "announcements"
+    }
+  },
+  "comments": []
+}

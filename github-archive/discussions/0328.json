@@ -1,0 +1,34 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4AjI26",
+    "number": 328,
+    "title": "我想应用于clash party，可是转换完以后代理组的名字前面都有个小旗，我要自己再加覆写配置不知道怎么写了",
+    "body": "<img width=\"1102\" height=\"346\" alt=\"2aa0de87-da6f-4877-a2f0-ac2c6c900db1\" src=\"https://github.com/user-attachments/assets/301c556c-558a-4add-9618-8c7da2f55193\" />\r\n<img width=\"700\" height=\"90\" alt=\"8c5b2e72-9e49-4dbd-8f75-d3034dfc2e3f\" src=\"https://github.com/user-attachments/assets/2bca3cf8-0071-4956-949b-f2b412cdd3b7\" />\r\n如图，不论是直接复制过去，还是把图标删掉，都不行……请指教",
+    "bodyHTML": "<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://private-user-images.githubusercontent.com/22582846/522886396-301c556c-558a-4add-9618-8c7da2f55193.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMzEsIm5iZiI6MTc4NTg0NzgzMSwicGF0aCI6Ii8yMjU4Mjg0Ni81MjI4ODYzOTYtMzAxYzU1NmMtNTU4YS00YWRkLTk2MTgtOGM3ZGEyZjU1MTkzLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAzMVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTU1MDk4MzgxOWU4NDAyNWJlNzVlNGNhNGJmMDhhNTkxZTIyMjc2YTEyYjI2OTk2YjE4ZDBiNjgxZThhODQxMmQmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.A322TQa7wM2hrMgOAOuagcZDBof08N8Zd3JF4lHSmWQ\"><img width=\"1102\" height=\"346\" alt=\"2aa0de87-da6f-4877-a2f0-ac2c6c900db1\" src=\"https://private-user-images.githubusercontent.com/22582846/522886396-301c556c-558a-4add-9618-8c7da2f55193.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMzEsIm5iZiI6MTc4NTg0NzgzMSwicGF0aCI6Ii8yMjU4Mjg0Ni81MjI4ODYzOTYtMzAxYzU1NmMtNTU4YS00YWRkLTk2MTgtOGM3ZGEyZjU1MTkzLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAzMVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTU1MDk4MzgxOWU4NDAyNWJlNzVlNGNhNGJmMDhhNTkxZTIyMjc2YTEyYjI2OTk2YjE4ZDBiNjgxZThhODQxMmQmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.A322TQa7wM2hrMgOAOuagcZDBof08N8Zd3JF4lHSmWQ\" style=\"max-width: 100%; height: auto; max-height: 346px;; aspect-ratio: 1102 / 346; background-color: var(--bgColor-muted); border-radius: 6px\" class=\"js-gh-image-fallback\"></a>\n<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://private-user-images.githubusercontent.com/22582846/522886484-2bca3cf8-0071-4956-949b-f2b412cdd3b7.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMzEsIm5iZiI6MTc4NTg0NzgzMSwicGF0aCI6Ii8yMjU4Mjg0Ni81MjI4ODY0ODQtMmJjYTNjZjgtMDA3MS00OTU2LTk0OWItZjJiNDEyY2RkM2I3LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAzMVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWY5NWQ0MDg2YmMzNTY0MmVkMTJiNGIzOWQ4OTEzYTMyMTdhMWYxODEzYTg4ZTcwNjY2ODNlZDJlZjM2Yzc4ZmEmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.Lkug36mXNdiQM_EB_EAMUsGLvAPPNfHmVjFOS1nfW3s\"><img width=\"700\" height=\"90\" alt=\"8c5b2e72-9e49-4dbd-8f75-d3034dfc2e3f\" src=\"https://private-user-images.githubusercontent.com/22582846/522886484-2bca3cf8-0071-4956-949b-f2b412cdd3b7.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMzEsIm5iZiI6MTc4NTg0NzgzMSwicGF0aCI6Ii8yMjU4Mjg0Ni81MjI4ODY0ODQtMmJjYTNjZjgtMDA3MS00OTU2LTk0OWItZjJiNDEyY2RkM2I3LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAzMVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWY5NWQ0MDg2YmMzNTY0MmVkMTJiNGIzOWQ4OTEzYTMyMTdhMWYxODEzYTg4ZTcwNjY2ODNlZDJlZjM2Yzc4ZmEmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.Lkug36mXNdiQM_EB_EAMUsGLvAPPNfHmVjFOS1nfW3s\" style=\"max-width: 100%; height: auto; max-height: 90px;; aspect-ratio: 700 / 90; background-color: var(--bgColor-muted); border-radius: 6px\" class=\"js-gh-image-fallback\"></a>\n如图，不论是直接复制过去，还是把图标删掉，都不行……请指教",
+    "createdAt": "2025-12-05T10:14:06Z",
+    "updatedAt": "2025-12-09T16:42:28Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/328",
+    "author": {
+      "login": "gungnirayu"
+    },
+    "category": {
+      "name": "Q&A",
+      "slug": "q-a"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4A6BjQ",
+      "body": "说明配置里没有 🇺🇸 美国节点 这个节点组",
+      "bodyHTML": "<p dir=\"auto\">说明配置里没有 🇺🇸 美国节点 这个节点组</p>",
+      "createdAt": "2025-12-09T16:42:28Z",
+      "updatedAt": "2025-12-09T16:42:28Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Aethersailor"
+      },
+      "replies": []
+    }
+  ]
+}

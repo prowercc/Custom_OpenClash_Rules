@@ -1,0 +1,34 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4AjZKi",
+    "number": 332,
+    "title": "关于插件设置中黑白名单问题",
+    "body": "目前再插件设置中启用了防火墙转发 然后设置了白名单匹配设置了IP匹配 但是查看日志会发现会有未在白名单内的ip进入核心匹配规则 但是实际表现确实是连不上外网，但是会出现比如白名单之外的设备 打开游戏的时候有一些游戏的连接会进入核心导致游戏连接失败等问题，所有设置均已保存和应用也清理过dns缓存，白名单以内的设备访问路径均正常   这个白名单是使用姿势不对吗还是什么原因\r\n\r\n> [2025-12-19 20:41:00][INFO] [TCP] 122.234.164.237:33884 --> appv2.nloli.xyz:443 match Match using 🐟 漏网之鱼[D01 香港边缘1]\r\n> \r\n> [2025-12-19 20:41:00][INFO] [TCP] 192.168.50.10:11073 --> capi2-lv-eu.huntshowdown.com:61088 match RuleSet(Custom_Port_Direct) using 🔀 非标端口[DIRECT]\r\n> [2025-12-19 20:41:00][INFO] [TCP] 122.234.164.237:33886 --> appv2.nloli.xyz:443 match Match using 🐟 漏网之鱼[D01 香港边缘1]\r\n> [2025-12-19 20:41:00][INFO] [TCP] 122.234.164.237:50276 --> www.youtube.com:443 match GeoSite(youtube) using 📹 YouTube[D33 新加坡]\r\n> [2025-12-19 20:41:00][INFO] [TCP] 122.234.164.237:45974 --> github.com:443 match GeoSite(github) using 🚀 GitHub[D01 香港边缘1]\r\n> [2025-12-19 19:52:50][INFO] [TCP] 192.168.50.10:12987 --> api.ttt.sh:443 match Match using 🐟 漏网之鱼[D01 香港边缘1]\r\n> [2025-12-19 19:52:50][INFO] [TCP] 192.168.50.10:12396 --> api.ipify.org:443 match RuleSet(Custom_Proxy_Domain) using 🚀 手动选择[D01 香港边缘1]\r\n> [2025-12-19 19:52:51][INFO] [TCP] 192.168.50.10:12977 --> api.ttt.sh:443 match Match using 🐟 漏网之鱼[D01 香港边缘1]\r\n> [2025-12-19 19:52:54][INFO] [TCP] 122.234.164.237:45902 --> appv2.nloli.xyz:443 match Match using 🐟 漏网之鱼[D01 香港边缘1]\r\n> \r\n<img width=\"619\" height=\"282\" alt=\"image\" src=\"https://github.com/user-attachments/assets/14e0fc31-9e1c-4d34-951b-e50aefd092d6\" />\r\n",
+    "bodyHTML": "<p dir=\"auto\">目前再插件设置中启用了防火墙转发 然后设置了白名单匹配设置了IP匹配 但是查看日志会发现会有未在白名单内的ip进入核心匹配规则 但是实际表现确实是连不上外网，但是会出现比如白名单之外的设备 打开游戏的时候有一些游戏的连接会进入核心导致游戏连接失败等问题，所有设置均已保存和应用也清理过dns缓存，白名单以内的设备访问路径均正常   这个白名单是使用姿势不对吗还是什么原因</p>\n<blockquote>\n<p dir=\"auto\">[2025-12-19 20:41:00][INFO] [TCP] 122.234.164.237:33884 --&gt; appv2.nloli.xyz:443 match Match using 🐟 漏网之鱼[D01 香港边缘1]</p>\n<p dir=\"auto\">[2025-12-19 20:41:00][INFO] [TCP] 192.168.50.10:11073 --&gt; capi2-lv-eu.huntshowdown.com:61088 match RuleSet(Custom_Port_Direct) using 🔀 非标端口[DIRECT]<br>\n[2025-12-19 20:41:00][INFO] [TCP] 122.234.164.237:33886 --&gt; appv2.nloli.xyz:443 match Match using 🐟 漏网之鱼[D01 香港边缘1]<br>\n[2025-12-19 20:41:00][INFO] [TCP] 122.234.164.237:50276 --&gt; <a href=\"http://www.youtube.com:443\" rel=\"nofollow\">www.youtube.com:443</a> match GeoSite(youtube) using 📹 YouTube[D33 新加坡]<br>\n[2025-12-19 20:41:00][INFO] [TCP] 122.234.164.237:45974 --&gt; github.com:443 match GeoSite(github) using 🚀 GitHub[D01 香港边缘1]<br>\n[2025-12-19 19:52:50][INFO] [TCP] 192.168.50.10:12987 --&gt; api.ttt.sh:443 match Match using 🐟 漏网之鱼[D01 香港边缘1]<br>\n[2025-12-19 19:52:50][INFO] [TCP] 192.168.50.10:12396 --&gt; api.ipify.org:443 match RuleSet(Custom_Proxy_Domain) using 🚀 手动选择[D01 香港边缘1]<br>\n[2025-12-19 19:52:51][INFO] [TCP] 192.168.50.10:12977 --&gt; api.ttt.sh:443 match Match using 🐟 漏网之鱼[D01 香港边缘1]<br>\n[2025-12-19 19:52:54][INFO] [TCP] 122.234.164.237:45902 --&gt; appv2.nloli.xyz:443 match Match using 🐟 漏网之鱼[D01 香港边缘1]</p>\n</blockquote>\n<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://private-user-images.githubusercontent.com/35282465/529893818-14e0fc31-9e1c-4d34-951b-e50aefd092d6.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMzEsIm5iZiI6MTc4NTg0NzgzMSwicGF0aCI6Ii8zNTI4MjQ2NS81Mjk4OTM4MTgtMTRlMGZjMzEtOWUxYy00ZDM0LTk1MWItZTUwYWVmZDA5MmQ2LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAzMVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWE2MGFmY2Y0M2VjYjdmODkwMmNmZjFkZThhZmIxZmEwYzVlZTRlNDE0ZjY2YmY3MDc5N2Y4MjYxZjk2ZWUzZmUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.RMd4EP9HuhHaX-NYftqgbLyOvgx22BTFpTC5q9BpaNU\"><img width=\"619\" height=\"282\" alt=\"image\" src=\"https://private-user-images.githubusercontent.com/35282465/529893818-14e0fc31-9e1c-4d34-951b-e50aefd092d6.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMzEsIm5iZiI6MTc4NTg0NzgzMSwicGF0aCI6Ii8zNTI4MjQ2NS81Mjk4OTM4MTgtMTRlMGZjMzEtOWUxYy00ZDM0LTk1MWItZTUwYWVmZDA5MmQ2LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAzMVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWE2MGFmY2Y0M2VjYjdmODkwMmNmZjFkZThhZmIxZmEwYzVlZTRlNDE0ZjY2YmY3MDc5N2Y4MjYxZjk2ZWUzZmUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.RMd4EP9HuhHaX-NYftqgbLyOvgx22BTFpTC5q9BpaNU\" style=\"max-width: 100%; height: auto; max-height: 282px;; aspect-ratio: 619 / 282; background-color: var(--bgColor-muted); border-radius: 6px\" class=\"js-gh-image-fallback\"></a>",
+    "createdAt": "2025-12-24T05:36:03Z",
+    "updatedAt": "2025-12-24T05:44:55Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/332",
+    "author": {
+      "login": "Lafatalite"
+    },
+    "category": {
+      "name": "Q&A",
+      "slug": "q-a"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4A6fQ0",
+      "body": "补充一下 开启了IPV6  Fake ip模式 使用的是IP地址匹配 没有设置mac地址匹配 ",
+      "bodyHTML": "<p dir=\"auto\">补充一下 开启了IPV6  Fake ip模式 使用的是IP地址匹配 没有设置mac地址匹配</p>",
+      "createdAt": "2025-12-24T05:44:55Z",
+      "updatedAt": "2025-12-24T05:44:55Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Lafatalite"
+      },
+      "replies": []
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4AiGwO",
+    "number": 306,
+    "title": "ipv6分配长度的设置问题",
+    "body": "<img width=\"2282\" height=\"1551\" alt=\"image\" src=\"https://github.com/user-attachments/assets/42e0f2be-5260-4666-a783-0a7df63a14ee\" />\r\n感谢作者大大的教程，我已经根据文档，拥有了一个较为稳定的环境。\r\n在本讨论中，我仅提到一个我在设置过程中遇到的问题（或许是我环境导致的个别现象），希望可以给其他朋友带来提示。\r\n\r\n这里提到“可根据拨号获取的IPv6-PD后缀长度设置”，我获取的PD后缀是60，但是我在设置的时候，如果设置为60，下游设备的IPV6会一直无法正常工作，一旦将分配长度设置为64，所有设备的IPV6即可正常。\r\n该现象我在两次设置过程中均有出现。\r\n\r\n我使用的是成都电信宽带，使用PVE安装ImmortalWrt最新版本，使用ImmortalWrt进行拨号",
+    "bodyHTML": "<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://private-user-images.githubusercontent.com/111053672/493272293-42e0f2be-5260-4666-a783-0a7df63a14ee.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMzEsIm5iZiI6MTc4NTg0NzgzMSwicGF0aCI6Ii8xMTEwNTM2NzIvNDkzMjcyMjkzLTQyZTBmMmJlLTUyNjAtNDY2Ni1hNzgzLTBhN2RmNjNhMTRlZS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwODA0JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDgwNFQxMjUwMzFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jZGIxZTk4NGY5ZmJlMTY4NWQ0OWEwYjJiMDNlZTJlZDJkMWFiODhjODE0ZDFlZjJmNjdkOTFmZjZhMmE4ZWJlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.6AQsn3SYVZmH9Ly9JMymA4fCvALweoGALeB49Wtuc0k\"><img width=\"2000\" height=\"1359\" alt=\"image\" src=\"https://private-user-images.githubusercontent.com/111053672/493272293-42e0f2be-5260-4666-a783-0a7df63a14ee.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMzEsIm5iZiI6MTc4NTg0NzgzMSwicGF0aCI6Ii8xMTEwNTM2NzIvNDkzMjcyMjkzLTQyZTBmMmJlLTUyNjAtNDY2Ni1hNzgzLTBhN2RmNjNhMTRlZS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwODA0JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDgwNFQxMjUwMzFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jZGIxZTk4NGY5ZmJlMTY4NWQ0OWEwYjJiMDNlZTJlZDJkMWFiODhjODE0ZDFlZjJmNjdkOTFmZjZhMmE4ZWJlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.6AQsn3SYVZmH9Ly9JMymA4fCvALweoGALeB49Wtuc0k\" style=\"max-width: 100%; height: auto; max-height: 1359px;; aspect-ratio: 2000 / 1359; background-color: var(--bgColor-muted); border-radius: 6px\" class=\"js-gh-image-fallback\"></a>\n感谢作者大大的教程，我已经根据文档，拥有了一个较为稳定的环境。\n在本讨论中，我仅提到一个我在设置过程中遇到的问题（或许是我环境导致的个别现象），希望可以给其他朋友带来提示。\n<p dir=\"auto\">这里提到“可根据拨号获取的IPv6-PD后缀长度设置”，我获取的PD后缀是60，但是我在设置的时候，如果设置为60，下游设备的IPV6会一直无法正常工作，一旦将分配长度设置为64，所有设备的IPV6即可正常。<br>\n该现象我在两次设置过程中均有出现。</p>\n<p dir=\"auto\">我使用的是成都电信宽带，使用PVE安装ImmortalWrt最新版本，使用ImmortalWrt进行拨号</p>",
+    "createdAt": "2025-09-24T10:06:23Z",
+    "updatedAt": "2025-09-24T10:06:24Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/306",
+    "author": {
+      "login": "hoobnn"
+    },
+    "category": {
+      "name": "General",
+      "slug": "general"
+    }
+  },
+  "comments": []
+}

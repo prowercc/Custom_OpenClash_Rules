@@ -1,0 +1,21 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4AjdpX",
+    "number": 340,
+    "title": "[Feature Request] 建议在节点选择列表中将首项设为“♻️ 自动选择”",
+    "body": "功能建议 / Suggestion\r\n\r\n将 ♻️ 自动选择 (URL-Test) 调整为列表的第一项。\r\n\r\n理由 / Reason\r\n目前首次载入配置时，节点组默认会选中列表中的第一个节点（通常是某个具体的静态节点）。\r\n\r\n如果能将 ♻️ 自动选择 放在第一位，用户在首次使用时就会默认处于自动测速模式，无需手动切换为♻️ 自动选择。",
+    "bodyHTML": "<p dir=\"auto\">功能建议 / Suggestion</p>\n<p dir=\"auto\">将 ♻️ 自动选择 (URL-Test) 调整为列表的第一项。</p>\n<p dir=\"auto\">理由 / Reason<br>\n目前首次载入配置时，节点组默认会选中列表中的第一个节点（通常是某个具体的静态节点）。</p>\n<p dir=\"auto\">如果能将 ♻️ 自动选择 放在第一位，用户在首次使用时就会默认处于自动测速模式，无需手动切换为♻️ 自动选择。</p>",
+    "createdAt": "2025-12-31T05:54:33Z",
+    "updatedAt": "2026-01-04T01:28:39Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/340",
+    "author": {
+      "login": "B-22"
+    },
+    "category": {
+      "name": "Ideas",
+      "slug": "ideas"
+    }
+  },
+  "comments": []
+}

@@ -1,0 +1,46 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4Af7J2",
+    "number": 236,
+    "title": "请问如何手动设置网站直连",
+    "body": "你好，打算用openspeedtest测内网速度，但是从日志里看一直走的是漏网之鱼。我在覆写设置-规则设置里添加了自定义规则：\r\n- DOMAIN-SUFFIX,openspeedtest.com,DIRECT 但应用完了还是不行，请问如何解决？",
+    "bodyHTML": "<p dir=\"auto\">你好，打算用openspeedtest测内网速度，但是从日志里看一直走的是漏网之鱼。我在覆写设置-规则设置里添加了自定义规则：</p>\n<ul dir=\"auto\">\n<li>DOMAIN-SUFFIX,openspeedtest.com,DIRECT 但应用完了还是不行，请问如何解决？</li>\n</ul>",
+    "createdAt": "2025-05-24T17:15:19Z",
+    "updatedAt": "2025-05-25T04:14:42Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/236",
+    "author": {
+      "login": "RXrelax"
+    },
+    "category": {
+      "name": "Q&A",
+      "slug": "q-a"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4AylFG",
+      "body": "openspeedtest.com 的测试页面除了会连接 openspeedtest.com，还会连接 open.cachefly.net，后者应该是一个 CDN 服务，理论上你应当将 open.cachefly.net 也设置为直连，我测试了下它似乎不能走节点进行访问\r\n但是， open.cachefly.net 同时也是被 GFW 封锁的，它也不能直连访问",
+      "bodyHTML": "<p dir=\"auto\">openspeedtest.com 的测试页面除了会连接 openspeedtest.com，还会连接 open.cachefly.net，后者应该是一个 CDN 服务，理论上你应当将 open.cachefly.net 也设置为直连，我测试了下它似乎不能走节点进行访问<br>\n但是， open.cachefly.net 同时也是被 GFW 封锁的，它也不能直连访问</p>",
+      "createdAt": "2025-05-24T19:39:12Z",
+      "updatedAt": "2025-05-24T19:39:12Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Aethersailor"
+      },
+      "replies": []
+    },
+    {
+      "id": "DC_kwDOLAxyNs4Ayljf",
+      "body": "明白了，感谢！",
+      "bodyHTML": "<p dir=\"auto\">明白了，感谢！</p>",
+      "createdAt": "2025-05-25T04:14:38Z",
+      "updatedAt": "2025-05-25T04:14:39Z",
+      "isAnswer": false,
+      "author": {
+        "login": "RXrelax"
+      },
+      "replies": []
+    }
+  ]
+}

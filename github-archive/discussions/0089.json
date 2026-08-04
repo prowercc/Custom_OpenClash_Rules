@@ -1,0 +1,21 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4Acon_",
+    "number": 89,
+    "title": "更新模板",
+    "body": "2024年11月18日更新：\r\n1. 增加“AI服务”策略组，包含 Claude 和 Gemini 相关域名，默认香港节点。",
+    "bodyHTML": "<p dir=\"auto\">2024年11月18日更新：</p>\n<ol dir=\"auto\">\n<li>增加“AI服务”策略组，包含 Claude 和 Gemini 相关域名，默认香港节点。</li>\n</ol>",
+    "createdAt": "2024-11-18T13:46:57Z",
+    "updatedAt": "2024-11-18T13:46:57Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/89",
+    "author": {
+      "login": "Aethersailor"
+    },
+    "category": {
+      "name": "Announcements",
+      "slug": "announcements"
+    }
+  },
+  "comments": []
+}

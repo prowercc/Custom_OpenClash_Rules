@@ -1,0 +1,2328 @@
+{
+  "issue": {
+    "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/216",
+    "repository_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules",
+    "labels_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/216/labels{/name}",
+    "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/216/comments",
+    "events_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/216/events",
+    "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/pull/216",
+    "id": 3018848970,
+    "node_id": "PR_kwDOLAxyNs6T2c9P",
+    "number": 216,
+    "title": "点错了 close",
+    "user": {
+      "login": "WilliamLuuu",
+      "id": 49269990,
+      "node_id": "MDQ6VXNlcjQ5MjY5OTkw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/49269990?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/WilliamLuuu",
+      "html_url": "https://github.com/WilliamLuuu",
+      "followers_url": "https://api.github.com/users/WilliamLuuu/followers",
+      "following_url": "https://api.github.com/users/WilliamLuuu/following{/other_user}",
+      "gists_url": "https://api.github.com/users/WilliamLuuu/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/WilliamLuuu/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/WilliamLuuu/subscriptions",
+      "organizations_url": "https://api.github.com/users/WilliamLuuu/orgs",
+      "repos_url": "https://api.github.com/users/WilliamLuuu/repos",
+      "events_url": "https://api.github.com/users/WilliamLuuu/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/WilliamLuuu/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "labels": [],
+    "state": "closed",
+    "locked": false,
+    "assignees": [],
+    "milestone": null,
+    "comments": 1,
+    "created_at": "2025-04-25T02:41:37Z",
+    "updated_at": "2025-04-25T02:44:27Z",
+    "closed_at": "2025-04-25T02:42:21Z",
+    "assignee": null,
+    "author_association": "NONE",
+    "active_lock_reason": null,
+    "draft": false,
+    "pull_request": {
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/216",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/pull/216",
+      "diff_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/pull/216.diff",
+      "patch_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/pull/216.patch",
+      "merged_at": null
+    },
+    "body": "合并上游代码",
+    "closed_by": {
+      "login": "WilliamLuuu",
+      "id": 49269990,
+      "node_id": "MDQ6VXNlcjQ5MjY5OTkw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/49269990?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/WilliamLuuu",
+      "html_url": "https://github.com/WilliamLuuu",
+      "followers_url": "https://api.github.com/users/WilliamLuuu/followers",
+      "following_url": "https://api.github.com/users/WilliamLuuu/following{/other_user}",
+      "gists_url": "https://api.github.com/users/WilliamLuuu/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/WilliamLuuu/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/WilliamLuuu/subscriptions",
+      "organizations_url": "https://api.github.com/users/WilliamLuuu/orgs",
+      "repos_url": "https://api.github.com/users/WilliamLuuu/repos",
+      "events_url": "https://api.github.com/users/WilliamLuuu/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/WilliamLuuu/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "reactions": {
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/216/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "timeline_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/216/timeline",
+    "performed_via_github_app": null,
+    "state_reason": null
+  },
+  "comments": [
+    {
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/comments/2829252774",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/pull/216#issuecomment-2829252774",
+      "issue_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/216",
+      "id": 2829252774,
+      "node_id": "IC_kwDOLAxyNs6oovim",
+      "user": {
+        "login": "WilliamLuuu",
+        "id": 49269990,
+        "node_id": "MDQ6VXNlcjQ5MjY5OTkw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49269990?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/WilliamLuuu",
+        "html_url": "https://github.com/WilliamLuuu",
+        "followers_url": "https://api.github.com/users/WilliamLuuu/followers",
+        "following_url": "https://api.github.com/users/WilliamLuuu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/WilliamLuuu/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/WilliamLuuu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/WilliamLuuu/subscriptions",
+        "organizations_url": "https://api.github.com/users/WilliamLuuu/orgs",
+        "repos_url": "https://api.github.com/users/WilliamLuuu/repos",
+        "events_url": "https://api.github.com/users/WilliamLuuu/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/WilliamLuuu/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2025-04-25T02:42:32Z",
+      "updated_at": "2025-04-25T02:42:32Z",
+      "body": "sry点错了",
+      "author_association": "NONE",
+      "reactions": {
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/comments/2829252774/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    }
+  ],
+  "pull": {
+    "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/216",
+    "id": 2480525135,
+    "node_id": "PR_kwDOLAxyNs6T2c9P",
+    "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/pull/216",
+    "diff_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/pull/216.diff",
+    "patch_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/pull/216.patch",
+    "issue_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/216",
+    "number": 216,
+    "state": "closed",
+    "locked": false,
+    "title": "点错了 close",
+    "user": {
+      "login": "WilliamLuuu",
+      "id": 49269990,
+      "node_id": "MDQ6VXNlcjQ5MjY5OTkw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/49269990?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/WilliamLuuu",
+      "html_url": "https://github.com/WilliamLuuu",
+      "followers_url": "https://api.github.com/users/WilliamLuuu/followers",
+      "following_url": "https://api.github.com/users/WilliamLuuu/following{/other_user}",
+      "gists_url": "https://api.github.com/users/WilliamLuuu/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/WilliamLuuu/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/WilliamLuuu/subscriptions",
+      "organizations_url": "https://api.github.com/users/WilliamLuuu/orgs",
+      "repos_url": "https://api.github.com/users/WilliamLuuu/repos",
+      "events_url": "https://api.github.com/users/WilliamLuuu/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/WilliamLuuu/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "body": "合并上游代码",
+    "created_at": "2025-04-25T02:41:37Z",
+    "updated_at": "2025-04-25T02:44:27Z",
+    "closed_at": "2025-04-25T02:42:21Z",
+    "merged_at": null,
+    "merge_commit_sha": null,
+    "assignees": [],
+    "requested_reviewers": [],
+    "requested_teams": [],
+    "labels": [],
+    "milestone": null,
+    "draft": false,
+    "commits_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/216/commits",
+    "review_comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/216/comments",
+    "review_comment_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/comments{/number}",
+    "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/216/comments",
+    "statuses_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/statuses/6a80990a9e79af82d7334fa47e544d18a6b0eb23",
+    "head": {
+      "label": "WilliamLuuu:main",
+      "ref": "main",
+      "sha": "6a80990a9e79af82d7334fa47e544d18a6b0eb23",
+      "user": {
+        "login": "WilliamLuuu",
+        "id": 49269990,
+        "node_id": "MDQ6VXNlcjQ5MjY5OTkw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49269990?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/WilliamLuuu",
+        "html_url": "https://github.com/WilliamLuuu",
+        "followers_url": "https://api.github.com/users/WilliamLuuu/followers",
+        "following_url": "https://api.github.com/users/WilliamLuuu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/WilliamLuuu/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/WilliamLuuu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/WilliamLuuu/subscriptions",
+        "organizations_url": "https://api.github.com/users/WilliamLuuu/orgs",
+        "repos_url": "https://api.github.com/users/WilliamLuuu/repos",
+        "events_url": "https://api.github.com/users/WilliamLuuu/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/WilliamLuuu/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "repo": {
+        "id": 899657965,
+        "node_id": "R_kgDONZ-w7Q",
+        "name": "Custom_OpenClash_Rules",
+        "full_name": "WilliamLuuu/Custom_OpenClash_Rules",
+        "private": false,
+        "owner": {
+          "login": "WilliamLuuu",
+          "id": 49269990,
+          "node_id": "MDQ6VXNlcjQ5MjY5OTkw",
+          "avatar_url": "https://avatars.githubusercontent.com/u/49269990?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/WilliamLuuu",
+          "html_url": "https://github.com/WilliamLuuu",
+          "followers_url": "https://api.github.com/users/WilliamLuuu/followers",
+          "following_url": "https://api.github.com/users/WilliamLuuu/following{/other_user}",
+          "gists_url": "https://api.github.com/users/WilliamLuuu/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/WilliamLuuu/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/WilliamLuuu/subscriptions",
+          "organizations_url": "https://api.github.com/users/WilliamLuuu/orgs",
+          "repos_url": "https://api.github.com/users/WilliamLuuu/repos",
+          "events_url": "https://api.github.com/users/WilliamLuuu/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/WilliamLuuu/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/WilliamLuuu/Custom_OpenClash_Rules",
+        "description": "OpenClash 订阅转换模板&保姆级 OpenClash 设置教程",
+        "fork": true,
+        "url": "https://api.github.com/repos/WilliamLuuu/Custom_OpenClash_Rules",
+        "forks_url": "https://api.github.com/repos/WilliamLuuu/Custom_OpenClash_Rules/forks",
+        "keys_url": "https://api.github.com/repos/WilliamLuuu/Custom_OpenClash_Rules/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/WilliamLuuu/Custom_OpenClash_Rules/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/WilliamLuuu/Custom_OpenClash_Rules/teams",
+        "hooks_url": "https://api.github.com/repos/WilliamLuuu/Custom_OpenClash_Rules/hooks",
+        "issue_events_url": "https://api.github.com/repos/WilliamLuuu/Custom_OpenClash_Rules/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/WilliamLuuu/Custom_OpenClash_Rules/events",
+        "assignees_url": "https://api.github.com/repos/WilliamLuuu/Custom_OpenClash_Rules/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/WilliamLuuu/Custom_OpenClash_Rules/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/WilliamLuuu/Custom_OpenClash_Rules/tags",
+        "blobs_url": "https://api.github.com/repos/WilliamLuuu/Custom_OpenClash_Rules/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/WilliamLuuu/Custom_OpenClash_Rules/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/WilliamLuuu/Custom_OpenClash_Rules/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/WilliamLuuu/Custom_OpenClash_Rules/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/WilliamLuuu/Custom_OpenClash_Rules/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/WilliamLuuu/Custom_OpenClash_Rules/languages",
+        "stargazers_url": "https://api.github.com/repos/WilliamLuuu/Custom_OpenClash_Rules/stargazers",
+        "contributors_url": "https://api.github.com/repos/WilliamLuuu/Custom_OpenClash_Rules/contributors",
+        "subscribers_url": "https://api.github.com/repos/WilliamLuuu/Custom_OpenClash_Rules/subscribers",
+        "subscription_url": "https://api.github.com/repos/WilliamLuuu/Custom_OpenClash_Rules/subscription",
+        "commits_url": "https://api.github.com/repos/WilliamLuuu/Custom_OpenClash_Rules/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/WilliamLuuu/Custom_OpenClash_Rules/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/WilliamLuuu/Custom_OpenClash_Rules/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/WilliamLuuu/Custom_OpenClash_Rules/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/WilliamLuuu/Custom_OpenClash_Rules/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/WilliamLuuu/Custom_OpenClash_Rules/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/WilliamLuuu/Custom_OpenClash_Rules/merges",
+        "archive_url": "https://api.github.com/repos/WilliamLuuu/Custom_OpenClash_Rules/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/WilliamLuuu/Custom_OpenClash_Rules/downloads",
+        "issues_url": "https://api.github.com/repos/WilliamLuuu/Custom_OpenClash_Rules/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/WilliamLuuu/Custom_OpenClash_Rules/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/WilliamLuuu/Custom_OpenClash_Rules/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/WilliamLuuu/Custom_OpenClash_Rules/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/WilliamLuuu/Custom_OpenClash_Rules/labels{/name}",
+        "releases_url": "https://api.github.com/repos/WilliamLuuu/Custom_OpenClash_Rules/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/WilliamLuuu/Custom_OpenClash_Rules/deployments",
+        "created_at": "2024-12-06T18:17:32Z",
+        "updated_at": "2026-07-21T08:10:27Z",
+        "pushed_at": "2026-07-21T08:09:41Z",
+        "git_url": "git://github.com/WilliamLuuu/Custom_OpenClash_Rules.git",
+        "ssh_url": "git@github.com:WilliamLuuu/Custom_OpenClash_Rules.git",
+        "clone_url": "https://github.com/WilliamLuuu/Custom_OpenClash_Rules.git",
+        "svn_url": "https://github.com/WilliamLuuu/Custom_OpenClash_Rules",
+        "homepage": "https://t.me/custom_openclash_rules",
+        "size": 9062,
+        "stargazers_count": 0,
+        "watchers_count": 0,
+        "language": "Shell",
+        "has_issues": false,
+        "has_projects": true,
+        "has_downloads": false,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 0,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": {
+          "key": "cc-by-sa-4.0",
+          "name": "Creative Commons Attribution Share Alike 4.0 International",
+          "spdx_id": "CC-BY-SA-4.0",
+          "url": "https://api.github.com/licenses/cc-by-sa-4.0",
+          "node_id": "MDc6TGljZW5zZTI2"
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 0,
+        "open_issues": 0,
+        "watchers": 0,
+        "default_branch": "main"
+      }
+    },
+    "base": {
+      "label": "Aethersailor:main",
+      "ref": "main",
+      "sha": "26b6aa230c089b0bacae982a8364cd5968af1e2a",
+      "user": {
+        "login": "Aethersailor",
+        "id": 22260104,
+        "node_id": "MDQ6VXNlcjIyMjYwMTA0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/22260104?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aethersailor",
+        "html_url": "https://github.com/Aethersailor",
+        "followers_url": "https://api.github.com/users/Aethersailor/followers",
+        "following_url": "https://api.github.com/users/Aethersailor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Aethersailor/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/Aethersailor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Aethersailor/subscriptions",
+        "organizations_url": "https://api.github.com/users/Aethersailor/orgs",
+        "repos_url": "https://api.github.com/users/Aethersailor/repos",
+        "events_url": "https://api.github.com/users/Aethersailor/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/Aethersailor/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "repo": {
+        "id": 739013174,
+        "node_id": "R_kgDOLAxyNg",
+        "name": "Custom_OpenClash_Rules",
+        "full_name": "Aethersailor/Custom_OpenClash_Rules",
+        "private": false,
+        "owner": {
+          "login": "Aethersailor",
+          "id": 22260104,
+          "node_id": "MDQ6VXNlcjIyMjYwMTA0",
+          "avatar_url": "https://avatars.githubusercontent.com/u/22260104?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Aethersailor",
+          "html_url": "https://github.com/Aethersailor",
+          "followers_url": "https://api.github.com/users/Aethersailor/followers",
+          "following_url": "https://api.github.com/users/Aethersailor/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Aethersailor/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Aethersailor/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Aethersailor/subscriptions",
+          "organizations_url": "https://api.github.com/users/Aethersailor/orgs",
+          "repos_url": "https://api.github.com/users/Aethersailor/repos",
+          "events_url": "https://api.github.com/users/Aethersailor/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Aethersailor/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules",
+        "description": "面向 OpenClash 用户的综合配置与扩展资源库，提供图文设置方案、订阅转换模板、YAML 配置示例与远程 YAML 部署方式，收录直连、代理、Steam CDN、加密 DNS 及游戏等规则碎片，并配套 OpenClash 安装、更新与架构检测脚本、覆写模块资源，以及 IPv6 配置方案和故障排除文档。",
+        "fork": false,
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules",
+        "forks_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/forks",
+        "keys_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/teams",
+        "hooks_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/hooks",
+        "issue_events_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/events",
+        "assignees_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/tags",
+        "blobs_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/languages",
+        "stargazers_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/stargazers",
+        "contributors_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/contributors",
+        "subscribers_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/subscribers",
+        "subscription_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/subscription",
+        "commits_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/merges",
+        "archive_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/downloads",
+        "issues_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/labels{/name}",
+        "releases_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/deployments",
+        "created_at": "2024-01-04T15:15:35Z",
+        "updated_at": "2026-08-04T12:03:54Z",
+        "pushed_at": "2026-08-04T05:09:36Z",
+        "git_url": "git://github.com/Aethersailor/Custom_OpenClash_Rules.git",
+        "ssh_url": "git@github.com:Aethersailor/Custom_OpenClash_Rules.git",
+        "clone_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules.git",
+        "svn_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules",
+        "homepage": "",
+        "size": 11976,
+        "stargazers_count": 6252,
+        "watchers_count": 6252,
+        "language": "Shell",
+        "has_issues": true,
+        "has_projects": false,
+        "has_downloads": false,
+        "has_wiki": true,
+        "has_pages": true,
+        "has_discussions": true,
+        "forks_count": 1347,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": {
+          "key": "cc-by-sa-4.0",
+          "name": "Creative Commons Attribution Share Alike 4.0 International",
+          "spdx_id": "CC-BY-SA-4.0",
+          "url": "https://api.github.com/licenses/cc-by-sa-4.0",
+          "node_id": "MDc6TGljZW5zZTI2"
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "clash",
+          "clash-meta",
+          "gfwlist",
+          "openclash",
+          "openwrt",
+          "ruleset",
+          "vless"
+        ],
+        "visibility": "public",
+        "forks": 1347,
+        "open_issues": 0,
+        "watchers": 6252,
+        "default_branch": "main"
+      }
+    },
+    "_links": {
+      "self": {
+        "href": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/216"
+      },
+      "html": {
+        "href": "https://github.com/Aethersailor/Custom_OpenClash_Rules/pull/216"
+      },
+      "issue": {
+        "href": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/216"
+      },
+      "comments": {
+        "href": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/216/comments"
+      },
+      "review_comments": {
+        "href": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/216/comments"
+      },
+      "review_comment": {
+        "href": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/comments{/number}"
+      },
+      "commits": {
+        "href": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/216/commits"
+      },
+      "statuses": {
+        "href": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/statuses/6a80990a9e79af82d7334fa47e544d18a6b0eb23"
+      }
+    },
+    "author_association": "NONE",
+    "auto_merge": null,
+    "assignee": null,
+    "active_lock_reason": null,
+    "merged": false,
+    "mergeable": false,
+    "rebaseable": false,
+    "mergeable_state": "dirty",
+    "merged_by": null,
+    "comments": 1,
+    "review_comments": 0,
+    "maintainer_can_modify": false,
+    "commits": 20,
+    "additions": 205,
+    "deletions": 6,
+    "changed_files": 13
+  },
+  "reviews": [],
+  "review_comments": [],
+  "commits": [
+    {
+      "sha": "60e6ba40889f53f754f48293f423d5b7306cb4dc",
+      "node_id": "C_kwDONZ-w7doAKDYwZTZiYTQwODg5ZjUzZjc1NGY0ODI5M2Y0MjNkNWI3MzA2Y2I0ZGM",
+      "commit": {
+        "author": {
+          "name": "WilliamLuuu",
+          "email": "49269990+WilliamLuuu@users.noreply.github.com",
+          "date": "2025-04-08T13:27:02Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-08T13:27:02Z"
+        },
+        "message": "Add files via upload",
+        "tree": {
+          "sha": "df155ff80fec32528eff095ed5d0cbe99f22e9b3",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/df155ff80fec32528eff095ed5d0cbe99f22e9b3"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/60e6ba40889f53f754f48293f423d5b7306cb4dc",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJn9SQnCRC1aQ7uu5UhlAAAqpMQAJl4wYZ3truJHS/U6VycJJNm\nEsBM9ddug1BWvEix9loKYyaaB+DXXpW4d5tDNQme3sgU6jdr6nYSrttFjo9U+T+v\nkBmPB4+ZBtnvgLrTgBpiGXbE6eg+1Pxz0DQYn7I8m1YC+OqLnRlUSQw+p0TMMv5e\nWOc9sFv4/OhKA2lfgCtDz9JitflCTP+2qEXeq4D3GGKKQVYvqMna9dw2sekypY40\nYQw2lcFJ9ff/F7Xc//vHDdkbYO2wzdZRl0r07RUES+l4mQJKM7QpTq0Z0RiSLcMo\nDEMgDAGpWaS1rq7G/FWlE7KF7u6kQbF80WgEz68+o72oQWS+4dEiOffJyVU0s7dR\nTyt71W5RrDyunBjSTFJX+y0cJMSpbAcN8/e+6v7rIf1UeFXXbkFw4n3a9zqIReEX\n5mUaqQnxl4qvhIkHJ0r/oiZMnW8tYektXgCBotsYC55PgeFFXV+ZyKMZUx2dK7XJ\nqQpr/OLzwlmjxQ8ssLYd9zMPy0I3T6c/8snBMEYzzStY0rZfRFvEDaNY86hzIkC0\naWZw2ShAXQlSQnfYOGhgTbUXDd5+XkVukUXM/EIComeJ0Nyja/0M6yWGcS50TasZ\nkrQuNI+Myi3AMBSHSdgTSel+IxE9KH7qXr6c4qGhUUP+38qRTfF6m4qkoDKx8PD4\nN27wE7MKWtTDVmQdp9fi\n=XHtq\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree df155ff80fec32528eff095ed5d0cbe99f22e9b3\nparent 405139884af0ebd45cd88f19b6ff0563b6293018\nauthor WilliamLuuu <49269990+WilliamLuuu@users.noreply.github.com> 1744118822 +0800\ncommitter GitHub <noreply@github.com> 1744118822 +0800\n\nAdd files via upload",
+          "verified_at": "2025-04-08T13:32:08Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/60e6ba40889f53f754f48293f423d5b7306cb4dc",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/60e6ba40889f53f754f48293f423d5b7306cb4dc",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/60e6ba40889f53f754f48293f423d5b7306cb4dc/comments",
+      "author": {
+        "login": "WilliamLuuu",
+        "id": 49269990,
+        "node_id": "MDQ6VXNlcjQ5MjY5OTkw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49269990?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/WilliamLuuu",
+        "html_url": "https://github.com/WilliamLuuu",
+        "followers_url": "https://api.github.com/users/WilliamLuuu/followers",
+        "following_url": "https://api.github.com/users/WilliamLuuu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/WilliamLuuu/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/WilliamLuuu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/WilliamLuuu/subscriptions",
+        "organizations_url": "https://api.github.com/users/WilliamLuuu/orgs",
+        "repos_url": "https://api.github.com/users/WilliamLuuu/repos",
+        "events_url": "https://api.github.com/users/WilliamLuuu/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/WilliamLuuu/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "405139884af0ebd45cd88f19b6ff0563b6293018",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/405139884af0ebd45cd88f19b6ff0563b6293018",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/405139884af0ebd45cd88f19b6ff0563b6293018"
+        }
+      ]
+    },
+    {
+      "sha": "90d7b72720e59e1f90fb17dea7eefb00689c1852",
+      "node_id": "C_kwDONZ-w7doAKDkwZDdiNzI3MjBlNTllMWY5MGZiMTdkZWE3ZWVmYjAwNjg5YzE4NTI",
+      "commit": {
+        "author": {
+          "name": "WilliamLuuu",
+          "email": "49269990+WilliamLuuu@users.noreply.github.com",
+          "date": "2025-04-09T04:11:38Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-09T04:11:38Z"
+        },
+        "message": "Merge branch 'Aethersailor:main' into main",
+        "tree": {
+          "sha": "f192b93bcd8f21d1a5b5d79f1654961857305477",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/f192b93bcd8f21d1a5b5d79f1654961857305477"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/90d7b72720e59e1f90fb17dea7eefb00689c1852",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJn9fN6CRC1aQ7uu5UhlAAABScQAFyKbZ3YETV5NIYuDVi81e/e\n5WdrYRzqpAy4JPsVzxnAMs6Jhc+Khq5JQuIIRvtBGeL7cm4P519Kl9zd1RXa0dPr\nhnA6zZbTpd1HeRrHxsiQwf/NpgpOEQGag3YHETWwGyEy/OP6MbZyCZU1cYZzS9ye\nmzlj4lCYjfQjJK5QMaEHi8rmfUUEdpgmqIGE4fVjgvhUW44s6HVcknZWSoxrK5n8\nlcMIdJqJZP/mXnq3woOIS3JHB0RZUcecpxZUkWmbPf5sBeKVbmQs90Hn9sHUoGP/\njvxk6FbdQVp2F0SnI9A7Q1jScQDl2KOGJPfIPCbkVAWw3W1mJX7L0+6I9xGhEW07\n+jlgMPYMlkH45l2iJ8Kc4Fn5+zh+bvlEEOC4T8I6o5ZQG8rh5j8e7yAy6FFVpB0O\nz2moxGvnoUHI3sp81JYCFtcSHsHwp5DRE2F/QZqFqIBQDa80tk5i6z2LR6cBVyfA\nO11lQsveDTRYZLgyuw0oFZaY7VFuLsg3B4qIHzyGZwQqEk/aiXbsrRGiA3sVsuz8\nAYaDC+KEozSHEwQI/yT6RDyG3hK54NNQP28gOKogW3JTXqTAiiEncidFPP9pMOh3\nUYfmviDNu98KKnR9SkKNehDBp/lCFirlwDdTzhCw1zWzVE3j3ttAD4ADnm/1ToYn\n4LHg0px8JtA8bujGD7IJ\n=udn1\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree f192b93bcd8f21d1a5b5d79f1654961857305477\nparent 60e6ba40889f53f754f48293f423d5b7306cb4dc\nparent 6ee4bb6725ec7d62ab6ccd428f06f18d71970d10\nauthor WilliamLuuu <49269990+WilliamLuuu@users.noreply.github.com> 1744171898 +0800\ncommitter GitHub <noreply@github.com> 1744171898 +0800\n\nMerge branch 'Aethersailor:main' into main\n",
+          "verified_at": "2025-04-09T04:12:07Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/90d7b72720e59e1f90fb17dea7eefb00689c1852",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/90d7b72720e59e1f90fb17dea7eefb00689c1852",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/90d7b72720e59e1f90fb17dea7eefb00689c1852/comments",
+      "author": {
+        "login": "WilliamLuuu",
+        "id": 49269990,
+        "node_id": "MDQ6VXNlcjQ5MjY5OTkw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49269990?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/WilliamLuuu",
+        "html_url": "https://github.com/WilliamLuuu",
+        "followers_url": "https://api.github.com/users/WilliamLuuu/followers",
+        "following_url": "https://api.github.com/users/WilliamLuuu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/WilliamLuuu/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/WilliamLuuu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/WilliamLuuu/subscriptions",
+        "organizations_url": "https://api.github.com/users/WilliamLuuu/orgs",
+        "repos_url": "https://api.github.com/users/WilliamLuuu/repos",
+        "events_url": "https://api.github.com/users/WilliamLuuu/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/WilliamLuuu/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "60e6ba40889f53f754f48293f423d5b7306cb4dc",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/60e6ba40889f53f754f48293f423d5b7306cb4dc",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/60e6ba40889f53f754f48293f423d5b7306cb4dc"
+        },
+        {
+          "sha": "6ee4bb6725ec7d62ab6ccd428f06f18d71970d10",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/6ee4bb6725ec7d62ab6ccd428f06f18d71970d10",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/6ee4bb6725ec7d62ab6ccd428f06f18d71970d10"
+        }
+      ]
+    },
+    {
+      "sha": "913045b1da3dae3e30213302187c5be690955feb",
+      "node_id": "C_kwDONZ-w7doAKDkxMzA0NWIxZGEzZGFlM2UzMDIxMzMwMjE4N2M1YmU2OTA5NTVmZWI",
+      "commit": {
+        "author": {
+          "name": "WilliamLuuu",
+          "email": "49269990+WilliamLuuu@users.noreply.github.com",
+          "date": "2025-04-09T04:19:33Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-09T04:19:33Z"
+        },
+        "message": "Custom changes for Custom_Clash.ini\n\nCustom changes",
+        "tree": {
+          "sha": "c06d55ce121fde4d15f2356cf900dca7eeb815c5",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/c06d55ce121fde4d15f2356cf900dca7eeb815c5"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/913045b1da3dae3e30213302187c5be690955feb",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJn9fVVCRC1aQ7uu5UhlAAA3t4QAHeNM+Vze+Hr7HAsEiESHlN6\n3SQpGtF6WtirdxwmKCXC+mOz7r2JF1ZyXapvY/+U4+B4Kyo3jdHfnh0l/oo0E4QU\n5+d0kKQsP3n+EzsBpys/6nubwnSzyeIU1VpdntSKFteGBlEghDbKnHU/PSXveNs2\nbdV8/JYwSytRGmoPfOQjQdDFil42df2VGMywS9ZoF7rj7hb8ztYrAHmLh+5r52Pz\nLrl3LxR+0+LhE0rupOk9FngF15l8JUoTPoJBvseGaPNoc8hGUKjCdY43EIuPAf/T\nK1VzwZPLODBcPby4ID4FRWn/t5xIvMYg2bEX7nGT5Zc14SKV17gvQhMQutLZT2Rf\ngaSFUb+T4ny/89bwUK0RcFHe6sUeqg/YNn08V2F+ZGXd6XsZzO9Ou08Q/hkktkXm\nttkWmBeV+FTAZ+YxW5CGhcd1eIWkAmA72tFzknkgWEqDgwqnBpRaPPuLpYmHI4O9\nBrZPRrLjpOQJWRiPXi8iKddq6xN/pfjNnlvN5qdQGWzrUyWm3zlcT/u28i7MLnWY\nzjGkgtcPwKqsLB3etKk2Rhqq23Zu7YvOUc4Huqed1q8oqL7BL9/XGLcGn7tzjvJE\nVSA5iqqy8Ra2ZGmbHocvsfngqyfiJDDRJ+q7NqPuvqWIa0zAxA0ih5pVAX1dhEYc\ntijHSfMYegvJXOTuvFfE\n=MUS7\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree c06d55ce121fde4d15f2356cf900dca7eeb815c5\nparent 90d7b72720e59e1f90fb17dea7eefb00689c1852\nauthor WilliamLuuu <49269990+WilliamLuuu@users.noreply.github.com> 1744172373 +0800\ncommitter GitHub <noreply@github.com> 1744172373 +0800\n\nCustom changes for Custom_Clash.ini\n\nCustom changes",
+          "verified_at": "2025-04-09T04:24:35Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/913045b1da3dae3e30213302187c5be690955feb",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/913045b1da3dae3e30213302187c5be690955feb",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/913045b1da3dae3e30213302187c5be690955feb/comments",
+      "author": {
+        "login": "WilliamLuuu",
+        "id": 49269990,
+        "node_id": "MDQ6VXNlcjQ5MjY5OTkw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49269990?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/WilliamLuuu",
+        "html_url": "https://github.com/WilliamLuuu",
+        "followers_url": "https://api.github.com/users/WilliamLuuu/followers",
+        "following_url": "https://api.github.com/users/WilliamLuuu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/WilliamLuuu/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/WilliamLuuu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/WilliamLuuu/subscriptions",
+        "organizations_url": "https://api.github.com/users/WilliamLuuu/orgs",
+        "repos_url": "https://api.github.com/users/WilliamLuuu/repos",
+        "events_url": "https://api.github.com/users/WilliamLuuu/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/WilliamLuuu/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "90d7b72720e59e1f90fb17dea7eefb00689c1852",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/90d7b72720e59e1f90fb17dea7eefb00689c1852",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/90d7b72720e59e1f90fb17dea7eefb00689c1852"
+        }
+      ]
+    },
+    {
+      "sha": "2c6dbf99f3af7b7baa85852a402cb2667c8f6b8e",
+      "node_id": "C_kwDONZ-w7doAKDJjNmRiZjk5ZjNhZjdiN2JhYTg1ODUyYTQwMmNiMjY2N2M4ZjZiOGU",
+      "commit": {
+        "author": {
+          "name": "github-actions[bot]",
+          "email": "github-actions[bot]@users.noreply.github.com",
+          "date": "2025-04-09T04:19:46Z"
+        },
+        "committer": {
+          "name": "github-actions[bot]",
+          "email": "github-actions[bot]@users.noreply.github.com",
+          "date": "2025-04-09T04:19:46Z"
+        },
+        "message": "Update Custom_Clash_Mainland.ini based on Custom_Clash.ini",
+        "tree": {
+          "sha": "92853a1c36a0592ff9f02d72ecdaf6ca35e84375",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/92853a1c36a0592ff9f02d72ecdaf6ca35e84375"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/2c6dbf99f3af7b7baa85852a402cb2667c8f6b8e",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/2c6dbf99f3af7b7baa85852a402cb2667c8f6b8e",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/2c6dbf99f3af7b7baa85852a402cb2667c8f6b8e",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/2c6dbf99f3af7b7baa85852a402cb2667c8f6b8e/comments",
+      "author": {
+        "login": "github-actions[bot]",
+        "id": 41898282,
+        "node_id": "MDM6Qm90NDE4OTgyODI=",
+        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+        "html_url": "https://github.com/apps/github-actions",
+        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+        "type": "Bot",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "github-actions[bot]",
+        "id": 41898282,
+        "node_id": "MDM6Qm90NDE4OTgyODI=",
+        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+        "html_url": "https://github.com/apps/github-actions",
+        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+        "type": "Bot",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "913045b1da3dae3e30213302187c5be690955feb",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/913045b1da3dae3e30213302187c5be690955feb",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/913045b1da3dae3e30213302187c5be690955feb"
+        }
+      ]
+    },
+    {
+      "sha": "1e3e3e5f8bf18873ac8dcc0f138db28f4270e167",
+      "node_id": "C_kwDONZ-w7doAKDFlM2UzZTVmOGJmMTg4NzNhYzhkY2MwZjEzOGRiMjhmNDI3MGUxNjc",
+      "commit": {
+        "author": {
+          "name": "WilliamLuuu",
+          "email": "49269990+WilliamLuuu@users.noreply.github.com",
+          "date": "2025-04-09T04:34:37Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-09T04:34:37Z"
+        },
+        "message": "Update Custom_Clash.ini\n\nemby",
+        "tree": {
+          "sha": "e36f48352d72e63ac965ebb5dfc922156f6877e9",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/e36f48352d72e63ac965ebb5dfc922156f6877e9"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/1e3e3e5f8bf18873ac8dcc0f138db28f4270e167",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJn9fjdCRC1aQ7uu5UhlAAAkJsQAFCFg5snz11XZC17ssvfoYW8\nykIGzOpoMS11W9akguxDKArnxQKdZPFugyJh3LuvmOZ9kMwGqWqwpweeX8ds6f5v\n8ZvEPZmEETuO7fhAzzY4W9wVpYZs5KY6V8qngqxdNflf0E4B6ejsltY1OYU8i134\nj93jGkwl+je3EQBu6FD/3VxW8YK1F9l0fbOChlDpBfyOqt2o5EwKg6nbMKiLCcWN\n5js3DvC+Qywgbp9iQFhq9uxPfKdjrZLjILpRctOzcqQ9YNAIZ/MVwS3zpB55kVvR\npAdgSDKCdFg1R4q/VqPRySo3MZY7GMJP0dOHNNk8ITrFYaUUhBO7BgVewaa3m06y\nX8Nzlf+pwdlqRMyGSEsCNtu91m+yt7YZTZ2w3dbhofrK1LwLrqThYMn+lGxHurnr\nK6/TTA7JS3/Qovu3rqaE0ADYDfeR11DdonmfCpNbk93DCHm4NAucWBFGdSSxAUJU\nFAbpIIC48o6S8a1xsgnwKE+8N2sK+WQdi2NDFMVmaCWv7rVCKIhW31QJ7A3uWDCR\nNThBbTt1+xYIzXl76BygPwn1Fub6f4XuYe/x/48XOSBN5iUx4Pf6OpPbndKtitt6\nv2wze/n0v0IuRo1bo1vwDA31bjtZD8cyaPYhro8jo5/1BVuFzubPlbm2ISKIQIO5\nlGqtirewmEQtUgmiFGhR\n=8GFp\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree e36f48352d72e63ac965ebb5dfc922156f6877e9\nparent 2c6dbf99f3af7b7baa85852a402cb2667c8f6b8e\nauthor WilliamLuuu <49269990+WilliamLuuu@users.noreply.github.com> 1744173277 +0800\ncommitter GitHub <noreply@github.com> 1744173277 +0800\n\nUpdate Custom_Clash.ini\n\nemby",
+          "verified_at": "2025-04-09T04:39:38Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/1e3e3e5f8bf18873ac8dcc0f138db28f4270e167",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/1e3e3e5f8bf18873ac8dcc0f138db28f4270e167",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/1e3e3e5f8bf18873ac8dcc0f138db28f4270e167/comments",
+      "author": {
+        "login": "WilliamLuuu",
+        "id": 49269990,
+        "node_id": "MDQ6VXNlcjQ5MjY5OTkw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49269990?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/WilliamLuuu",
+        "html_url": "https://github.com/WilliamLuuu",
+        "followers_url": "https://api.github.com/users/WilliamLuuu/followers",
+        "following_url": "https://api.github.com/users/WilliamLuuu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/WilliamLuuu/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/WilliamLuuu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/WilliamLuuu/subscriptions",
+        "organizations_url": "https://api.github.com/users/WilliamLuuu/orgs",
+        "repos_url": "https://api.github.com/users/WilliamLuuu/repos",
+        "events_url": "https://api.github.com/users/WilliamLuuu/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/WilliamLuuu/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "2c6dbf99f3af7b7baa85852a402cb2667c8f6b8e",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/2c6dbf99f3af7b7baa85852a402cb2667c8f6b8e",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/2c6dbf99f3af7b7baa85852a402cb2667c8f6b8e"
+        }
+      ]
+    },
+    {
+      "sha": "9444168bdac9f29c9371c0ada9beff14c54733b4",
+      "node_id": "C_kwDONZ-w7doAKDk0NDQxNjhiZGFjOWYyOWM5MzcxYzBhZGE5YmVmZjE0YzU0NzMzYjQ",
+      "commit": {
+        "author": {
+          "name": "github-actions[bot]",
+          "email": "github-actions[bot]@users.noreply.github.com",
+          "date": "2025-04-09T04:34:47Z"
+        },
+        "committer": {
+          "name": "github-actions[bot]",
+          "email": "github-actions[bot]@users.noreply.github.com",
+          "date": "2025-04-09T04:34:47Z"
+        },
+        "message": "Update Custom_Clash_Mainland.ini based on Custom_Clash.ini",
+        "tree": {
+          "sha": "f2e9b9ff96a2f0613878e5b60f57d1360d0f576e",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/f2e9b9ff96a2f0613878e5b60f57d1360d0f576e"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/9444168bdac9f29c9371c0ada9beff14c54733b4",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/9444168bdac9f29c9371c0ada9beff14c54733b4",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/9444168bdac9f29c9371c0ada9beff14c54733b4",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/9444168bdac9f29c9371c0ada9beff14c54733b4/comments",
+      "author": {
+        "login": "github-actions[bot]",
+        "id": 41898282,
+        "node_id": "MDM6Qm90NDE4OTgyODI=",
+        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+        "html_url": "https://github.com/apps/github-actions",
+        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+        "type": "Bot",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "github-actions[bot]",
+        "id": 41898282,
+        "node_id": "MDM6Qm90NDE4OTgyODI=",
+        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+        "html_url": "https://github.com/apps/github-actions",
+        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+        "type": "Bot",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "1e3e3e5f8bf18873ac8dcc0f138db28f4270e167",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/1e3e3e5f8bf18873ac8dcc0f138db28f4270e167",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/1e3e3e5f8bf18873ac8dcc0f138db28f4270e167"
+        }
+      ]
+    },
+    {
+      "sha": "e2b44b089470d45f7ea9bf348300cd3fdece653f",
+      "node_id": "C_kwDONZ-w7doAKGUyYjQ0YjA4OTQ3MGQ0NWY3ZWE5YmYzNDgzMDBjZDNmZGVjZTY1M2Y",
+      "commit": {
+        "author": {
+          "name": "WilliamLuuu",
+          "email": "49269990+WilliamLuuu@users.noreply.github.com",
+          "date": "2025-04-09T12:27:17Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-09T12:27:17Z"
+        },
+        "message": "Update Custom_Clash.ini",
+        "tree": {
+          "sha": "8a329683346a535da88f3a5f204e46b1274cf045",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/8a329683346a535da88f3a5f204e46b1274cf045"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/e2b44b089470d45f7ea9bf348300cd3fdece653f",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJn9melCRC1aQ7uu5UhlAAAEsQQAHfn5y+KS0ZwQS4liU92d4FV\n03+votUrlE93DjVi/CfD7k7Yik49i2lHLmr+QrdUKzmoqkSpi/xJDFFRznAiWGCP\nbcU42FzXC1En7Hv3ogDp2NhmF7W2bRD72mpprNgGZf2t1DH81t8d4b0cPTanmlRN\nzvqFuPIPgP/JmwRC82M1S+GQNXchHzX8NCvdqcnblPMEXOTryg8LNewoknHjyj/1\nHqBYHG74n8/jfiv3bSycxi76SKn+NFBgt0qaNhqy/oRdiPTTfoiPj4ik5pfkRsGl\nYYdu9/11ZP9OgtgTTDBStYrlZKfCp68zg2JZSCSjGTeUy8Y56eWbiO8dNlSsou4/\naTooR/O9/x62WeiKmMxgJaGmlW9xs/Gn5xPVHEBDbDJ79re0QB6CAQ/RpiPzYwGL\n7t9+w+v05lKzSUl+hHGWE0PgYOjMWD/4/N0/CWB+BpzF4yewMG3Vy91ZS1QyuxmM\n7D1hv26DFOduW9IpGYrLprUET8/3z2zXjjf8ilaln2G3hun4+hLtfGqeUQUgf7nn\nuvlEkmD5jBzaGbc01zWWiFKznGg2GKVvtW/EqseFLtzhbJWdDCLhZeZq0wWjN53A\nssV2pg1tWZ6xHLs/N4rR3pgLYdkgnSsSelfTMJDbTW5pLBRXA+bZOzb9jlZIC6jz\nrfE3Q37uUmx3QlmHXmws\n=e6v3\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree 8a329683346a535da88f3a5f204e46b1274cf045\nparent 9444168bdac9f29c9371c0ada9beff14c54733b4\nauthor WilliamLuuu <49269990+WilliamLuuu@users.noreply.github.com> 1744201637 +0800\ncommitter GitHub <noreply@github.com> 1744201637 +0800\n\nUpdate Custom_Clash.ini",
+          "verified_at": "2025-04-09T12:32:19Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/e2b44b089470d45f7ea9bf348300cd3fdece653f",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/e2b44b089470d45f7ea9bf348300cd3fdece653f",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/e2b44b089470d45f7ea9bf348300cd3fdece653f/comments",
+      "author": {
+        "login": "WilliamLuuu",
+        "id": 49269990,
+        "node_id": "MDQ6VXNlcjQ5MjY5OTkw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49269990?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/WilliamLuuu",
+        "html_url": "https://github.com/WilliamLuuu",
+        "followers_url": "https://api.github.com/users/WilliamLuuu/followers",
+        "following_url": "https://api.github.com/users/WilliamLuuu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/WilliamLuuu/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/WilliamLuuu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/WilliamLuuu/subscriptions",
+        "organizations_url": "https://api.github.com/users/WilliamLuuu/orgs",
+        "repos_url": "https://api.github.com/users/WilliamLuuu/repos",
+        "events_url": "https://api.github.com/users/WilliamLuuu/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/WilliamLuuu/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "9444168bdac9f29c9371c0ada9beff14c54733b4",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/9444168bdac9f29c9371c0ada9beff14c54733b4",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/9444168bdac9f29c9371c0ada9beff14c54733b4"
+        }
+      ]
+    },
+    {
+      "sha": "486001d3de52bdd939df9fc81d630da2ebac182c",
+      "node_id": "C_kwDONZ-w7doAKDQ4NjAwMWQzZGU1MmJkZDkzOWRmOWZjODFkNjMwZGEyZWJhYzE4MmM",
+      "commit": {
+        "author": {
+          "name": "github-actions[bot]",
+          "email": "github-actions[bot]@users.noreply.github.com",
+          "date": "2025-04-09T12:27:26Z"
+        },
+        "committer": {
+          "name": "github-actions[bot]",
+          "email": "github-actions[bot]@users.noreply.github.com",
+          "date": "2025-04-09T12:27:26Z"
+        },
+        "message": "Update Custom_Clash_Mainland.ini based on Custom_Clash.ini",
+        "tree": {
+          "sha": "801e8c23b05a0099fd92c75409a604cc65a19112",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/801e8c23b05a0099fd92c75409a604cc65a19112"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/486001d3de52bdd939df9fc81d630da2ebac182c",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/486001d3de52bdd939df9fc81d630da2ebac182c",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/486001d3de52bdd939df9fc81d630da2ebac182c",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/486001d3de52bdd939df9fc81d630da2ebac182c/comments",
+      "author": {
+        "login": "github-actions[bot]",
+        "id": 41898282,
+        "node_id": "MDM6Qm90NDE4OTgyODI=",
+        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+        "html_url": "https://github.com/apps/github-actions",
+        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+        "type": "Bot",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "github-actions[bot]",
+        "id": 41898282,
+        "node_id": "MDM6Qm90NDE4OTgyODI=",
+        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+        "html_url": "https://github.com/apps/github-actions",
+        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+        "type": "Bot",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "e2b44b089470d45f7ea9bf348300cd3fdece653f",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/e2b44b089470d45f7ea9bf348300cd3fdece653f",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/e2b44b089470d45f7ea9bf348300cd3fdece653f"
+        }
+      ]
+    },
+    {
+      "sha": "4938d58ffd8e7abc280e5a4d1b8bfeac30e147c3",
+      "node_id": "C_kwDONZ-w7doAKDQ5MzhkNThmZmQ4ZTdhYmMyODBlNWE0ZDFiOGJmZWFjMzBlMTQ3YzM",
+      "commit": {
+        "author": {
+          "name": "WilliamLuuu",
+          "email": "49269990+WilliamLuuu@users.noreply.github.com",
+          "date": "2025-04-09T14:38:36Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-09T14:38:36Z"
+        },
+        "message": "Update and rename Emby-LyreBird.list to Emby-LyreBird-Proxy.list",
+        "tree": {
+          "sha": "4e3dd38b9c4aa9a5800beb5c2ea68710064bdc68",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/4e3dd38b9c4aa9a5800beb5c2ea68710064bdc68"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/4938d58ffd8e7abc280e5a4d1b8bfeac30e147c3",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJn9oZsCRC1aQ7uu5UhlAAAEd8QADzfOY1wmO5w0fft0aMHz5AW\nxufqOpnk/9SKNo+KDNjl52BuA8x1TM2qsHWvXsE7+Y0+O1BttBKNdckH/2wMlkjQ\nrwsNbwSlmGMOxOjZj91BUocdmBE0fXjRrr4Ng24SH0HrgKqZFKs5bi5++MHFEQDN\nacXdZMRgGmvHZD4X/161dbgqb8xXFb9nZ8iktLOyXR2AhV10N6I/fw4sqUPeCl1u\nvGuSJ6u2CiDBa011JPK7o/Q58q46DTCQL8X2vz6VGKc0NPBG6QmqRa6Dp2d9gXwC\nyKrI0ez86lE1pNFP8t8GRZkZcoih/dfCBzlWF0T65/2Lzpbg1MWizu8/PCrN5zKv\nOir78BzPEhe+7RAknOYPXKIg1U/7Qb4eZshD6X9Zje22E7ycbvVG1iXO+lWEC7TA\nT2G00Msqpvl+/NTOuYk7OPqfCl1hMAZTsCrC5S45dAtxpomxqu4xax4QHJQK668U\nIxn6i6eqPMpcbHBXpmvGbHqxx9FaYp/pOn84qgX7cSEmSow+tIbZvxGin9IXsO+J\nUEfB8Yz6Rj6BBrcT/Oef/JNs6cBpUK9jA9SKGVA1L/TID9IwxNd2HIO3qpITfemB\n/mTNpEzB7H9ClKHDrCQqKRARqNp8KO8LiOeIgLkacbUoBjjIx50Jv+D2mxNExrYD\n3z26++wYHtMyb/OLu8Ho\n=kNy5\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree 4e3dd38b9c4aa9a5800beb5c2ea68710064bdc68\nparent 486001d3de52bdd939df9fc81d630da2ebac182c\nauthor WilliamLuuu <49269990+WilliamLuuu@users.noreply.github.com> 1744209516 +0800\ncommitter GitHub <noreply@github.com> 1744209516 +0800\n\nUpdate and rename Emby-LyreBird.list to Emby-LyreBird-Proxy.list",
+          "verified_at": "2025-04-09T14:43:38Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/4938d58ffd8e7abc280e5a4d1b8bfeac30e147c3",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/4938d58ffd8e7abc280e5a4d1b8bfeac30e147c3",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/4938d58ffd8e7abc280e5a4d1b8bfeac30e147c3/comments",
+      "author": {
+        "login": "WilliamLuuu",
+        "id": 49269990,
+        "node_id": "MDQ6VXNlcjQ5MjY5OTkw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49269990?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/WilliamLuuu",
+        "html_url": "https://github.com/WilliamLuuu",
+        "followers_url": "https://api.github.com/users/WilliamLuuu/followers",
+        "following_url": "https://api.github.com/users/WilliamLuuu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/WilliamLuuu/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/WilliamLuuu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/WilliamLuuu/subscriptions",
+        "organizations_url": "https://api.github.com/users/WilliamLuuu/orgs",
+        "repos_url": "https://api.github.com/users/WilliamLuuu/repos",
+        "events_url": "https://api.github.com/users/WilliamLuuu/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/WilliamLuuu/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "486001d3de52bdd939df9fc81d630da2ebac182c",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/486001d3de52bdd939df9fc81d630da2ebac182c",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/486001d3de52bdd939df9fc81d630da2ebac182c"
+        }
+      ]
+    },
+    {
+      "sha": "23750d5ec71fbdbce83f0c2b2662bf8f6aec959f",
+      "node_id": "C_kwDONZ-w7doAKDIzNzUwZDVlYzcxZmJkYmNlODNmMGMyYjI2NjJiZjhmNmFlYzk1OWY",
+      "commit": {
+        "author": {
+          "name": "WilliamLuuu",
+          "email": "49269990+WilliamLuuu@users.noreply.github.com",
+          "date": "2025-04-09T14:40:28Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-09T14:40:28Z"
+        },
+        "message": "Create Emby-LyreBird-Direct.list",
+        "tree": {
+          "sha": "dd0da940181670c220c0d9d66780e06e625d1022",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/dd0da940181670c220c0d9d66780e06e625d1022"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/23750d5ec71fbdbce83f0c2b2662bf8f6aec959f",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJn9obdCRC1aQ7uu5UhlAAAKS0QACitYU8/wFFDfX6EDW6adoD3\n7yxIo0U3Zfr3nwgbXqEvufPKR/hH76nWn7DyUWYT+UA2hP6IUeadLtQuq06/kLf/\nzSZGhwvhOtls533rze70aKe6NpQ5+EmbmB7lhXB0c8Inymud3JhMJL+4LjfKfv9R\nWlZHDbFFFP60JW4fBx6wjQ7zF7SFmPhiw2uk6pEssJoFUCq52DOMCEeTxivVqn3k\nX45GZqT+ld+ZF3e6oFvHFI+KHGd72PbmqfKzFh0CYuBiLF7hy6MpYERbv9P88DWa\nXcOrgfr9aZwtmkMHz3IOjAQGIQp0vIZPLTfv0eRLnHBvtnLQ60hUYl6i2tr1zTnP\nF/1Om412tNg2gjPA3l0lX7s64CaqRaHN3dbEK5CHEbh1mD/F1gPpYEI5fJ8FP1Nk\njrOqJwQY4h3mjDPaLpno6mpLTv9EYm011h9XUAWVXuT3KjWqzQOSzZPcfBnqsGMc\nXFTU30B62/h8Q0qe8EZC8XlkwZVpZv3yoBlCTB2S2wciVGb8+8/LfIjEDB3xndRz\ns/XUaOENX3BVXe+1j0AxCq64Aeo4c889/OUeUpXDKxGfok+h8VA6xuDozfi1XTsY\nDzbnvsHYJsUS0j8AsDBCYtg141gsdMl0wQ2wPxgkXwircFlaxhYtzwajCjECWbxM\n1xqRiYnWQ7vRRsRoTl70\n=wez5\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree dd0da940181670c220c0d9d66780e06e625d1022\nparent 4938d58ffd8e7abc280e5a4d1b8bfeac30e147c3\nauthor WilliamLuuu <49269990+WilliamLuuu@users.noreply.github.com> 1744209628 +0800\ncommitter GitHub <noreply@github.com> 1744209628 +0800\n\nCreate Emby-LyreBird-Direct.list",
+          "verified_at": "2025-04-09T14:45:43Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/23750d5ec71fbdbce83f0c2b2662bf8f6aec959f",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/23750d5ec71fbdbce83f0c2b2662bf8f6aec959f",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/23750d5ec71fbdbce83f0c2b2662bf8f6aec959f/comments",
+      "author": {
+        "login": "WilliamLuuu",
+        "id": 49269990,
+        "node_id": "MDQ6VXNlcjQ5MjY5OTkw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49269990?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/WilliamLuuu",
+        "html_url": "https://github.com/WilliamLuuu",
+        "followers_url": "https://api.github.com/users/WilliamLuuu/followers",
+        "following_url": "https://api.github.com/users/WilliamLuuu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/WilliamLuuu/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/WilliamLuuu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/WilliamLuuu/subscriptions",
+        "organizations_url": "https://api.github.com/users/WilliamLuuu/orgs",
+        "repos_url": "https://api.github.com/users/WilliamLuuu/repos",
+        "events_url": "https://api.github.com/users/WilliamLuuu/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/WilliamLuuu/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "4938d58ffd8e7abc280e5a4d1b8bfeac30e147c3",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/4938d58ffd8e7abc280e5a4d1b8bfeac30e147c3",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/4938d58ffd8e7abc280e5a4d1b8bfeac30e147c3"
+        }
+      ]
+    },
+    {
+      "sha": "6b725fa5d85c15b1166c30c9a7c2e8a786eab4c3",
+      "node_id": "C_kwDONZ-w7doAKDZiNzI1ZmE1ZDg1YzE1YjExNjZjMzBjOWE3YzJlOGE3ODZlYWI0YzM",
+      "commit": {
+        "author": {
+          "name": "WilliamLuuu",
+          "email": "49269990+WilliamLuuu@users.noreply.github.com",
+          "date": "2025-04-09T14:41:54Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-09T14:41:54Z"
+        },
+        "message": "Update Custom_Clash.ini",
+        "tree": {
+          "sha": "4e8d208b9dce46b823f48f45086164757cfa8893",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/4e8d208b9dce46b823f48f45086164757cfa8893"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/6b725fa5d85c15b1166c30c9a7c2e8a786eab4c3",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJn9oczCRC1aQ7uu5UhlAAA+FIQAHel0z+gNuzKwb2avnP8Xodt\nT08NkNRWFywcKCQ9xpu7pT3oT0PIOQTtY14q0oS+ArDyRE+NzYx2Ky1cRQ+tlefc\n5YXQojWYP+ir7G320OKQsJJ4bacvqbVYz62yBZDAt2XHwawPzERiRAbqQj9OHRJk\nY+OKNw4D/IOmoErfhZ8Mrqut/laMcqaXtC5CvfoY+PmE1yokWyjGUKgLJNbrM0l/\nDbHqAHuPru5MVZEYbVYMi5t1eIWIs5DmKCDgu4MCRwHOIWsaSj73y53Jvd63D3ic\nOl7etRWQEq1yplGBfGDeOI2wbbHPtI//7uRXcZHtw12nqctKJ0W6rNKN4HLgTofq\nYBmxaBP9ANSotJyHDb2aLqfbbEIJIwiDKoaSyR2RjZ9GKKBxnFQp3/9PDj5f46Dj\nxFsqsVHFqy6nBkKT6BaycrLlZTX201VxuisgTKhOUiub3muQBbEmxmhmAtaAaLHI\nBk9s9Hf1JD3rB1a5wCjqdYMfNde+McoIvkyPnD3bEN+MWh/EMSSKLYppD2YvZTe0\na7810iY9nWXTuLPovA2SxuGt3Vt5qGqVpL2yUkYEKvnoIQl4nKG86sO0RSplstQ3\nIBFrQ8haFlKLGMPuyPI3jdR/CZT2umGkHVhHON191IeZpTkJSnAoP5y26Uc3c2py\nhaA9hMqhNRTk24HlGLG7\n=DcnV\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree 4e8d208b9dce46b823f48f45086164757cfa8893\nparent 23750d5ec71fbdbce83f0c2b2662bf8f6aec959f\nauthor WilliamLuuu <49269990+WilliamLuuu@users.noreply.github.com> 1744209714 +0800\ncommitter GitHub <noreply@github.com> 1744209714 +0800\n\nUpdate Custom_Clash.ini",
+          "verified_at": "2025-04-09T14:46:56Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/6b725fa5d85c15b1166c30c9a7c2e8a786eab4c3",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/6b725fa5d85c15b1166c30c9a7c2e8a786eab4c3",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/6b725fa5d85c15b1166c30c9a7c2e8a786eab4c3/comments",
+      "author": {
+        "login": "WilliamLuuu",
+        "id": 49269990,
+        "node_id": "MDQ6VXNlcjQ5MjY5OTkw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49269990?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/WilliamLuuu",
+        "html_url": "https://github.com/WilliamLuuu",
+        "followers_url": "https://api.github.com/users/WilliamLuuu/followers",
+        "following_url": "https://api.github.com/users/WilliamLuuu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/WilliamLuuu/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/WilliamLuuu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/WilliamLuuu/subscriptions",
+        "organizations_url": "https://api.github.com/users/WilliamLuuu/orgs",
+        "repos_url": "https://api.github.com/users/WilliamLuuu/repos",
+        "events_url": "https://api.github.com/users/WilliamLuuu/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/WilliamLuuu/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "23750d5ec71fbdbce83f0c2b2662bf8f6aec959f",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/23750d5ec71fbdbce83f0c2b2662bf8f6aec959f",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/23750d5ec71fbdbce83f0c2b2662bf8f6aec959f"
+        }
+      ]
+    },
+    {
+      "sha": "bb16eb69bdcd54f3017e9f5d003d468f59c3acaa",
+      "node_id": "C_kwDONZ-w7doAKGJiMTZlYjY5YmRjZDU0ZjMwMTdlOWY1ZDAwM2Q0NjhmNTljM2FjYWE",
+      "commit": {
+        "author": {
+          "name": "github-actions[bot]",
+          "email": "github-actions[bot]@users.noreply.github.com",
+          "date": "2025-04-09T14:42:07Z"
+        },
+        "committer": {
+          "name": "github-actions[bot]",
+          "email": "github-actions[bot]@users.noreply.github.com",
+          "date": "2025-04-09T14:42:07Z"
+        },
+        "message": "Update Custom_Clash_Mainland.ini based on Custom_Clash.ini",
+        "tree": {
+          "sha": "d2520df202e74be103e16978a879460047d31901",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/d2520df202e74be103e16978a879460047d31901"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/bb16eb69bdcd54f3017e9f5d003d468f59c3acaa",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/bb16eb69bdcd54f3017e9f5d003d468f59c3acaa",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/bb16eb69bdcd54f3017e9f5d003d468f59c3acaa",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/bb16eb69bdcd54f3017e9f5d003d468f59c3acaa/comments",
+      "author": {
+        "login": "github-actions[bot]",
+        "id": 41898282,
+        "node_id": "MDM6Qm90NDE4OTgyODI=",
+        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+        "html_url": "https://github.com/apps/github-actions",
+        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+        "type": "Bot",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "github-actions[bot]",
+        "id": 41898282,
+        "node_id": "MDM6Qm90NDE4OTgyODI=",
+        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+        "html_url": "https://github.com/apps/github-actions",
+        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+        "type": "Bot",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "6b725fa5d85c15b1166c30c9a7c2e8a786eab4c3",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/6b725fa5d85c15b1166c30c9a7c2e8a786eab4c3",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/6b725fa5d85c15b1166c30c9a7c2e8a786eab4c3"
+        }
+      ]
+    },
+    {
+      "sha": "5b0ee1ccdf4c457eadf5843ad29467e9ac1f1081",
+      "node_id": "C_kwDONZ-w7doAKDViMGVlMWNjZGY0YzQ1N2VhZGY1ODQzYWQyOTQ2N2U5YWMxZjEwODE",
+      "commit": {
+        "author": {
+          "name": "WilliamLuuu",
+          "email": "49269990+WilliamLuuu@users.noreply.github.com",
+          "date": "2025-04-09T14:53:15Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-09T14:53:15Z"
+        },
+        "message": "Create TVBox-Proxy.list",
+        "tree": {
+          "sha": "eedd34c484b16f163224cc871ea1b87bcddeba3a",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/eedd34c484b16f163224cc871ea1b87bcddeba3a"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/5b0ee1ccdf4c457eadf5843ad29467e9ac1f1081",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJn9onbCRC1aQ7uu5UhlAAAvRUQAFosx6ookyIWM2EH3UGkCL1O\nSEikFF13d5LPzjtrs6RCsYbkXkjGvTiktodDZndpLHEryofmgX+5KeDHSCVtox9A\np1ZiCyuQBR5K4jEXaUqMFkRJYfRZu0amdxmz3TsreZKNUTpPpKbDXQ2P7hsBflxb\nAob2ojghIwjYdddEv8GwAkdEQHHDIMrjkgcKgkVr2XQQeRnr6sim/Uf0qAc9P5nN\nvrdbLavsNwJRbz1Y7yCuhjZCiibal7suKPn1tJJV2wRS7eQYzyHjmWJUF/B6Igyg\niV7wz3QfoSPPCjTbQO2ZWick3v1F3tJeacq/RhfGtEA7aavUczSdxtDNXyKU+lN2\nVBEJirVN+yeQUCZY9q82qZ3C8UOmvqHvzw2tAIi102LWQPnCHUTdGFZEes4pqhMI\nlwCbV20ltcDP7Qyr32cnkrPxQjlKA3d/l1pTBeUoJcWkqwYngJLgDITlRWeMTvM9\nk60XVNt4r1BVKt1wggLLL0TnSK8xwok/kqmuENeOADNyDqRFKGgxgJJouI44NsWE\n3zUplYgyrye1sQEfO6Gc7l6r5/BZ7Y4BJ/xLtjLEalE1VpjlH7/du2Ba3LSs73z5\nrTZOxSjKplyqGNMmcK6qOVDoV4uZ2QGeZg6MZCyJa4IDOKUPiraqP6Vw6PNnAMED\nVYxC4B3ZvhOgCX+jEMcN\n=U9jY\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree eedd34c484b16f163224cc871ea1b87bcddeba3a\nparent bb16eb69bdcd54f3017e9f5d003d468f59c3acaa\nauthor WilliamLuuu <49269990+WilliamLuuu@users.noreply.github.com> 1744210395 +0800\ncommitter GitHub <noreply@github.com> 1744210395 +0800\n\nCreate TVBox-Proxy.list",
+          "verified_at": "2025-04-09T14:58:18Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/5b0ee1ccdf4c457eadf5843ad29467e9ac1f1081",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/5b0ee1ccdf4c457eadf5843ad29467e9ac1f1081",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/5b0ee1ccdf4c457eadf5843ad29467e9ac1f1081/comments",
+      "author": {
+        "login": "WilliamLuuu",
+        "id": 49269990,
+        "node_id": "MDQ6VXNlcjQ5MjY5OTkw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49269990?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/WilliamLuuu",
+        "html_url": "https://github.com/WilliamLuuu",
+        "followers_url": "https://api.github.com/users/WilliamLuuu/followers",
+        "following_url": "https://api.github.com/users/WilliamLuuu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/WilliamLuuu/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/WilliamLuuu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/WilliamLuuu/subscriptions",
+        "organizations_url": "https://api.github.com/users/WilliamLuuu/orgs",
+        "repos_url": "https://api.github.com/users/WilliamLuuu/repos",
+        "events_url": "https://api.github.com/users/WilliamLuuu/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/WilliamLuuu/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "bb16eb69bdcd54f3017e9f5d003d468f59c3acaa",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/bb16eb69bdcd54f3017e9f5d003d468f59c3acaa",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/bb16eb69bdcd54f3017e9f5d003d468f59c3acaa"
+        }
+      ]
+    },
+    {
+      "sha": "42f015564e03d1940508c1a465790cc22bcc350b",
+      "node_id": "C_kwDONZ-w7doAKDQyZjAxNTU2NGUwM2QxOTQwNTA4YzFhNDY1NzkwY2MyMmJjYzM1MGI",
+      "commit": {
+        "author": {
+          "name": "WilliamLuuu",
+          "email": "49269990+WilliamLuuu@users.noreply.github.com",
+          "date": "2025-04-09T14:53:35Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-09T14:53:35Z"
+        },
+        "message": "Update Emby-LyreBird-Direct.list",
+        "tree": {
+          "sha": "c23d8f7e770cd93b3e01c162cac938fd17caf245",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/c23d8f7e770cd93b3e01c162cac938fd17caf245"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/42f015564e03d1940508c1a465790cc22bcc350b",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJn9onvCRC1aQ7uu5UhlAAAcO8QABJzDhG5n56jct4mcZYT6rtT\nHyhs1+FG7koXHOobnjRkRbxRfYYdQPDaCLu+7Us7BdD5pC9Giti0ef9JrE0Esw23\nIX9fSgBCoMW1t8FXyXu+dmeCuXODwHTDJI1HPETjcB/xLfsJ7D/UKO87eJdtqok5\nK6Iz1r5fA5ZitemDPfPIYDfKmL9rWTnAGGG27ssVjwXvs/CWDkcxXvOKx0//PxOF\nwaPbPyN+uUEbMVbM3VgBs5xlSBzTHgYT8/NpOwYFfFaZbYj2BuCCBx+btYqwvBJs\nHlgH0Lh0S6ceGQBZhL3M4HGYNJKR2sPHyrgT7Dwemg4J/JdHsRuiMmWjUNFGTzad\nhtTkNmDIyyLtfR73lxSodqtUVIwDGPkHlUe8uuw3FriNP6ycCk+4320/m8R6gnRW\n3V7IBuG3NctLev5yFpngGa9EiO5QavQcBE8XeDvgZcrfIl4U0P/moucQaz+xuzmd\n6s9pWb+sLG/RmVMYuqauKa70oZWpcc8/ujEC8vXdMinNqRHQxfCqGwbrhWLHN9o+\nJtChr+pJ6676Di+TppddY5/b8zKWDPdTnATZobOWbgXW0YB96sudLAlY/YJBCy6k\nN7sxJIgOcyCRD/y/VRBHyrFY0tzdRD1CyVEGQam1Yxi5qwAoUloQmzUC4tACSTc7\n4DA/Gj9xTnmQrhB5b2g5\n=f1wH\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree c23d8f7e770cd93b3e01c162cac938fd17caf245\nparent 5b0ee1ccdf4c457eadf5843ad29467e9ac1f1081\nauthor WilliamLuuu <49269990+WilliamLuuu@users.noreply.github.com> 1744210415 +0800\ncommitter GitHub <noreply@github.com> 1744210415 +0800\n\nUpdate Emby-LyreBird-Direct.list",
+          "verified_at": "2025-04-09T14:58:38Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/42f015564e03d1940508c1a465790cc22bcc350b",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/42f015564e03d1940508c1a465790cc22bcc350b",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/42f015564e03d1940508c1a465790cc22bcc350b/comments",
+      "author": {
+        "login": "WilliamLuuu",
+        "id": 49269990,
+        "node_id": "MDQ6VXNlcjQ5MjY5OTkw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49269990?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/WilliamLuuu",
+        "html_url": "https://github.com/WilliamLuuu",
+        "followers_url": "https://api.github.com/users/WilliamLuuu/followers",
+        "following_url": "https://api.github.com/users/WilliamLuuu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/WilliamLuuu/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/WilliamLuuu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/WilliamLuuu/subscriptions",
+        "organizations_url": "https://api.github.com/users/WilliamLuuu/orgs",
+        "repos_url": "https://api.github.com/users/WilliamLuuu/repos",
+        "events_url": "https://api.github.com/users/WilliamLuuu/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/WilliamLuuu/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "5b0ee1ccdf4c457eadf5843ad29467e9ac1f1081",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/5b0ee1ccdf4c457eadf5843ad29467e9ac1f1081",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/5b0ee1ccdf4c457eadf5843ad29467e9ac1f1081"
+        }
+      ]
+    },
+    {
+      "sha": "32196f7a1fd2fcb6e734518c77e6be64a06367d0",
+      "node_id": "C_kwDONZ-w7doAKDMyMTk2ZjdhMWZkMmZjYjZlNzM0NTE4Yzc3ZTZiZTY0YTA2MzY3ZDA",
+      "commit": {
+        "author": {
+          "name": "WilliamLuuu",
+          "email": "49269990+WilliamLuuu@users.noreply.github.com",
+          "date": "2025-04-09T14:54:01Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-09T14:54:01Z"
+        },
+        "message": "Update Emby-LyreBird-Proxy.list",
+        "tree": {
+          "sha": "3f07b2717f487fc5627d9f3f256164188aa15b73",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/3f07b2717f487fc5627d9f3f256164188aa15b73"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/32196f7a1fd2fcb6e734518c77e6be64a06367d0",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJn9ooJCRC1aQ7uu5UhlAAAV4oQADlEtDVhBXN8m+F5tCaBCilW\np/7nBIeDzO0I6SiXSsA3zLgjJbRpLt0iTx4JR/idBdjUMmO1BcsHS8SDBsdOwwTu\nyV2jUw0YVEFFOItJ9nDeBh6BdL6J/wd+6eclQ8k98cBulPKuHSFgdvD8upOce608\nHG7L4Bx2ZP22mo8QJ36+8Ji3bfRgZTs2n94DIpR9LCv47SGHLWckWoLClSiB0oig\nkwEeJh8XadI/QbiJHGDogIXAxmb9f77/ePyRoZOQv0CjoPK6IgDUQ1oCQH1mHJsK\noko25C+BdwbspwTBqSwUzYKei7vViMxozBO3WxX4m2cv42uVvfRkrv582Wu4M1fp\ngM3emp58iRPFLSx61Q7wwYLajvQppmRXnw/8VnnICTGt91+m3brx9VKeZZqd52Ud\nWchz4CY3bCaZq9xsLLCjehmlXh6bSQ8G0aoI1YeiMM47XVN3IakSZblONFXk5JE2\ngTLHgG9OCZxljnknEVxKck7tdpMvwJ/b42JKAJA/krs3GyQJUKXt8pGgPaDqKdxA\nyMYG/F7UGVIzi/CQNOCQfdokNxk/C+85yO4YIO8H/H3qhB4KzLX87p8FTK07d+DF\nvLnvbLQxHIccxG8lKlGdfYfFJ5S2vzRghMniVaa1dvFGFfmScTCIpys1/6xLYhyn\nWWIOcA3it0Sl5hZNGCPn\n=ce2C\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree 3f07b2717f487fc5627d9f3f256164188aa15b73\nparent 42f015564e03d1940508c1a465790cc22bcc350b\nauthor WilliamLuuu <49269990+WilliamLuuu@users.noreply.github.com> 1744210441 +0800\ncommitter GitHub <noreply@github.com> 1744210441 +0800\n\nUpdate Emby-LyreBird-Proxy.list",
+          "verified_at": "2025-04-09T14:59:04Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/32196f7a1fd2fcb6e734518c77e6be64a06367d0",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/32196f7a1fd2fcb6e734518c77e6be64a06367d0",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/32196f7a1fd2fcb6e734518c77e6be64a06367d0/comments",
+      "author": {
+        "login": "WilliamLuuu",
+        "id": 49269990,
+        "node_id": "MDQ6VXNlcjQ5MjY5OTkw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49269990?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/WilliamLuuu",
+        "html_url": "https://github.com/WilliamLuuu",
+        "followers_url": "https://api.github.com/users/WilliamLuuu/followers",
+        "following_url": "https://api.github.com/users/WilliamLuuu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/WilliamLuuu/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/WilliamLuuu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/WilliamLuuu/subscriptions",
+        "organizations_url": "https://api.github.com/users/WilliamLuuu/orgs",
+        "repos_url": "https://api.github.com/users/WilliamLuuu/repos",
+        "events_url": "https://api.github.com/users/WilliamLuuu/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/WilliamLuuu/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "42f015564e03d1940508c1a465790cc22bcc350b",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/42f015564e03d1940508c1a465790cc22bcc350b",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/42f015564e03d1940508c1a465790cc22bcc350b"
+        }
+      ]
+    },
+    {
+      "sha": "047b66a6bb3893b8b640b9b156f3a47ca864b5a5",
+      "node_id": "C_kwDONZ-w7doAKDA0N2I2NmE2YmIzODkzYjhiNjQwYjliMTU2ZjNhNDdjYTg2NGI1YTU",
+      "commit": {
+        "author": {
+          "name": "WilliamLuuu",
+          "email": "49269990+WilliamLuuu@users.noreply.github.com",
+          "date": "2025-04-09T15:16:58Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-09T15:16:58Z"
+        },
+        "message": "Update TVBox-Proxy.list",
+        "tree": {
+          "sha": "b60115302b77be024f159b35f23660443ae528a0",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/b60115302b77be024f159b35f23660443ae528a0"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/047b66a6bb3893b8b640b9b156f3a47ca864b5a5",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJn9o9rCRC1aQ7uu5UhlAAA+4YQAJePpBb4TnjUPwOnFcmf0lxA\ndmhkuTHcM+UFlx1iiHPGSceb7qlWHBDa3INi7sTYw6MoYQKRad2QhLmA61ti26dU\nfmKeHGuOMx7UGWCPsNnpz4kU0JtUpsMGGuuy2zGAC6nKO8rCLdcdWHg0eEwqdTsQ\nOSKOtvtG9Rz1Uqdq1SGUngJ79s2a0kb4FZ9zS5n/4v4WJTcfRYF79jAKnX8Gmb7D\nfj9aeKhvk0bFD3DqJk5AA09Y+RwNBEodBldup34XDDXdRp99OqagEUu/JFdRojja\n/5DgHqYeP4u5uHuwaD5SGqznTAqfOUPzJFzQcpCnoAnAWYrG3NVDHvtXaSdclaWy\nbdkHKMhg4ULYlrOd3O0HjZ8Rw1oT7KBr+xs28JGS+ilxj70oml12/2tu/p+8S7MI\ncTw5Z3wFhlpeC7OSoFepyvJaoqNeQPphoiNsDE7VEKpNgCGkbtzzq/Ox1uwDiz8o\n8l28n9t4PNnopHUyLZ5NKlFCS7iG6D7Y+AC/Ogn0UxHWtFa4MKbL+tkIoTGE7EqL\nejR9tHCZUX8StaVLm9TgOhWO85Ql/KEPKGh6Kilx/pavkGEQyhPB2ZZ4CbsqW/ni\nMler8tbqp4OUiX/g62n76HOoJoVjJDOVKpkHbutjbGSBKQM4e9kdYDKAmnjLdbtn\nOs8SIvwDkMCa56Qos/uo\n=hBop\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree b60115302b77be024f159b35f23660443ae528a0\nparent 32196f7a1fd2fcb6e734518c77e6be64a06367d0\nauthor WilliamLuuu <49269990+WilliamLuuu@users.noreply.github.com> 1744211818 +0800\ncommitter GitHub <noreply@github.com> 1744211818 +0800\n\nUpdate TVBox-Proxy.list",
+          "verified_at": "2025-04-09T15:22:02Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/047b66a6bb3893b8b640b9b156f3a47ca864b5a5",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/047b66a6bb3893b8b640b9b156f3a47ca864b5a5",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/047b66a6bb3893b8b640b9b156f3a47ca864b5a5/comments",
+      "author": {
+        "login": "WilliamLuuu",
+        "id": 49269990,
+        "node_id": "MDQ6VXNlcjQ5MjY5OTkw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49269990?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/WilliamLuuu",
+        "html_url": "https://github.com/WilliamLuuu",
+        "followers_url": "https://api.github.com/users/WilliamLuuu/followers",
+        "following_url": "https://api.github.com/users/WilliamLuuu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/WilliamLuuu/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/WilliamLuuu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/WilliamLuuu/subscriptions",
+        "organizations_url": "https://api.github.com/users/WilliamLuuu/orgs",
+        "repos_url": "https://api.github.com/users/WilliamLuuu/repos",
+        "events_url": "https://api.github.com/users/WilliamLuuu/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/WilliamLuuu/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "32196f7a1fd2fcb6e734518c77e6be64a06367d0",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/32196f7a1fd2fcb6e734518c77e6be64a06367d0",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/32196f7a1fd2fcb6e734518c77e6be64a06367d0"
+        }
+      ]
+    },
+    {
+      "sha": "ce5bb7e0ded6ef21c595b506e9773343a8e92326",
+      "node_id": "C_kwDONZ-w7doAKGNlNWJiN2UwZGVkNmVmMjFjNTk1YjUwNmU5NzczMzQzYThlOTIzMjY",
+      "commit": {
+        "author": {
+          "name": "WilliamLuuu",
+          "email": "49269990+WilliamLuuu@users.noreply.github.com",
+          "date": "2025-04-10T13:06:10Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-10T13:06:10Z"
+        },
+        "message": "Update Betting-Direct.list",
+        "tree": {
+          "sha": "fcf903229f6e44a96ab2983e9ad7f4eaab8df711",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/fcf903229f6e44a96ab2983e9ad7f4eaab8df711"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/ce5bb7e0ded6ef21c595b506e9773343a8e92326",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJn98JCCRC1aQ7uu5UhlAAArkIQAClcnEpuME/+d5P2PciydxuZ\nS2/hTXwUiuVDGjWpJ4SLeiKJ8fB/RWerJjSjkek6UM9zMXoZOYIU0/rytpB+GN5f\nseH0foy2+Em+msztLyvNkxAGli402sCTcT6y/TEFQeiySJ6zDWAa6cUquFrLGYZ5\n14zkwCWjLOU2XAS9E4VjTt7rOchJmfQM5PpAlyJlmK4fHfxazquj+4fKGMAmS+X3\nh3gdBBgEMG5+gl4ak4OVNhyIKumM9RTif6iV4AEK2d4fdim2lCd4Rjxzi/vAbNP5\nLBxSzDQtMKE2htr+QikTpdgc8+KMb8Ka1+kIi4XAYKUtI7mDqb28mj4DJ7QQbWDT\npPbh67s1jgST0zoAFbN/Bw4/fCbmyg4ILhqE0Npum7TgHjShoBXaU+zdVc5gK2mg\n8aJCCFojYZKaIpPdcWV8D2CHFBwDUb0fRwlETSHu+QErGsRbmPiG0VxqRRL1bwiT\nuarF4ywyt5U2d+iv1EUu/u4MCpOySOWZr9f0hEZETz09myrkdRPur0VxX4nk8Vnh\nQQudZCtnPQcoqqkFbU4K/mkJ3m2DbwCz6jZW4UIp/EiXRBd8ispA7GrCn7z96Lk7\n3mTdmMjBm5dt0R7/a78MsZIzrlqDDmeZhl4pokG4sZFwZzRvhFXg/qVy1d/qns5I\nQvVggFq3ZkzVLOhLyx/d\n=1ZBx\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree fcf903229f6e44a96ab2983e9ad7f4eaab8df711\nparent 047b66a6bb3893b8b640b9b156f3a47ca864b5a5\nauthor WilliamLuuu <49269990+WilliamLuuu@users.noreply.github.com> 1744290370 +0800\ncommitter GitHub <noreply@github.com> 1744290370 +0800\n\nUpdate Betting-Direct.list",
+          "verified_at": "2025-04-10T13:11:12Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/ce5bb7e0ded6ef21c595b506e9773343a8e92326",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/ce5bb7e0ded6ef21c595b506e9773343a8e92326",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/ce5bb7e0ded6ef21c595b506e9773343a8e92326/comments",
+      "author": {
+        "login": "WilliamLuuu",
+        "id": 49269990,
+        "node_id": "MDQ6VXNlcjQ5MjY5OTkw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49269990?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/WilliamLuuu",
+        "html_url": "https://github.com/WilliamLuuu",
+        "followers_url": "https://api.github.com/users/WilliamLuuu/followers",
+        "following_url": "https://api.github.com/users/WilliamLuuu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/WilliamLuuu/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/WilliamLuuu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/WilliamLuuu/subscriptions",
+        "organizations_url": "https://api.github.com/users/WilliamLuuu/orgs",
+        "repos_url": "https://api.github.com/users/WilliamLuuu/repos",
+        "events_url": "https://api.github.com/users/WilliamLuuu/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/WilliamLuuu/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "047b66a6bb3893b8b640b9b156f3a47ca864b5a5",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/047b66a6bb3893b8b640b9b156f3a47ca864b5a5",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/047b66a6bb3893b8b640b9b156f3a47ca864b5a5"
+        }
+      ]
+    },
+    {
+      "sha": "b4ce26a564c54f99df59c79b63fd2a3a0df05446",
+      "node_id": "C_kwDONZ-w7doAKGI0Y2UyNmE1NjRjNTRmOTlkZjU5Yzc5YjYzZmQyYTNhMGRmMDU0NDY",
+      "commit": {
+        "author": {
+          "name": "WilliamLuuu",
+          "email": "49269990+WilliamLuuu@users.noreply.github.com",
+          "date": "2025-04-14T23:22:10Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-14T23:22:10Z"
+        },
+        "message": "Merge branch 'Aethersailor:main' into main",
+        "tree": {
+          "sha": "ceebd466b2e01a79f908b37a7f9c7ce69c89f21e",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/ceebd466b2e01a79f908b37a7f9c7ce69c89f21e"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/b4ce26a564c54f99df59c79b63fd2a3a0df05446",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJn/ZiiCRC1aQ7uu5UhlAAAdKAQAGTxpWvC8edEOAFsBLdXQiON\nzVQK80n2uuh35jlrST68oFHzi7oSQ87QFwlHDc2g6oTUlCWaGgW4NrazrOAwDjIc\nOrsVJeIjx2LRg4MwWEkObmmBIATpDwwuT0XAvGX5Y04Sk4qloWOTf7QrexXq2oCi\n42LrIFsvnF/Pck0KZRtCHEkSuU6bfm7ze8wv3SADZ3fI3+QYZew6sgCGoOk9ELnf\njOsTuJT5rcyz/ulRZK6evzBKGgFStfrfSd7jKZdz61ntW//GSxFiX/I7XuwltF0d\nrHu3kbQ7ynfXyccHupRTnrZlGnGcIBMLR1SVk3aoDZdg1E77R/bwaRbpQ5+5SDPz\ndqA9Wr20NFER9JWb+dcuuURmfjaPLtob7OTa1BXFlOyp7xvNBOV8B/csflVI24Yj\njSPAnyPunuAtaESEdJXeFcghHF2F6JdVVaDGQTb/5fyHrssrYiWGB4iqtSvml0HA\ntgLwIkaM6RA/J3ZK68eYSwNfRHFhBIQHTnRt9YEeoXedOxWtJP9i8mylYHO3/VRZ\n2Flw82DNv9ZIICdGCodwP95MsTppQ0ZxPK8F2rCs+DjO5LDKDvsVqB68aKjGc0kr\nfjE9xAF3eEGehIRlTt5BB4zlR2Fcx8NEA+SIt4P6ei6S1k5aVNSqrvsmOxaDlj43\nErX3j1sNfme/SE9KK7ik\n=8HEW\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree ceebd466b2e01a79f908b37a7f9c7ce69c89f21e\nparent ce5bb7e0ded6ef21c595b506e9773343a8e92326\nparent 27cbdce67242bf626f21b437c1a8770e8dbf52e1\nauthor WilliamLuuu <49269990+WilliamLuuu@users.noreply.github.com> 1744672930 +0800\ncommitter GitHub <noreply@github.com> 1744672930 +0800\n\nMerge branch 'Aethersailor:main' into main\n",
+          "verified_at": "2025-04-14T23:23:00Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/b4ce26a564c54f99df59c79b63fd2a3a0df05446",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/b4ce26a564c54f99df59c79b63fd2a3a0df05446",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/b4ce26a564c54f99df59c79b63fd2a3a0df05446/comments",
+      "author": {
+        "login": "WilliamLuuu",
+        "id": 49269990,
+        "node_id": "MDQ6VXNlcjQ5MjY5OTkw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49269990?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/WilliamLuuu",
+        "html_url": "https://github.com/WilliamLuuu",
+        "followers_url": "https://api.github.com/users/WilliamLuuu/followers",
+        "following_url": "https://api.github.com/users/WilliamLuuu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/WilliamLuuu/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/WilliamLuuu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/WilliamLuuu/subscriptions",
+        "organizations_url": "https://api.github.com/users/WilliamLuuu/orgs",
+        "repos_url": "https://api.github.com/users/WilliamLuuu/repos",
+        "events_url": "https://api.github.com/users/WilliamLuuu/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/WilliamLuuu/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "ce5bb7e0ded6ef21c595b506e9773343a8e92326",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/ce5bb7e0ded6ef21c595b506e9773343a8e92326",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/ce5bb7e0ded6ef21c595b506e9773343a8e92326"
+        },
+        {
+          "sha": "27cbdce67242bf626f21b437c1a8770e8dbf52e1",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/27cbdce67242bf626f21b437c1a8770e8dbf52e1",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/27cbdce67242bf626f21b437c1a8770e8dbf52e1"
+        }
+      ]
+    },
+    {
+      "sha": "01c4a0b6e1936654e8cb94c7aca7feade78c995f",
+      "node_id": "C_kwDONZ-w7doAKDAxYzRhMGI2ZTE5MzY2NTRlOGNiOTRjN2FjYTdmZWFkZTc4Yzk5NWY",
+      "commit": {
+        "author": {
+          "name": "WilliamLuuu",
+          "email": "49269990+WilliamLuuu@users.noreply.github.com",
+          "date": "2025-04-18T01:00:11Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-18T01:00:11Z"
+        },
+        "message": "Merge branch 'Aethersailor:main' into main",
+        "tree": {
+          "sha": "2b5796a3e5a504560100f2729b23f49281a71f41",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/2b5796a3e5a504560100f2729b23f49281a71f41"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/01c4a0b6e1936654e8cb94c7aca7feade78c995f",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoAaQbCRC1aQ7uu5UhlAAAlDcQAK0MU35DrcqEDJU3z4vqL6hK\nsDltUT2kbhtz6tfan53lXAmTcYapYpACdOCpxNCKkSTWrvNImULAfl8Fw8huMjNf\n4gbFfmkY3/oZNZmiod1QxR+aaVlCrX2+g+bxAxB0tU6RXNqjC2kibhDktzJ/+HR0\nGFV2F0gAIpZEyxunF1/GriEmXjksLI6M8aKEFZZYUg8p49bTACAC4P8dNpqH502X\nhBhtFalo3J/n+Cz9Kl6VJ95nPw6AalNPXrDZ47uwdgkjRqB+bFH2FUIMDj1Oeoru\nELwhyJ+sq7ROUiZGXOd1b19hFFZc8MRJ0xcLajmZEFiffLMba2CB1e8vhd8k5WvI\nOLS599ju0pmn02OI8HwwAmwoPCEwWm5oGyAyC/uYCItnuKR20B4mMVknhfdk2jDA\n+7shM9HIA7TaO9XXnHSo7EktLJdog2jzbNAlJmNkeGDCrp6DozbRHYTSsuF8nPXW\nJz4cl58x9WNB3ZSYn8T52BizKHjUbW/pQq2XQf4fG4zU4UBBNGLZ1OwFOYjhNhri\nDXY+8ilA9g659NjyozLg2qpAUxNXh4nzByiRg9pToDgssySEHHRkv9vn4PzXWtuG\nLB0wDb8vSxX6sPmzJ676v6QUq7CgKHCaJjnOsHzUtGr+ZZWVj3Iz6Jw91xErfMXs\nm4muDJKSJBjvPSTzqsy8\n=5ihs\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree 2b5796a3e5a504560100f2729b23f49281a71f41\nparent b4ce26a564c54f99df59c79b63fd2a3a0df05446\nparent 7bbd176de8424c7cc6e84dc7f7377d341b683435\nauthor WilliamLuuu <49269990+WilliamLuuu@users.noreply.github.com> 1744938011 +0800\ncommitter GitHub <noreply@github.com> 1744938011 +0800\n\nMerge branch 'Aethersailor:main' into main\n",
+          "verified_at": "2025-04-18T01:05:14Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/01c4a0b6e1936654e8cb94c7aca7feade78c995f",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/01c4a0b6e1936654e8cb94c7aca7feade78c995f",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/01c4a0b6e1936654e8cb94c7aca7feade78c995f/comments",
+      "author": {
+        "login": "WilliamLuuu",
+        "id": 49269990,
+        "node_id": "MDQ6VXNlcjQ5MjY5OTkw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49269990?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/WilliamLuuu",
+        "html_url": "https://github.com/WilliamLuuu",
+        "followers_url": "https://api.github.com/users/WilliamLuuu/followers",
+        "following_url": "https://api.github.com/users/WilliamLuuu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/WilliamLuuu/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/WilliamLuuu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/WilliamLuuu/subscriptions",
+        "organizations_url": "https://api.github.com/users/WilliamLuuu/orgs",
+        "repos_url": "https://api.github.com/users/WilliamLuuu/repos",
+        "events_url": "https://api.github.com/users/WilliamLuuu/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/WilliamLuuu/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "b4ce26a564c54f99df59c79b63fd2a3a0df05446",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/b4ce26a564c54f99df59c79b63fd2a3a0df05446",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/b4ce26a564c54f99df59c79b63fd2a3a0df05446"
+        },
+        {
+          "sha": "7bbd176de8424c7cc6e84dc7f7377d341b683435",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/7bbd176de8424c7cc6e84dc7f7377d341b683435",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/7bbd176de8424c7cc6e84dc7f7377d341b683435"
+        }
+      ]
+    },
+    {
+      "sha": "6a80990a9e79af82d7334fa47e544d18a6b0eb23",
+      "node_id": "C_kwDONZ-w7doAKDZhODA5OTBhOWU3OWFmODJkNzMzNGZhNDdlNTQ0ZDE4YTZiMGViMjM",
+      "commit": {
+        "author": {
+          "name": "WilliamLuuu",
+          "email": "49269990+WilliamLuuu@users.noreply.github.com",
+          "date": "2025-04-18T01:02:13Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-18T01:02:13Z"
+        },
+        "message": "Update Betting-Direct.list",
+        "tree": {
+          "sha": "fa6039984e00d42ce1499740b3f823c000a5a29a",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/fa6039984e00d42ce1499740b3f823c000a5a29a"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/6a80990a9e79af82d7334fa47e544d18a6b0eb23",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoAaSVCRC1aQ7uu5UhlAAAVZsQABRR5kFH60bsQUNpzM/+uhgv\njdtb3RtrjfaAVSHrHEckS35c+7fFsJ+biQrvng8JAFQ1Hkf4amztnuGPCm0rawRR\nMNUyKUco67jWvtV+mEQc+M8P1rAkLaPUQu6fYadiW5m5zQt2obp/ZEjdIMRmq6A6\nW1KAU1Mvd56WrNtO+0I4QalAAay8JoL4q0Bwhlq9pak+kH0psLbwWS0AJUQjyxtI\nyGklrGZUE2v6xXNMm4kxclm6ryJEHfvV0XaTEVVSE0zoengYZ81+tE98+uZ3UJlS\nS2TSSu3INwpxyj5KXPNXjgKCz0RPAdj944xP7NqvjqJ55maUlCEiBpzCaiZsUhex\nq2tef6fXB7UI0PpUWqyWfPa6ktlsHRQv5XP1/9UIc9LipcM7xdZOQkyDo2n1oOB9\nHnNc3/JqilDkubOdLEz2nc6401Xs45nfj8Woxg2B6OaMypiChUGd4uFx+/pDa9QH\n/8HH2if8KT+1+9IARd1aE8YqCUfxoDdePblh7wSiLlpQgf057RbkTO7lzgGYnhp/\nZcRFbBPte1Dit0FPvQzJz4EfayipXXnQM7UPI1au7dg8ORDSLmIGvRthuUttEbY3\nSCFEb+DvbwHjIC66U6Znn958nOE3uHCrpuTLhAPLGUnM3u7uktltfExiS+4QdWz7\n/nItUoV2S50xgtQkeuAT\n=ZV1Y\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree fa6039984e00d42ce1499740b3f823c000a5a29a\nparent 01c4a0b6e1936654e8cb94c7aca7feade78c995f\nauthor WilliamLuuu <49269990+WilliamLuuu@users.noreply.github.com> 1744938133 +0800\ncommitter GitHub <noreply@github.com> 1744938133 +0800\n\nUpdate Betting-Direct.list",
+          "verified_at": "2025-04-18T01:07:15Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/6a80990a9e79af82d7334fa47e544d18a6b0eb23",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/6a80990a9e79af82d7334fa47e544d18a6b0eb23",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/6a80990a9e79af82d7334fa47e544d18a6b0eb23/comments",
+      "author": {
+        "login": "WilliamLuuu",
+        "id": 49269990,
+        "node_id": "MDQ6VXNlcjQ5MjY5OTkw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49269990?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/WilliamLuuu",
+        "html_url": "https://github.com/WilliamLuuu",
+        "followers_url": "https://api.github.com/users/WilliamLuuu/followers",
+        "following_url": "https://api.github.com/users/WilliamLuuu/following{/other_user}",
+        "gists_url": "https://api.github.com/users/WilliamLuuu/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/WilliamLuuu/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/WilliamLuuu/subscriptions",
+        "organizations_url": "https://api.github.com/users/WilliamLuuu/orgs",
+        "repos_url": "https://api.github.com/users/WilliamLuuu/repos",
+        "events_url": "https://api.github.com/users/WilliamLuuu/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/WilliamLuuu/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "01c4a0b6e1936654e8cb94c7aca7feade78c995f",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/01c4a0b6e1936654e8cb94c7aca7feade78c995f",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/01c4a0b6e1936654e8cb94c7aca7feade78c995f"
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "sha": "048810bc7074ffeb97f125c6c7de758c6abb0876",
+      "filename": "cfg/Custom_Clash.ini",
+      "status": "modified",
+      "additions": 22,
+      "deletions": 3,
+      "changes": 25,
+      "blob_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/6a80990a9e79af82d7334fa47e544d18a6b0eb23/cfg%2FCustom_Clash.ini",
+      "raw_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/raw/6a80990a9e79af82d7334fa47e544d18a6b0eb23/cfg%2FCustom_Clash.ini",
+      "contents_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/contents/cfg%2FCustom_Clash.ini?ref=6a80990a9e79af82d7334fa47e544d18a6b0eb23",
+      "patch": "@@ -1,19 +1,31 @@\n ;Custom_OpenClash_Rules\n ;全分组防 DNS 泄漏订阅转换模板\n ;作者：https://github.com/Aethersailor\n-;项目地址：https://github.com/Aethersailor/Custom_OpenClash_Rules\n-;基于 ACL4SSR 模板魔改而来，感谢原作者！\n+;二改：https://github.com/WilliamLuuu\n+;项目地址：https://github.com/WilliamLuuu/Custom_OpenClash_Rules\n+;基于 ACL4SSR 模板魔改而来，感谢原作者ACL4SSR及Aethersailor！\n ;<必须>搭配本项目配套教程，实现最佳化的 OpenClash 使用效果！\n ;教程：https://github.com/Aethersailor/Custom_OpenClash_Rules/wiki/OpenClash-%E8%AE%BE%E7%BD%AE%E6%96%B9%E6%A1%88\n ;有问题可提 issue，或者加入本项目 Telegram 群组进行讨论\n ;Telegram 群组：https://t.me/custom_openclash_rules_group\n ;Telegram 通知频道：https://t.me/custom_openclash_rules\n \n+\n [custom]\n ;设置规则标志位\n ;以下规则，按照从上往下的顺序遍历，优先命中上位规则，规则重复无影响\n ;修改顺序会影响分流效果\n-\n+;自定义标志位\n+ruleset=🎯 全球直连,https://raw.githubusercontent.com/WilliamLuuu/Custom_OpenClash_Rules/refs/heads/main/rule/Score-Direct.list,28800\n+ruleset=🎯 全球直连,https://raw.githubusercontent.com/WilliamLuuu/Custom_OpenClash_Rules/refs/heads/main/rule/Betting-Direct.list,28800\n+ruleset=🎯 全球直连,https://raw.githubusercontent.com/WilliamLuuu/Custom_OpenClash_Rules/refs/heads/main/rule/VPN-NiceDuck.list,28800\n+ruleset=🎯 全球直连,https://raw.githubusercontent.com/WilliamLuuu/Custom_OpenClash_Rules/refs/heads/main/rule/VPN-LyreBird.list,28800\n+ruleset=🎯 全球直连,https://raw.githubusercontent.com/WilliamLuuu/Custom_OpenClash_Rules/refs/heads/main/rule/Emby-LyreBird-Direct.list,28800\n+ruleset=🎥 LyreBirdEmby,https://raw.githubusercontent.com/WilliamLuuu/Custom_OpenClash_Rules/refs/heads/main/rule/Emby-LyreBird-Proxy.list,28800\n+ruleset=🎥 NiceDuckEmby,https://raw.githubusercontent.com/WilliamLuuu/Custom_OpenClash_Rules/refs/heads/main/rule/Emby-NiceDuck.list,28800\n+ruleset=🎮 Betting,https://raw.githubusercontent.com/WilliamLuuu/Custom_OpenClash_Rules/refs/heads/main/rule/Betting-Proxy.list,28800\n+ruleset=🎮 Betting,https://raw.githubusercontent.com/WilliamLuuu/Custom_OpenClash_Rules/refs/heads/main/rule/Score-Proxy.list,28800\n+;自定义标志位\n ruleset=🎯 全球直连,[]GEOSITE,private\n ruleset=🎯 全球直连,[]GEOIP,private,no-resolve\n ruleset=🎯 全球直连,https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Custom_Direct.list,28800\n@@ -94,6 +106,13 @@ custom_proxy_group=Ⓜ️ 微软服务`select`[]🎯 全球直连`[]🇭🇰 香\n custom_proxy_group=🎮 游戏平台`select`[]🎯 全球直连`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇼🇸 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 手动选择`[]♻️ 自动选择\n custom_proxy_group=🎮 Steam`select`[]🎯 全球直连`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇼🇸 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 手动选择`[]♻️ 自动选择`.*\n custom_proxy_group=🚀 测速工具`select`[]🎯 全球直连`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇼🇸 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 手动选择`[]♻️ 自动选择`.*\n+\n+;自定义添加标志位\n+custom_proxy_group=🎮 Betting`select`[]♻️ 自动选择`[]🚀 手动选择`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇼🇸 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`.*\n+custom_proxy_group=🎥 LyreBirdEmby`select`(EMBY|Emby|emby)`[]🚀 手动选择`[]♻️ 自动选择`[]🎯 全球直连`https://cp.cloudflare.com/generate_204`300,,50\n+custom_proxy_group=🎥 NiceDuckEmby`select`(EMBY|Emby|emby)`[]🚀 手动选择`[]♻️ 自动选择`[]🎯 全球直连`https://cp.cloudflare.com/generate_204`300,,50\n+;自定义添加标志位\n+\n custom_proxy_group=🐟 漏网之鱼`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇼🇸 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 手动选择`[]♻️ 自动选择`[]🎯 全球直连`.*\n custom_proxy_group=🇭🇰 香港节点`url-test`(港|HK|hk|Hong Kong|HongKong|hongkong|深港)`https://cp.cloudflare.com/generate_204`300,,50\n custom_proxy_group=🇺🇸 美国节点`url-test`(美|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|US|United States|UnitedStates)`https://cp.cloudflare.com/generate_204`300,,50"
+    },
+    {
+      "sha": "1e9684b3e74fbef1b6b31b5b7d1bd2baa8f4a1a2",
+      "filename": "cfg/Custom_Clash_Mainland.ini",
+      "status": "modified",
+      "additions": 22,
+      "deletions": 3,
+      "changes": 25,
+      "blob_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/6a80990a9e79af82d7334fa47e544d18a6b0eb23/cfg%2FCustom_Clash_Mainland.ini",
+      "raw_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/raw/6a80990a9e79af82d7334fa47e544d18a6b0eb23/cfg%2FCustom_Clash_Mainland.ini",
+      "contents_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/contents/cfg%2FCustom_Clash_Mainland.ini?ref=6a80990a9e79af82d7334fa47e544d18a6b0eb23",
+      "patch": "@@ -1,19 +1,31 @@\n ;Custom_OpenClash_Rules\n ;全分组防 DNS 泄漏订阅转换模板\n ;作者：https://github.com/Aethersailor\n-;项目地址：https://github.com/Aethersailor/Custom_OpenClash_Rules\n-;基于 ACL4SSR 模板魔改而来，感谢原作者！\n+;二改：https://github.com/WilliamLuuu\n+;项目地址：https://github.com/WilliamLuuu/Custom_OpenClash_Rules\n+;基于 ACL4SSR 模板魔改而来，感谢原作者ACL4SSR及Aethersailor！\n ;<必须>搭配本项目配套教程，实现最佳化的 OpenClash 使用效果！\n ;教程：https://github.com/Aethersailor/Custom_OpenClash_Rules/wiki/OpenClash-%E8%AE%BE%E7%BD%AE%E6%96%B9%E6%A1%88\n ;有问题可提 issue，或者加入本项目 Telegram 群组进行讨论\n ;Telegram 群组：https://t.me/custom_openclash_rules_group\n ;Telegram 通知频道：https://t.me/custom_openclash_rules\n \n+\n [custom]\n ;设置规则标志位\n ;以下规则，按照从上往下的顺序遍历，优先命中上位规则，规则重复无影响\n ;修改顺序会影响分流效果\n-\n+;自定义标志位\n+ruleset=🎯 全球直连,https://gh-proxy.com/https://raw.githubusercontent.com/WilliamLuuu/Custom_OpenClash_Rules/refs/heads/main/rule/Score-Direct.list,28800\n+ruleset=🎯 全球直连,https://gh-proxy.com/https://raw.githubusercontent.com/WilliamLuuu/Custom_OpenClash_Rules/refs/heads/main/rule/Betting-Direct.list,28800\n+ruleset=🎯 全球直连,https://gh-proxy.com/https://raw.githubusercontent.com/WilliamLuuu/Custom_OpenClash_Rules/refs/heads/main/rule/VPN-NiceDuck.list,28800\n+ruleset=🎯 全球直连,https://gh-proxy.com/https://raw.githubusercontent.com/WilliamLuuu/Custom_OpenClash_Rules/refs/heads/main/rule/VPN-LyreBird.list,28800\n+ruleset=🎯 全球直连,https://gh-proxy.com/https://raw.githubusercontent.com/WilliamLuuu/Custom_OpenClash_Rules/refs/heads/main/rule/Emby-LyreBird-Direct.list,28800\n+ruleset=🎥 LyreBirdEmby,https://gh-proxy.com/https://raw.githubusercontent.com/WilliamLuuu/Custom_OpenClash_Rules/refs/heads/main/rule/Emby-LyreBird-Proxy.list,28800\n+ruleset=🎥 NiceDuckEmby,https://gh-proxy.com/https://raw.githubusercontent.com/WilliamLuuu/Custom_OpenClash_Rules/refs/heads/main/rule/Emby-NiceDuck.list,28800\n+ruleset=🎮 Betting,https://gh-proxy.com/https://raw.githubusercontent.com/WilliamLuuu/Custom_OpenClash_Rules/refs/heads/main/rule/Betting-Proxy.list,28800\n+ruleset=🎮 Betting,https://gh-proxy.com/https://raw.githubusercontent.com/WilliamLuuu/Custom_OpenClash_Rules/refs/heads/main/rule/Score-Proxy.list,28800\n+;自定义标志位\n ruleset=🎯 全球直连,[]GEOSITE,private\n ruleset=🎯 全球直连,[]GEOIP,private,no-resolve\n ruleset=🎯 全球直连,https://gh-proxy.com/https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Custom_Direct.list,28800\n@@ -94,6 +106,13 @@ custom_proxy_group=Ⓜ️ 微软服务`select`[]🎯 全球直连`[]🇭🇰 香\n custom_proxy_group=🎮 游戏平台`select`[]🎯 全球直连`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇼🇸 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 手动选择`[]♻️ 自动选择\n custom_proxy_group=🎮 Steam`select`[]🎯 全球直连`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇼🇸 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 手动选择`[]♻️ 自动选择`.*\n custom_proxy_group=🚀 测速工具`select`[]🎯 全球直连`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇼🇸 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 手动选择`[]♻️ 自动选择`.*\n+\n+;自定义添加标志位\n+custom_proxy_group=🎮 Betting`select`[]♻️ 自动选择`[]🚀 手动选择`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇼🇸 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`.*\n+custom_proxy_group=🎥 LyreBirdEmby`select`(EMBY|Emby|emby)`[]🚀 手动选择`[]♻️ 自动选择`[]🎯 全球直连`https://cp.cloudflare.com/generate_204`300,,50\n+custom_proxy_group=🎥 NiceDuckEmby`select`(EMBY|Emby|emby)`[]🚀 手动选择`[]♻️ 自动选择`[]🎯 全球直连`https://cp.cloudflare.com/generate_204`300,,50\n+;自定义添加标志位\n+\n custom_proxy_group=🐟 漏网之鱼`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇼🇸 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 手动选择`[]♻️ 自动选择`[]🎯 全球直连`.*\n custom_proxy_group=🇭🇰 香港节点`url-test`(港|HK|hk|Hong Kong|HongKong|hongkong|深港)`https://cp.cloudflare.com/generate_204`300,,50\n custom_proxy_group=🇺🇸 美国节点`url-test`(美|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|US|United States|UnitedStates)`https://cp.cloudflare.com/generate_204`300,,50"
+    },
+    {
+      "sha": "f2c6cad084cd42d6560801843099aaf0248861af",
+      "filename": "rule/Betting-Direct.list",
+      "status": "added",
+      "additions": 83,
+      "deletions": 0,
+      "changes": 83,
+      "blob_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/6a80990a9e79af82d7334fa47e544d18a6b0eb23/rule%2FBetting-Direct.list",
+      "raw_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/raw/6a80990a9e79af82d7334fa47e544d18a6b0eb23/rule%2FBetting-Direct.list",
+      "contents_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/contents/rule%2FBetting-Direct.list?ref=6a80990a9e79af82d7334fa47e544d18a6b0eb23",
+      "patch": "@@ -0,0 +1,83 @@\n+# NAME: Betting-Direct\n+# AUTHOR: WilliamLuuu\n+# REPO: https://github.com/WilliamLuuu/Custom_OpenClash_Rules\n+# 大陆境内博彩直连域名列表，来自个人收集\n+\n+\n+# IM体育/电竞\n+DOMAIN-KEYWORD,imdj\n+DOMAIN-KEYWORD,imes\n+DOMAIN-KEYWORD,imsb\n+DOMAIN-KEYWORD,mlycdn\n+DOMAIN-KEYWORD,roshan\n+DOMAIN-KEYWORD,silver01\n+DOMAIN-KEYWORD,hfxg\n+DOMAIN-KEYWORD,qlbig\n+DOMAIN-KEYWORD,csapi\n+DOMAIN-KEYWORD,imgeo\n+DOMAIN-KEYWORD,im-sentry\n+DOMAIN-KEYWORD,esportstatspro\n+DOMAIN-KEYWORD,bmyy520\n+DOMAIN-KEYWORD,ipis-cdn\n+DOMAIN-KEYWORD,utoyen\n+DOMAIN-KEYWORD,flbzndj\n+  \n+# NG28南宫28\n+DOMAIN-KEYWORD,ng28\n+DOMAIN-KEYWORD,ng666\n+DOMAIN-KEYWORD,ngapi\n+DOMAIN-KEYWORD,csapi\n+DOMAIN-KEYWORD,wsapi\n+DOMAIN-KEYWORD,sxwenying\n+DOMAIN-KEYWORD,vipzclm\n+DOMAIN-KEYWORD,qmrtc\n+DOMAIN-SUFFIX,rk58gd6v.com\n+DOMAIN-KEYWORD,ngws\n+DOMAIN-KEYWORD,tfngrk\n+DOMAIN-KEYWORD,wsngrk\n+DOMAIN-KEYWORD,ng388\n+DOMAIN-KEYWORD,ng688\n+DOMAIN-KEYWORD,delhva\n+DOMAIN-KEYWORD,ag8gtt\n+DOMAIN-KEYWORD,wso2s\n+DOMAIN-KEYWORD,ecypufkx\n+  \n+# 1JJ一竞技\n+DOMAIN-KEYWORD,1jj\n+DOMAIN-KEYWORD,jj1\n+DOMAIN-KEYWORD,yijingji\n+DOMAIN-KEYWORD,1jingji\n+DOMAIN-KEYWORD,djsjb\n+DOMAIN-KEYWORD,ilustrepro\n+DOMAIN-KEYWORD,ajj123\n+DOMAIN-KEYWORD,newsbaidu\n+DOMAIN-KEYWORD,news1baidu\n+DOMAIN-SUFFIX,cgi-baidu.com\n+DOMAIN-KEYWORD,wsoss\n+DOMAIN-KEYWORD,cloudfront\n+\n+\n+  \n+# sb沙巴\n+DOMAIN-KEYWORD,mnp4784\n+DOMAIN-KEYWORD,a2q2\n+DOMAIN-KEYWORD,trivenzio\n+DOMAIN-KEYWORD,sddolo\n+  \n+# Betboom.ru\n+#DOMAIN-KEYWORD,betboom\n+DOMAIN-KEYWORD,sporthub\n+  \n+  \n+# Raybet雷竞技\n+DOMAIN-KEYWORD,esportsgameinforay\n+DOMAIN-KEYWORD,freestaticsasia\n+DOMAIN-KEYWORD,365betlink\n+DOMAIN-KEYWORD,365raylinks\n+DOMAIN-KEYWORD,365raylines\n+DOMAIN-KEYWORD,esportsworldlink\n+DOMAIN-SUFFIX,tecent.gg\n+\n+\n+# Bet365\n+DOMAIN-KEYWORD,365365"
+    },
+    {
+      "sha": "a7f4a83a12e894575150cbff9fc4328cb2ace28a",
+      "filename": "rule/Betting-Proxy.list",
+      "status": "added",
+      "additions": 7,
+      "deletions": 0,
+      "changes": 7,
+      "blob_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/6a80990a9e79af82d7334fa47e544d18a6b0eb23/rule%2FBetting-Proxy.list",
+      "raw_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/raw/6a80990a9e79af82d7334fa47e544d18a6b0eb23/rule%2FBetting-Proxy.list",
+      "contents_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/contents/rule%2FBetting-Proxy.list?ref=6a80990a9e79af82d7334fa47e544d18a6b0eb23",
+      "patch": "@@ -0,0 +1,7 @@\n+# NAME: Betting-Proxy\r\n+# AUTHOR: WilliamLuuu\r\n+# REPO: https://github.com/WilliamLuuu/Custom_OpenClash_Rules\r\n+# 博彩代理域名列表，来自个人收集\r\n+\r\n+# Betboom.ru\r\n+DOMAIN-KEYWORD,betboom\r"
+    },
+    {
+      "sha": "290e5186ff4cc5ca9a36de30e1379823363edf83",
+      "filename": "rule/Emby-LyreBird-Direct.list",
+      "status": "added",
+      "additions": 7,
+      "deletions": 0,
+      "changes": 7,
+      "blob_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/6a80990a9e79af82d7334fa47e544d18a6b0eb23/rule%2FEmby-LyreBird-Direct.list",
+      "raw_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/raw/6a80990a9e79af82d7334fa47e544d18a6b0eb23/rule%2FEmby-LyreBird-Direct.list",
+      "contents_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/contents/rule%2FEmby-LyreBird-Direct.list?ref=6a80990a9e79af82d7334fa47e544d18a6b0eb23",
+      "patch": "@@ -0,0 +1,7 @@\n+# NAME: Emby-LyreBird-Direct\n+# AUTHOR: WilliamLuuu\n+# REPO: https://github.com/WilliamLuuu/Custom_OpenClash_Rules\n+# 机场服Emby直连域名列表，来自个人收集\n+\n+# LyreBirdEmby\n+DOMAIN,cdn.lyrebirdemby.com"
+    },
+    {
+      "sha": "8949bb4ebd0baa8748afe194ed58cc866860b94e",
+      "filename": "rule/Emby-LyreBird-Proxy.list",
+      "status": "added",
+      "additions": 8,
+      "deletions": 0,
+      "changes": 8,
+      "blob_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/6a80990a9e79af82d7334fa47e544d18a6b0eb23/rule%2FEmby-LyreBird-Proxy.list",
+      "raw_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/raw/6a80990a9e79af82d7334fa47e544d18a6b0eb23/rule%2FEmby-LyreBird-Proxy.list",
+      "contents_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/contents/rule%2FEmby-LyreBird-Proxy.list?ref=6a80990a9e79af82d7334fa47e544d18a6b0eb23",
+      "patch": "@@ -0,0 +1,8 @@\n+# NAME: Emby-LyreBird-Proxy\r\n+# AUTHOR: WilliamLuuu\r\n+# REPO: https://github.com/WilliamLuuu/Custom_OpenClash_Rules\r\n+# 机场服Emby代理域名列表，来自个人收集\r\n+\r\n+# LyreBirdEmby\r\n+DOMAIN,inside.lyrebirdemby.com\r\n+# 直连线路为cdn.lyrebirdemby.com\r"
+    },
+    {
+      "sha": "f96550d590841111755467ca23a9b324a3c005d3",
+      "filename": "rule/Emby-NiceDuck.list",
+      "status": "added",
+      "additions": 10,
+      "deletions": 0,
+      "changes": 10,
+      "blob_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/6a80990a9e79af82d7334fa47e544d18a6b0eb23/rule%2FEmby-NiceDuck.list",
+      "raw_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/raw/6a80990a9e79af82d7334fa47e544d18a6b0eb23/rule%2FEmby-NiceDuck.list",
+      "contents_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/contents/rule%2FEmby-NiceDuck.list?ref=6a80990a9e79af82d7334fa47e544d18a6b0eb23",
+      "patch": "@@ -0,0 +1,10 @@\n+# NAME: Emby-NiceDuck\r\n+# AUTHOR: WilliamLuuu\r\n+# REPO: https://github.com/WilliamLuuu/Custom_OpenClash_Rules\r\n+# 机场服Emby代理域名列表，来自个人收集\r\n+\r\n+# NiceDuckEmby\r\n+DOMAIN,dpxcf.niceduck.lol\r\n+DOMAIN,dpxcdn.niceduck.lol\r\n+DOMAIN,cf.niceduck.lol\r\n+DOMAIN,jcf.niceduck.lol\r"
+    },
+    {
+      "sha": "e4e6c937c44ef0d000cd5cf46cecbcff93fbb4e3",
+      "filename": "rule/HKAPP-AlipayHK.list",
+      "status": "added",
+      "additions": 7,
+      "deletions": 0,
+      "changes": 7,
+      "blob_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/6a80990a9e79af82d7334fa47e544d18a6b0eb23/rule%2FHKAPP-AlipayHK.list",
+      "raw_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/raw/6a80990a9e79af82d7334fa47e544d18a6b0eb23/rule%2FHKAPP-AlipayHK.list",
+      "contents_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/contents/rule%2FHKAPP-AlipayHK.list?ref=6a80990a9e79af82d7334fa47e544d18a6b0eb23",
+      "patch": "@@ -0,0 +1,7 @@\n+# NAME: HKAPP-AlipayHK\r\n+# AUTHOR: WilliamLuuu\r\n+# REPO: https://github.com/WilliamLuuu/Custom_OpenClash_Rules\r\n+# 香港AlipayHK代理域名列表，来自个人收集\r\n+\r\n+# AlipayHK\r\n+DOMAIN-SUFFIX,alipay.hk\n\\ No newline at end of file"
+    },
+    {
+      "sha": "146b6ec2680ee60b0e5846b59f4418736ef0102c",
+      "filename": "rule/Score-Direct.list",
+      "status": "added",
+      "additions": 7,
+      "deletions": 0,
+      "changes": 7,
+      "blob_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/6a80990a9e79af82d7334fa47e544d18a6b0eb23/rule%2FScore-Direct.list",
+      "raw_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/raw/6a80990a9e79af82d7334fa47e544d18a6b0eb23/rule%2FScore-Direct.list",
+      "contents_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/contents/rule%2FScore-Direct.list?ref=6a80990a9e79af82d7334fa47e544d18a6b0eb23",
+      "patch": "@@ -0,0 +1,7 @@\n+# NAME: Score-Direct\r\n+# AUTHOR: WilliamLuuu\r\n+# REPO: https://github.com/WilliamLuuu/Custom_OpenClash_Rules\r\n+# 比分网直连域名列表，来自个人收集\r\n+\r\n+# Score-Direct\r\n+DOMAIN-SUFFIX,esports8.com\r"
+    },
+    {
+      "sha": "35cc88a1a8fb9248ecfb4b60ad68982fe420c5e9",
+      "filename": "rule/Score-Proxy.list",
+      "status": "added",
+      "additions": 10,
+      "deletions": 0,
+      "changes": 10,
+      "blob_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/6a80990a9e79af82d7334fa47e544d18a6b0eb23/rule%2FScore-Proxy.list",
+      "raw_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/raw/6a80990a9e79af82d7334fa47e544d18a6b0eb23/rule%2FScore-Proxy.list",
+      "contents_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/contents/rule%2FScore-Proxy.list?ref=6a80990a9e79af82d7334fa47e544d18a6b0eb23",
+      "patch": "@@ -0,0 +1,10 @@\n+# NAME: Score-Proxy\r\n+# AUTHOR: WilliamLuuu\r\n+# REPO: https://github.com/WilliamLuuu/Custom_OpenClash_Rules\r\n+# 比分网代理域名列表，来自个人收集\r\n+\r\n+# Cross.bet\r\n+DOMAIN-SUFFIX,cross.bet\r\n+\r\n+# andydanger.github.io/aureom.github.io\r\n+DOMAIN-SUFFIX,lolesports.com\n\\ No newline at end of file"
+    },
+    {
+      "sha": "becfbbf71343fe88dfe2bf50fc89e7d05f9452e8",
+      "filename": "rule/TVBox-Proxy.list",
+      "status": "added",
+      "additions": 7,
+      "deletions": 0,
+      "changes": 7,
+      "blob_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/6a80990a9e79af82d7334fa47e544d18a6b0eb23/rule%2FTVBox-Proxy.list",
+      "raw_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/raw/6a80990a9e79af82d7334fa47e544d18a6b0eb23/rule%2FTVBox-Proxy.list",
+      "contents_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/contents/rule%2FTVBox-Proxy.list?ref=6a80990a9e79af82d7334fa47e544d18a6b0eb23",
+      "patch": "@@ -0,0 +1,7 @@\n+# NAME: TVBox-Proxy\n+# AUTHOR: WilliamLuuu\n+# REPO: https://github.com/WilliamLuuu/Custom_OpenClash_Rules\n+# TVBox接口代理域名列表，来自个人收集\n+\n+# 饭太硬为直连（DNS配置可能出错）\n+# DOMAIN-SUFFIX,xn--sss604efuw.com"
+    },
+    {
+      "sha": "a1aa6d0b015b5e0c3621b4ca5c02c563b0ce9dca",
+      "filename": "rule/VPN-LyreBird.list",
+      "status": "added",
+      "additions": 8,
+      "deletions": 0,
+      "changes": 8,
+      "blob_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/6a80990a9e79af82d7334fa47e544d18a6b0eb23/rule%2FVPN-LyreBird.list",
+      "raw_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/raw/6a80990a9e79af82d7334fa47e544d18a6b0eb23/rule%2FVPN-LyreBird.list",
+      "contents_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/contents/rule%2FVPN-LyreBird.list?ref=6a80990a9e79af82d7334fa47e544d18a6b0eb23",
+      "patch": "@@ -0,0 +1,8 @@\n+# NAME: VPN-LyreBird\r\n+# AUTHOR: WilliamLuuu\r\n+# REPO: https://github.com/WilliamLuuu/Custom_OpenClash_Rules\r\n+# LyreBirdVPN域名列表，来自个人收集\r\n+\r\n+\r\n+# LyreBirdVPN\r\n+DOMAIN-SUFFIX,ppooqq.top\r"
+    },
+    {
+      "sha": "af45ab807772bdfe32ae14b98ac8c4a7f84e9229",
+      "filename": "rule/VPN-NiceDuck.list",
+      "status": "added",
+      "additions": 7,
+      "deletions": 0,
+      "changes": 7,
+      "blob_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/6a80990a9e79af82d7334fa47e544d18a6b0eb23/rule%2FVPN-NiceDuck.list",
+      "raw_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/raw/6a80990a9e79af82d7334fa47e544d18a6b0eb23/rule%2FVPN-NiceDuck.list",
+      "contents_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/contents/rule%2FVPN-NiceDuck.list?ref=6a80990a9e79af82d7334fa47e544d18a6b0eb23",
+      "patch": "@@ -0,0 +1,7 @@\n+# NAME: VPN-NiceDuck\r\n+# AUTHOR: WilliamLuuu\r\n+# REPO: https://github.com/WilliamLuuu/Custom_OpenClash_Rules\r\n+# NiceDuckVPN机场域名列表，来自个人收集\r\n+\r\n+# NiceDuckVPN\r\n+DOMAIN-SUFFIX,niceduck.me\r"
+    }
+  ]
+}

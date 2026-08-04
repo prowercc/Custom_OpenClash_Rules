@@ -1,0 +1,34 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4AiWbT",
+    "number": 311,
+    "title": "github直连相关",
+    "body": "浙江电信宽带，关闭OPENCLASH可以直连github，可以裸下geoip之类的文件。开启OPENCLASH后，在控制台将github设为直连后，反而无法访问了，必须走代理，geoip也没法更新了。这是什么情况",
+    "bodyHTML": "<p dir=\"auto\">浙江电信宽带，关闭OPENCLASH可以直连github，可以裸下geoip之类的文件。开启OPENCLASH后，在控制台将github设为直连后，反而无法访问了，必须走代理，geoip也没法更新了。这是什么情况</p>",
+    "createdAt": "2025-10-09T14:26:45Z",
+    "updatedAt": "2025-10-12T06:28:59Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/311",
+    "author": {
+      "login": "zjmsjla"
+    },
+    "category": {
+      "name": "Q&A",
+      "slug": "q-a"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4A33yM",
+      "body": "dns解析问题，nameserver解析了错误的github地址",
+      "bodyHTML": "<p dir=\"auto\">dns解析问题，nameserver解析了错误的github地址</p>",
+      "createdAt": "2025-10-10T10:56:30Z",
+      "updatedAt": "2025-10-10T10:56:31Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Aethersailor"
+      },
+      "replies": []
+    }
+  ]
+}

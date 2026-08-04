@@ -1,0 +1,21 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4Ag40P",
+    "number": 267,
+    "title": "📢 规则机器人已上线",
+    "body": "本项目直连域名自动添加机器人已上线！\r\n\r\nhttps://t.me/asailor_rulebot\r\n\r\n📌 当前功能：\r\n 1. 🔍 查询域名是否已存在\r\n数据源：GEOSITE:CN + 本项目直连规则\r\n 2. ➕ 添加域名到本项目直连规则\r\n自动根据预设条件判断是否可加入\r\n\r\n📌 当前仅支持添加国内域名\r\n以后再遇到国内冷门域名，直接发给机器人即可添加\r\n\r\n由于当前是首个测试版本，暂时设置了每个人每小时最多添加 50 个域名的限制，以后会逐步放开\r\n\r\n📦 支持自行部署维护自己的远程规则文件（Docker 镜像）：\r\n🔗 https://hub.docker.com/r/aethersailor/rule-bot\r\n仅需修改 docker-compose.yml 文件，填入自己的 Token 等参数即可",
+    "bodyHTML": "<p dir=\"auto\">本项目直连域名自动添加机器人已上线！</p>\n<p dir=\"auto\"><a href=\"https://t.me/asailor_rulebot\" rel=\"nofollow\">https://t.me/asailor_rulebot</a></p>\n<p dir=\"auto\">📌 当前功能：</p>\n<ol dir=\"auto\">\n<li>🔍 查询域名是否已存在<br>\n数据源：GEOSITE:CN + 本项目直连规则</li>\n<li>➕ 添加域名到本项目直连规则<br>\n自动根据预设条件判断是否可加入</li>\n</ol>\n<p dir=\"auto\">📌 当前仅支持添加国内域名<br>\n以后再遇到国内冷门域名，直接发给机器人即可添加</p>\n<p dir=\"auto\">由于当前是首个测试版本，暂时设置了每个人每小时最多添加 50 个域名的限制，以后会逐步放开</p>\n<p dir=\"auto\">📦 支持自行部署维护自己的远程规则文件（Docker 镜像）：<br>\n🔗 <a href=\"https://hub.docker.com/r/aethersailor/rule-bot\" rel=\"nofollow\">https://hub.docker.com/r/aethersailor/rule-bot</a><br>\n仅需修改 docker-compose.yml 文件，填入自己的 Token 等参数即可</p>",
+    "createdAt": "2025-07-22T16:36:22Z",
+    "updatedAt": "2025-07-22T16:36:23Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/267",
+    "author": {
+      "login": "Aethersailor"
+    },
+    "category": {
+      "name": "Announcements",
+      "slug": "announcements"
+    }
+  },
+  "comments": []
+}

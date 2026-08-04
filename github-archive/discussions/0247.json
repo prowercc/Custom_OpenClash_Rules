@@ -1,0 +1,65 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4AgIZX",
+    "number": 247,
+    "title": "设置了“自动更新 Geo ASN 数据库”后，在系统的计划任务中，不会出现更新geoasn的计划任务。",
+    "body": "在openclash的“插件设置-geo数据库订阅”中设置“自动更新 Geo ASN 数据库”，系统的计划任务中不出现相关的计划任务。但其他的都会，包括：\r\n0 6 * * * /usr/share/openclash/openclash.sh\r\n0 1 * * * /usr/share/openclash/openclash_ipdb.sh\r\n0 3 * * * /usr/share/openclash/openclash_geosite.sh\r\n0 2 * * * /usr/share/openclash/openclash_geoip.sh\r\n0 5 * * * /usr/share/openclash/openclash_chnroute.sh\r\n在“/usr/share/openclash”路径中，有看到“openclash_geoasn.sh”文件",
+    "bodyHTML": "<p dir=\"auto\">在openclash的“插件设置-geo数据库订阅”中设置“自动更新 Geo ASN 数据库”，系统的计划任务中不出现相关的计划任务。但其他的都会，包括：<br>\n0 6 * * * /usr/share/openclash/openclash.sh<br>\n0 1 * * * /usr/share/openclash/openclash_ipdb.sh<br>\n0 3 * * * /usr/share/openclash/openclash_geosite.sh<br>\n0 2 * * * /usr/share/openclash/openclash_geoip.sh<br>\n0 5 * * * /usr/share/openclash/openclash_chnroute.sh<br>\n在“/usr/share/openclash”路径中，有看到“openclash_geoasn.sh”文件</p>",
+    "createdAt": "2025-06-06T00:42:47Z",
+    "updatedAt": "2025-06-25T00:29:13Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/247",
+    "author": {
+      "login": "WilliamHuangcc"
+    },
+    "category": {
+      "name": "General",
+      "slug": "general"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4AzD-J",
+      "body": "应该去这里问\r\nhttps://github.com/vernesong/OpenClash/issues",
+      "bodyHTML": "<p dir=\"auto\">应该去这里问<br>\n<a href=\"https://github.com/vernesong/OpenClash/issues\">https://github.com/vernesong/OpenClash/issues</a></p>",
+      "createdAt": "2025-06-06T02:54:41Z",
+      "updatedAt": "2025-06-06T02:54:41Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Aethersailor"
+      },
+      "replies": [
+        {
+          "id": "DC_kwDOLAxyNs4AzEfi",
+          "body": "嗯，已经在issues里反馈了。\r\n想着说不定大神你知道怎么解决😄",
+          "bodyHTML": "<p dir=\"auto\">嗯，已经在issues里反馈了。<br>\n想着说不定大神你知道怎么解决😄</p>",
+          "createdAt": "2025-06-06T08:36:40Z",
+          "updatedAt": "2025-06-06T08:36:41Z",
+          "author": {
+            "login": "WilliamHuangcc"
+          }
+        },
+        {
+          "id": "DC_kwDOLAxyNs4AzJOK",
+          "body": "> 嗯，已经在issues里反馈了。\n> \n> 想着说不定大神你知道怎么解决😄\n\n最新087版本似乎修复了，升级下看看",
+          "bodyHTML": "<blockquote>\n<p dir=\"auto\">嗯，已经在issues里反馈了。</p>\n<p dir=\"auto\">想着说不定大神你知道怎么解决😄</p>\n</blockquote>\n<p dir=\"auto\">最新087版本似乎修复了，升级下看看</p>",
+          "createdAt": "2025-06-09T07:15:43Z",
+          "updatedAt": "2025-06-09T07:15:43Z",
+          "author": {
+            "login": "Aethersailor"
+          }
+        },
+        {
+          "id": "DC_kwDOLAxyNs4Azwbm",
+          "body": "是的，我在那边留言反馈了，作者也回答说确实是漏了，已修复",
+          "bodyHTML": "<p dir=\"auto\">是的，我在那边留言反馈了，作者也回答说确实是漏了，已修复</p>",
+          "createdAt": "2025-06-25T00:29:13Z",
+          "updatedAt": "2025-06-25T00:29:14Z",
+          "author": {
+            "login": "WilliamHuangcc"
+          }
+        }
+      ]
+    }
+  ]
+}

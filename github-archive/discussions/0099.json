@@ -1,0 +1,21 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4Acu0j",
+    "number": 99,
+    "title": "更新模板",
+    "body": "1. 国外电商分组增加 Shopify规则。",
+    "bodyHTML": "<ol dir=\"auto\">\n<li>国外电商分组增加 Shopify规则。</li>\n</ol>",
+    "createdAt": "2024-11-22T07:14:51Z",
+    "updatedAt": "2024-11-22T07:14:51Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/99",
+    "author": {
+      "login": "Aethersailor"
+    },
+    "category": {
+      "name": "Announcements",
+      "slug": "announcements"
+    }
+  },
+  "comments": []
+}

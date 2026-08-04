@@ -1,0 +1,21 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4Acr5w",
+    "number": 96,
+    "title": "更新模板",
+    "body": "1. 修复 HBO 和 PrimeVideo 策略组没有新加坡节点的问题；\r\n2. Amazon(购物网站)策略组更名为“国外电商”，并增加 Shopee 相关规则；\r\n3. 修复直连规则中一处可能导致 Google Play 更新异常的错误；",
+    "bodyHTML": "<ol dir=\"auto\">\n<li>修复 HBO 和 PrimeVideo 策略组没有新加坡节点的问题；</li>\n<li>Amazon(购物网站)策略组更名为“国外电商”，并增加 Shopee 相关规则；</li>\n<li>修复直连规则中一处可能导致 Google Play 更新异常的错误；</li>\n</ol>",
+    "createdAt": "2024-11-20T11:52:54Z",
+    "updatedAt": "2024-11-20T11:56:46Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/96",
+    "author": {
+      "login": "Aethersailor"
+    },
+    "category": {
+      "name": "Announcements",
+      "slug": "announcements"
+    }
+  },
+  "comments": []
+}

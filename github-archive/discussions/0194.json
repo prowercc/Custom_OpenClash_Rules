@@ -1,0 +1,21 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4AfDG9",
+    "number": 194,
+    "title": "重要更新通知❗️",
+    "body": "1. ⚠️设置方案更新\n请开启✅`启用 Dat 数据库`选项，该选项位于`覆写设置>Meta设置`页面中，同时在插件设置>GEO数据库订阅中设置每日自动更新，并更新一次配置订阅，以便客户端加载 GeoIP 类规则\n\n2. ⚠️设置方案更新\nPT/BT 用户❌请勿在 master 版本下开启`覆写设置>规则设置>仅代理命中流量`功能，该功能会引起 GeoIP 分流故障，导致 Telegram 之类的纯 IP 连接无法被代理。\n如需使用此功能，请升级 dev 版 OpenClash，或等待 master 更新\n\n3. ⚠️务必更新订阅和 GeoSite\n由于 GeoSite 上游部分规则合集名称发生变更，本项目已跟进修改，请务必保持更新 GeoSite 数据库和更新订阅，否则 OpenClash 将无法启动\n\n4. 🆕新增订阅转换模板\n新增两款轻量化订阅转换模，分别为 Lite 规则模板和 gfwlist 规则模板\n\n几款订阅转换模板的特性介绍和地址，已写入 Wiki 的设置方案>配置订阅章节\n\n使用推荐机场的用户，建议继续使用标准模板",
+    "bodyHTML": "<ol dir=\"auto\">\n<li>\n<p dir=\"auto\"><g-emoji class=\"g-emoji\" alias=\"warning\">⚠️</g-emoji>设置方案更新<br>\n请开启✅<code class=\"notranslate\">启用 Dat 数据库</code>选项，该选项位于<code class=\"notranslate\">覆写设置&gt;Meta设置</code>页面中，同时在插件设置&gt;GEO数据库订阅中设置每日自动更新，并更新一次配置订阅，以便客户端加载 GeoIP 类规则</p>\n</li>\n<li>\n<p dir=\"auto\"><g-emoji class=\"g-emoji\" alias=\"warning\">⚠️</g-emoji>设置方案更新<br>\nPT/BT 用户❌请勿在 master 版本下开启<code class=\"notranslate\">覆写设置&gt;规则设置&gt;仅代理命中流量</code>功能，该功能会引起 GeoIP 分流故障，导致 Telegram 之类的纯 IP 连接无法被代理。<br>\n如需使用此功能，请升级 dev 版 OpenClash，或等待 master 更新</p>\n</li>\n<li>\n<p dir=\"auto\"><g-emoji class=\"g-emoji\" alias=\"warning\">⚠️</g-emoji>务必更新订阅和 GeoSite<br>\n由于 GeoSite 上游部分规则合集名称发生变更，本项目已跟进修改，请务必保持更新 GeoSite 数据库和更新订阅，否则 OpenClash 将无法启动</p>\n</li>\n<li>\n<p dir=\"auto\">🆕新增订阅转换模板<br>\n新增两款轻量化订阅转换模，分别为 Lite 规则模板和 gfwlist 规则模板</p>\n</li>\n</ol>\n<p dir=\"auto\">几款订阅转换模板的特性介绍和地址，已写入 Wiki 的设置方案&gt;配置订阅章节</p>\n<p dir=\"auto\">使用推荐机场的用户，建议继续使用标准模板</p>",
+    "createdAt": "2025-03-28T06:15:05Z",
+    "updatedAt": "2025-03-28T06:39:15Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/194",
+    "author": {
+      "login": "Aethersailor"
+    },
+    "category": {
+      "name": "Announcements",
+      "slug": "announcements"
+    }
+  },
+  "comments": []
+}

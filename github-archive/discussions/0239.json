@@ -1,0 +1,57 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4Af859",
+    "number": 239,
+    "title": "telegram 无法正常上网",
+    "body": "看日志是TCP] dial DIRECT (match GeoIP/telegram) 192.168.5.138:7983 --> 91.108.56.179:80 error: dial tcp 91.108.56.179:80: i/o timeout。似乎是走了直连？geo三个库都更新过了，该怎么排查和解决呢？谢谢大家",
+    "bodyHTML": "<p dir=\"auto\">看日志是TCP] dial DIRECT (match GeoIP/telegram) 192.168.5.138:7983 --&gt; 91.108.56.179:80 error: dial tcp 91.108.56.179:80: i/o timeout。似乎是走了直连？geo三个库都更新过了，该怎么排查和解决呢？谢谢大家</p>",
+    "createdAt": "2025-05-26T23:25:15Z",
+    "updatedAt": "2025-05-27T09:38:05Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/239",
+    "author": {
+      "login": "hccnm"
+    },
+    "category": {
+      "name": "Q&A",
+      "slug": "q-a"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4Aypaf",
+      "body": "<img width=\"1579\" alt=\"image\" src=\"https://github.com/user-attachments/assets/4470397b-d7c0-4fb9-b60c-7094c0508f8d\" />\r\n看配置发现telegram代理规则被修改了，会是什么原因呢？",
+      "bodyHTML": "<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://private-user-images.githubusercontent.com/45889323/447706031-4470397b-d7c0-4fb9-b60c-7094c0508f8d.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMzcsIm5iZiI6MTc4NTg0NzgzNywicGF0aCI6Ii80NTg4OTMyMy80NDc3MDYwMzEtNDQ3MDM5N2ItZDdjMC00ZmI5LWI2MGMtNzA5NGMwNTA4ZjhkLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAzN1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWRlZjVjMWI2MTU0ZTdkYzRjODFkZmVlNDljNDU2ZjVjY2RhMzRjMjYxYWE2YjE2YTAxN2VhNTY4NTg3N2I3NzgmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.pwWXNMvqCZ_cpdWNsYrtmwV6nduuzl8oKGu5oqbvRPE\"><img width=\"1579\" alt=\"image\" src=\"https://private-user-images.githubusercontent.com/45889323/447706031-4470397b-d7c0-4fb9-b60c-7094c0508f8d.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMzcsIm5iZiI6MTc4NTg0NzgzNywicGF0aCI6Ii80NTg4OTMyMy80NDc3MDYwMzEtNDQ3MDM5N2ItZDdjMC00ZmI5LWI2MGMtNzA5NGMwNTA4ZjhkLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAzN1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWRlZjVjMWI2MTU0ZTdkYzRjODFkZmVlNDljNDU2ZjVjY2RhMzRjMjYxYWE2YjE2YTAxN2VhNTY4NTg3N2I3NzgmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.pwWXNMvqCZ_cpdWNsYrtmwV6nduuzl8oKGu5oqbvRPE\" style=\"max-width: 100%;\"></a>\n看配置发现telegram代理规则被修改了，会是什么原因呢？",
+      "createdAt": "2025-05-26T23:47:54Z",
+      "updatedAt": "2025-05-26T23:47:55Z",
+      "isAnswer": false,
+      "author": {
+        "login": "hccnm"
+      },
+      "replies": []
+    },
+    {
+      "id": "DC_kwDOLAxyNs4Aypy4",
+      "body": "升级最新dev版本\n或者暂时关闭“仅代理命中流量”功能",
+      "bodyHTML": "<p dir=\"auto\">升级最新dev版本<br>\n或者暂时关闭“仅代理命中流量”功能</p>",
+      "createdAt": "2025-05-27T04:30:02Z",
+      "updatedAt": "2025-05-27T04:30:02Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Aethersailor"
+      },
+      "replies": [
+        {
+          "id": "DC_kwDOLAxyNs4AyqkI",
+          "body": "谢谢，我重新查看wiki后发现了这个说明",
+          "bodyHTML": "<p dir=\"auto\">谢谢，我重新查看wiki后发现了这个说明</p>",
+          "createdAt": "2025-05-27T09:38:05Z",
+          "updatedAt": "2025-05-27T09:38:05Z",
+          "author": {
+            "login": "hccnm"
+          }
+        }
+      ]
+    }
+  ]
+}

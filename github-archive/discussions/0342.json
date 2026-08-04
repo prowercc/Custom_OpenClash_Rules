@@ -1,0 +1,46 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4Ajfhk",
+    "number": 342,
+    "title": "按照此教程设置，google gemini会无法使用",
+    "body": "<img width=\"439\" height=\"188\" alt=\"image\" src=\"https://github.com/user-attachments/assets/718767ae-f19a-42a3-8012-198914523872\" />\r\n这里显示出来的是一个ipv6地址，是不是ipv6的问题，如果是的话怎么样设置让这个域名不走ipv6\r\n还有的说是谷歌下面的服务要走相同的分流规则，不知道是什么情况",
+    "bodyHTML": "<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://private-user-images.githubusercontent.com/43819980/531629077-718767ae-f19a-42a3-8012-198914523872.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMzEsIm5iZiI6MTc4NTg0NzgzMSwicGF0aCI6Ii80MzgxOTk4MC81MzE2MjkwNzctNzE4NzY3YWUtZjE5YS00MmEzLTgwMTItMTk4OTE0NTIzODcyLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAzMVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTM3NTJjYzMwMDY2OTczNmM5NzE0YWM1OWM4MzkxMmFhODQ0NjkwNjA3NTAyYTI4ZGIzOTQ4YTM3ZTg3ZTgzMjcmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.5gKbrVmTNjOCRw5jbWLLTsVRwJXq3aUDfxsJoOOnuuQ\"><img width=\"439\" height=\"188\" alt=\"image\" src=\"https://private-user-images.githubusercontent.com/43819980/531629077-718767ae-f19a-42a3-8012-198914523872.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMzEsIm5iZiI6MTc4NTg0NzgzMSwicGF0aCI6Ii80MzgxOTk4MC81MzE2MjkwNzctNzE4NzY3YWUtZjE5YS00MmEzLTgwMTItMTk4OTE0NTIzODcyLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAzMVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTM3NTJjYzMwMDY2OTczNmM5NzE0YWM1OWM4MzkxMmFhODQ0NjkwNjA3NTAyYTI4ZGIzOTQ4YTM3ZTg3ZTgzMjcmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.5gKbrVmTNjOCRw5jbWLLTsVRwJXq3aUDfxsJoOOnuuQ\" style=\"max-width: 100%; height: auto; max-height: 188px;; aspect-ratio: 439 / 188; background-color: var(--bgColor-muted); border-radius: 6px\" class=\"js-gh-image-fallback\"></a>\n这里显示出来的是一个ipv6地址，是不是ipv6的问题，如果是的话怎么样设置让这个域名不走ipv6\n还有的说是谷歌下面的服务要走相同的分流规则，不知道是什么情况",
+    "createdAt": "2026-01-03T14:14:37Z",
+    "updatedAt": "2026-01-03T17:47:56Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/342",
+    "author": {
+      "login": "raythalis"
+    },
+    "category": {
+      "name": "Q&A",
+      "slug": "q-a"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4A6vJ7",
+      "body": "我知道什么情况了，访问gemini时会匹配到两个规则的流量：\r\n1.谷歌服务\r\n2.AI服务\r\n如果这两个分流规则用的是两个不同的节点，就会报错\r\n建议作者把AI服务里的gemini匹配规则移至谷歌服务里或者单独拎出来\r\n因为我一般是想让chatgpt这种审查比较严的选用美国原生节点，而gemini谷歌这种用近一点的香港就可以正常访问了\r\n如果把1和2都设置成美国，会导致google服务比较慢，如果都设置成香港，会导致chatgpt无法访问\r\n作者大大怎么看",
+      "bodyHTML": "<p dir=\"auto\">我知道什么情况了，访问gemini时会匹配到两个规则的流量：<br>\n1.谷歌服务<br>\n2.AI服务<br>\n如果这两个分流规则用的是两个不同的节点，就会报错<br>\n建议作者把AI服务里的gemini匹配规则移至谷歌服务里或者单独拎出来<br>\n因为我一般是想让chatgpt这种审查比较严的选用美国原生节点，而gemini谷歌这种用近一点的香港就可以正常访问了<br>\n如果把1和2都设置成美国，会导致google服务比较慢，如果都设置成香港，会导致chatgpt无法访问<br>\n作者大大怎么看</p>",
+      "createdAt": "2026-01-03T14:26:41Z",
+      "updatedAt": "2026-01-03T14:28:09Z",
+      "isAnswer": false,
+      "author": {
+        "login": "raythalis"
+      },
+      "replies": []
+    },
+    {
+      "id": "DC_kwDOLAxyNs4A6vY7",
+      "body": "chatgpt有单独的策略组，优先级比AI服务高，单独给它指定节点就行了\r\n\r\nai服务和谷歌服务这两个策略组选择你的gemini解锁节点或者地区，chatgpt策略组选择你的gpt节点或地区\r\n\r\ngemini和gpt我每天都用，没遇到问题\r\n",
+      "bodyHTML": "<p dir=\"auto\">chatgpt有单独的策略组，优先级比AI服务高，单独给它指定节点就行了</p>\n<p dir=\"auto\">ai服务和谷歌服务这两个策略组选择你的gemini解锁节点或者地区，chatgpt策略组选择你的gpt节点或地区</p>\n<p dir=\"auto\">gemini和gpt我每天都用，没遇到问题</p>",
+      "createdAt": "2026-01-03T17:47:56Z",
+      "updatedAt": "2026-01-04T08:51:08Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Aethersailor"
+      },
+      "replies": []
+    }
+  ]
+}

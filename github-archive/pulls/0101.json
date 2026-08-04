@@ -1,0 +1,2818 @@
+{
+  "issue": {
+    "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/101",
+    "repository_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules",
+    "labels_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/101/labels{/name}",
+    "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/101/comments",
+    "events_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/101/events",
+    "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/pull/101",
+    "id": 2685117773,
+    "node_id": "PR_kwDOLAxyNs6C47jm",
+    "number": 101,
+    "title": "同步上游仓库_11/23",
+    "user": {
+      "login": "Nitmi",
+      "id": 114425147,
+      "node_id": "U_kgDOBtH9Ow",
+      "avatar_url": "https://avatars.githubusercontent.com/u/114425147?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Nitmi",
+      "html_url": "https://github.com/Nitmi",
+      "followers_url": "https://api.github.com/users/Nitmi/followers",
+      "following_url": "https://api.github.com/users/Nitmi/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Nitmi/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Nitmi/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Nitmi/subscriptions",
+      "organizations_url": "https://api.github.com/users/Nitmi/orgs",
+      "repos_url": "https://api.github.com/users/Nitmi/repos",
+      "events_url": "https://api.github.com/users/Nitmi/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Nitmi/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "labels": [],
+    "state": "closed",
+    "locked": false,
+    "assignees": [],
+    "milestone": null,
+    "comments": 0,
+    "created_at": "2024-11-23T02:23:23Z",
+    "updated_at": "2024-11-23T03:02:25Z",
+    "closed_at": "2024-11-23T03:02:25Z",
+    "assignee": null,
+    "author_association": "CONTRIBUTOR",
+    "active_lock_reason": null,
+    "draft": false,
+    "pull_request": {
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/101",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/pull/101",
+      "diff_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/pull/101.diff",
+      "patch_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/pull/101.patch",
+      "merged_at": null
+    },
+    "body": "同步上游仓库_11/23",
+    "closed_by": {
+      "login": "Nitmi",
+      "id": 114425147,
+      "node_id": "U_kgDOBtH9Ow",
+      "avatar_url": "https://avatars.githubusercontent.com/u/114425147?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Nitmi",
+      "html_url": "https://github.com/Nitmi",
+      "followers_url": "https://api.github.com/users/Nitmi/followers",
+      "following_url": "https://api.github.com/users/Nitmi/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Nitmi/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Nitmi/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Nitmi/subscriptions",
+      "organizations_url": "https://api.github.com/users/Nitmi/orgs",
+      "repos_url": "https://api.github.com/users/Nitmi/repos",
+      "events_url": "https://api.github.com/users/Nitmi/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Nitmi/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "reactions": {
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/101/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "timeline_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/101/timeline",
+    "performed_via_github_app": null,
+    "state_reason": null
+  },
+  "comments": [],
+  "pull": {
+    "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/101",
+    "id": 2195962086,
+    "node_id": "PR_kwDOLAxyNs6C47jm",
+    "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/pull/101",
+    "diff_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/pull/101.diff",
+    "patch_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/pull/101.patch",
+    "issue_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/101",
+    "number": 101,
+    "state": "closed",
+    "locked": false,
+    "title": "同步上游仓库_11/23",
+    "user": {
+      "login": "Nitmi",
+      "id": 114425147,
+      "node_id": "U_kgDOBtH9Ow",
+      "avatar_url": "https://avatars.githubusercontent.com/u/114425147?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Nitmi",
+      "html_url": "https://github.com/Nitmi",
+      "followers_url": "https://api.github.com/users/Nitmi/followers",
+      "following_url": "https://api.github.com/users/Nitmi/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Nitmi/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Nitmi/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Nitmi/subscriptions",
+      "organizations_url": "https://api.github.com/users/Nitmi/orgs",
+      "repos_url": "https://api.github.com/users/Nitmi/repos",
+      "events_url": "https://api.github.com/users/Nitmi/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Nitmi/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "body": "同步上游仓库_11/23",
+    "created_at": "2024-11-23T02:23:23Z",
+    "updated_at": "2024-11-23T03:02:25Z",
+    "closed_at": "2024-11-23T03:02:25Z",
+    "merged_at": null,
+    "merge_commit_sha": "c6845710655d601efe52c549fea52376d17eaf68",
+    "assignees": [],
+    "requested_reviewers": [],
+    "requested_teams": [],
+    "labels": [],
+    "milestone": null,
+    "draft": false,
+    "commits_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/101/commits",
+    "review_comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/101/comments",
+    "review_comment_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/comments{/number}",
+    "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/101/comments",
+    "statuses_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/statuses/2d1692e5f2026287bafe5f7cd50a22f02d3c527e",
+    "head": {
+      "label": "Nitmi:main",
+      "ref": "main",
+      "sha": "2d1692e5f2026287bafe5f7cd50a22f02d3c527e",
+      "user": {
+        "login": "Nitmi",
+        "id": 114425147,
+        "node_id": "U_kgDOBtH9Ow",
+        "avatar_url": "https://avatars.githubusercontent.com/u/114425147?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Nitmi",
+        "html_url": "https://github.com/Nitmi",
+        "followers_url": "https://api.github.com/users/Nitmi/followers",
+        "following_url": "https://api.github.com/users/Nitmi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Nitmi/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/Nitmi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Nitmi/subscriptions",
+        "organizations_url": "https://api.github.com/users/Nitmi/orgs",
+        "repos_url": "https://api.github.com/users/Nitmi/repos",
+        "events_url": "https://api.github.com/users/Nitmi/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/Nitmi/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "repo": {
+        "id": 887028803,
+        "node_id": "R_kgDONN78Qw",
+        "name": "Nitmi_Rules",
+        "full_name": "Nitmi/Nitmi_Rules",
+        "private": false,
+        "owner": {
+          "login": "Nitmi",
+          "id": 114425147,
+          "node_id": "U_kgDOBtH9Ow",
+          "avatar_url": "https://avatars.githubusercontent.com/u/114425147?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Nitmi",
+          "html_url": "https://github.com/Nitmi",
+          "followers_url": "https://api.github.com/users/Nitmi/followers",
+          "following_url": "https://api.github.com/users/Nitmi/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Nitmi/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Nitmi/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Nitmi/subscriptions",
+          "organizations_url": "https://api.github.com/users/Nitmi/orgs",
+          "repos_url": "https://api.github.com/users/Nitmi/repos",
+          "events_url": "https://api.github.com/users/Nitmi/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Nitmi/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/Nitmi/Nitmi_Rules",
+        "description": "for better 科学上网",
+        "fork": false,
+        "url": "https://api.github.com/repos/Nitmi/Nitmi_Rules",
+        "forks_url": "https://api.github.com/repos/Nitmi/Nitmi_Rules/forks",
+        "keys_url": "https://api.github.com/repos/Nitmi/Nitmi_Rules/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/Nitmi/Nitmi_Rules/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/Nitmi/Nitmi_Rules/teams",
+        "hooks_url": "https://api.github.com/repos/Nitmi/Nitmi_Rules/hooks",
+        "issue_events_url": "https://api.github.com/repos/Nitmi/Nitmi_Rules/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/Nitmi/Nitmi_Rules/events",
+        "assignees_url": "https://api.github.com/repos/Nitmi/Nitmi_Rules/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/Nitmi/Nitmi_Rules/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/Nitmi/Nitmi_Rules/tags",
+        "blobs_url": "https://api.github.com/repos/Nitmi/Nitmi_Rules/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/Nitmi/Nitmi_Rules/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/Nitmi/Nitmi_Rules/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/Nitmi/Nitmi_Rules/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/Nitmi/Nitmi_Rules/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/Nitmi/Nitmi_Rules/languages",
+        "stargazers_url": "https://api.github.com/repos/Nitmi/Nitmi_Rules/stargazers",
+        "contributors_url": "https://api.github.com/repos/Nitmi/Nitmi_Rules/contributors",
+        "subscribers_url": "https://api.github.com/repos/Nitmi/Nitmi_Rules/subscribers",
+        "subscription_url": "https://api.github.com/repos/Nitmi/Nitmi_Rules/subscription",
+        "commits_url": "https://api.github.com/repos/Nitmi/Nitmi_Rules/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/Nitmi/Nitmi_Rules/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/Nitmi/Nitmi_Rules/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/Nitmi/Nitmi_Rules/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/Nitmi/Nitmi_Rules/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/Nitmi/Nitmi_Rules/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/Nitmi/Nitmi_Rules/merges",
+        "archive_url": "https://api.github.com/repos/Nitmi/Nitmi_Rules/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/Nitmi/Nitmi_Rules/downloads",
+        "issues_url": "https://api.github.com/repos/Nitmi/Nitmi_Rules/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/Nitmi/Nitmi_Rules/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/Nitmi/Nitmi_Rules/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/Nitmi/Nitmi_Rules/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/Nitmi/Nitmi_Rules/labels{/name}",
+        "releases_url": "https://api.github.com/repos/Nitmi/Nitmi_Rules/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/Nitmi/Nitmi_Rules/deployments",
+        "created_at": "2024-11-12T03:26:47Z",
+        "updated_at": "2026-07-30T03:48:27Z",
+        "pushed_at": "2026-07-30T03:47:57Z",
+        "git_url": "git://github.com/Nitmi/Nitmi_Rules.git",
+        "ssh_url": "git@github.com:Nitmi/Nitmi_Rules.git",
+        "clone_url": "https://github.com/Nitmi/Nitmi_Rules.git",
+        "svn_url": "https://github.com/Nitmi/Nitmi_Rules",
+        "homepage": "",
+        "size": 35403,
+        "stargazers_count": 1,
+        "watchers_count": 1,
+        "language": null,
+        "has_issues": false,
+        "has_projects": true,
+        "has_downloads": false,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 0,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": null,
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 0,
+        "open_issues": 0,
+        "watchers": 1,
+        "default_branch": "main"
+      }
+    },
+    "base": {
+      "label": "Aethersailor:main",
+      "ref": "main",
+      "sha": "dd1e7ef804aeb4c00952ef09609432f75bbd55ff",
+      "user": {
+        "login": "Aethersailor",
+        "id": 22260104,
+        "node_id": "MDQ6VXNlcjIyMjYwMTA0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/22260104?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aethersailor",
+        "html_url": "https://github.com/Aethersailor",
+        "followers_url": "https://api.github.com/users/Aethersailor/followers",
+        "following_url": "https://api.github.com/users/Aethersailor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Aethersailor/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/Aethersailor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Aethersailor/subscriptions",
+        "organizations_url": "https://api.github.com/users/Aethersailor/orgs",
+        "repos_url": "https://api.github.com/users/Aethersailor/repos",
+        "events_url": "https://api.github.com/users/Aethersailor/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/Aethersailor/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "repo": {
+        "id": 739013174,
+        "node_id": "R_kgDOLAxyNg",
+        "name": "Custom_OpenClash_Rules",
+        "full_name": "Aethersailor/Custom_OpenClash_Rules",
+        "private": false,
+        "owner": {
+          "login": "Aethersailor",
+          "id": 22260104,
+          "node_id": "MDQ6VXNlcjIyMjYwMTA0",
+          "avatar_url": "https://avatars.githubusercontent.com/u/22260104?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Aethersailor",
+          "html_url": "https://github.com/Aethersailor",
+          "followers_url": "https://api.github.com/users/Aethersailor/followers",
+          "following_url": "https://api.github.com/users/Aethersailor/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Aethersailor/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Aethersailor/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Aethersailor/subscriptions",
+          "organizations_url": "https://api.github.com/users/Aethersailor/orgs",
+          "repos_url": "https://api.github.com/users/Aethersailor/repos",
+          "events_url": "https://api.github.com/users/Aethersailor/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Aethersailor/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules",
+        "description": "面向 OpenClash 用户的综合配置与扩展资源库，提供图文设置方案、订阅转换模板、YAML 配置示例与远程 YAML 部署方式，收录直连、代理、Steam CDN、加密 DNS 及游戏等规则碎片，并配套 OpenClash 安装、更新与架构检测脚本、覆写模块资源，以及 IPv6 配置方案和故障排除文档。",
+        "fork": false,
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules",
+        "forks_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/forks",
+        "keys_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/teams",
+        "hooks_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/hooks",
+        "issue_events_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/events",
+        "assignees_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/tags",
+        "blobs_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/languages",
+        "stargazers_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/stargazers",
+        "contributors_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/contributors",
+        "subscribers_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/subscribers",
+        "subscription_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/subscription",
+        "commits_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/merges",
+        "archive_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/downloads",
+        "issues_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/labels{/name}",
+        "releases_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/deployments",
+        "created_at": "2024-01-04T15:15:35Z",
+        "updated_at": "2026-08-04T12:03:54Z",
+        "pushed_at": "2026-08-04T05:09:36Z",
+        "git_url": "git://github.com/Aethersailor/Custom_OpenClash_Rules.git",
+        "ssh_url": "git@github.com:Aethersailor/Custom_OpenClash_Rules.git",
+        "clone_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules.git",
+        "svn_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules",
+        "homepage": "",
+        "size": 11976,
+        "stargazers_count": 6252,
+        "watchers_count": 6252,
+        "language": "Shell",
+        "has_issues": true,
+        "has_projects": false,
+        "has_downloads": false,
+        "has_wiki": true,
+        "has_pages": true,
+        "has_discussions": true,
+        "forks_count": 1347,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": {
+          "key": "cc-by-sa-4.0",
+          "name": "Creative Commons Attribution Share Alike 4.0 International",
+          "spdx_id": "CC-BY-SA-4.0",
+          "url": "https://api.github.com/licenses/cc-by-sa-4.0",
+          "node_id": "MDc6TGljZW5zZTI2"
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "clash",
+          "clash-meta",
+          "gfwlist",
+          "openclash",
+          "openwrt",
+          "ruleset",
+          "vless"
+        ],
+        "visibility": "public",
+        "forks": 1347,
+        "open_issues": 0,
+        "watchers": 6252,
+        "default_branch": "main"
+      }
+    },
+    "_links": {
+      "self": {
+        "href": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/101"
+      },
+      "html": {
+        "href": "https://github.com/Aethersailor/Custom_OpenClash_Rules/pull/101"
+      },
+      "issue": {
+        "href": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/101"
+      },
+      "comments": {
+        "href": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/101/comments"
+      },
+      "review_comments": {
+        "href": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/101/comments"
+      },
+      "review_comment": {
+        "href": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/comments{/number}"
+      },
+      "commits": {
+        "href": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/101/commits"
+      },
+      "statuses": {
+        "href": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/statuses/2d1692e5f2026287bafe5f7cd50a22f02d3c527e"
+      }
+    },
+    "author_association": "CONTRIBUTOR",
+    "auto_merge": null,
+    "assignee": null,
+    "active_lock_reason": null,
+    "merged": false,
+    "mergeable": true,
+    "rebaseable": false,
+    "mergeable_state": "clean",
+    "merged_by": null,
+    "comments": 0,
+    "review_comments": 0,
+    "maintainer_can_modify": false,
+    "commits": 0,
+    "additions": 0,
+    "deletions": 0,
+    "changed_files": 0
+  },
+  "reviews": [],
+  "review_comments": [],
+  "commits": [
+    {
+      "sha": "60b5e35f1849511051d1558f262e14acce062ce8",
+      "node_id": "C_kwDONN78Q9oAKDYwYjVlMzVmMTg0OTUxMTA1MWQxNTU4ZjI2MmUxNGFjY2UwNjJjZTg",
+      "commit": {
+        "author": {
+          "name": "Nitmi",
+          "email": "114425147+Nitmi@users.noreply.github.com",
+          "date": "2024-11-12T03:40:08Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2024-11-12T03:40:08Z"
+        },
+        "message": "Update README.md",
+        "tree": {
+          "sha": "ebb020b75a1e3effe3a32b830f5ece613cceba21",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/ebb020b75a1e3effe3a32b830f5ece613cceba21"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/60b5e35f1849511051d1558f262e14acce062ce8",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/60b5e35f1849511051d1558f262e14acce062ce8",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/60b5e35f1849511051d1558f262e14acce062ce8",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/60b5e35f1849511051d1558f262e14acce062ce8/comments",
+      "author": {
+        "login": "Nitmi",
+        "id": 114425147,
+        "node_id": "U_kgDOBtH9Ow",
+        "avatar_url": "https://avatars.githubusercontent.com/u/114425147?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Nitmi",
+        "html_url": "https://github.com/Nitmi",
+        "followers_url": "https://api.github.com/users/Nitmi/followers",
+        "following_url": "https://api.github.com/users/Nitmi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Nitmi/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/Nitmi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Nitmi/subscriptions",
+        "organizations_url": "https://api.github.com/users/Nitmi/orgs",
+        "repos_url": "https://api.github.com/users/Nitmi/repos",
+        "events_url": "https://api.github.com/users/Nitmi/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/Nitmi/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "3fbb3e908a2dd8073a8a33b71c06729211d5a398",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/3fbb3e908a2dd8073a8a33b71c06729211d5a398",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/3fbb3e908a2dd8073a8a33b71c06729211d5a398"
+        }
+      ]
+    },
+    {
+      "sha": "77b9c27627a4d30119951e5b0e03eefe0e80718b",
+      "node_id": "C_kwDONN78Q9oAKDc3YjljMjc2MjdhNGQzMDExOTk1MWU1YjBlMDNlZWZlMGU4MDcxOGI",
+      "commit": {
+        "author": {
+          "name": "Nitmi",
+          "email": "114425147+Nitmi@users.noreply.github.com",
+          "date": "2024-11-12T07:18:14Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2024-11-12T07:18:14Z"
+        },
+        "message": "Update Custom_Clash.ini",
+        "tree": {
+          "sha": "15eadcee2eca8f94fd9a111edf042dfa99dec08b",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/15eadcee2eca8f94fd9a111edf042dfa99dec08b"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/77b9c27627a4d30119951e5b0e03eefe0e80718b",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/77b9c27627a4d30119951e5b0e03eefe0e80718b",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/77b9c27627a4d30119951e5b0e03eefe0e80718b",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/77b9c27627a4d30119951e5b0e03eefe0e80718b/comments",
+      "author": {
+        "login": "Nitmi",
+        "id": 114425147,
+        "node_id": "U_kgDOBtH9Ow",
+        "avatar_url": "https://avatars.githubusercontent.com/u/114425147?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Nitmi",
+        "html_url": "https://github.com/Nitmi",
+        "followers_url": "https://api.github.com/users/Nitmi/followers",
+        "following_url": "https://api.github.com/users/Nitmi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Nitmi/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/Nitmi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Nitmi/subscriptions",
+        "organizations_url": "https://api.github.com/users/Nitmi/orgs",
+        "repos_url": "https://api.github.com/users/Nitmi/repos",
+        "events_url": "https://api.github.com/users/Nitmi/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/Nitmi/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "60b5e35f1849511051d1558f262e14acce062ce8",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/60b5e35f1849511051d1558f262e14acce062ce8",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/60b5e35f1849511051d1558f262e14acce062ce8"
+        }
+      ]
+    },
+    {
+      "sha": "7e9a1dcde20da25138cf606292480a3589943887",
+      "node_id": "C_kwDONN78Q9oAKDdlOWExZGNkZTIwZGEyNTEzOGNmNjA2MjkyNDgwYTM1ODk5NDM4ODc",
+      "commit": {
+        "author": {
+          "name": "Nitmi",
+          "email": "114425147+Nitmi@users.noreply.github.com",
+          "date": "2024-11-12T07:20:21Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2024-11-12T07:20:21Z"
+        },
+        "message": "Update README.md",
+        "tree": {
+          "sha": "22cb0eb76f79a2da39a37131872a5dbb4b008aeb",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/22cb0eb76f79a2da39a37131872a5dbb4b008aeb"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/7e9a1dcde20da25138cf606292480a3589943887",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/7e9a1dcde20da25138cf606292480a3589943887",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/7e9a1dcde20da25138cf606292480a3589943887",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/7e9a1dcde20da25138cf606292480a3589943887/comments",
+      "author": {
+        "login": "Nitmi",
+        "id": 114425147,
+        "node_id": "U_kgDOBtH9Ow",
+        "avatar_url": "https://avatars.githubusercontent.com/u/114425147?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Nitmi",
+        "html_url": "https://github.com/Nitmi",
+        "followers_url": "https://api.github.com/users/Nitmi/followers",
+        "following_url": "https://api.github.com/users/Nitmi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Nitmi/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/Nitmi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Nitmi/subscriptions",
+        "organizations_url": "https://api.github.com/users/Nitmi/orgs",
+        "repos_url": "https://api.github.com/users/Nitmi/repos",
+        "events_url": "https://api.github.com/users/Nitmi/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/Nitmi/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "77b9c27627a4d30119951e5b0e03eefe0e80718b",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/77b9c27627a4d30119951e5b0e03eefe0e80718b",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/77b9c27627a4d30119951e5b0e03eefe0e80718b"
+        }
+      ]
+    },
+    {
+      "sha": "429102e52919a77c45ebf02ed79bca3ca631db68",
+      "node_id": "C_kwDONN78Q9oAKDQyOTEwMmU1MjkxOWE3N2M0NWViZjAyZWQ3OWJjYTNjYTYzMWRiNjg",
+      "commit": {
+        "author": {
+          "name": "Nitmi",
+          "email": "114425147+Nitmi@users.noreply.github.com",
+          "date": "2024-11-12T07:21:36Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2024-11-12T07:21:36Z"
+        },
+        "message": "Update README.md",
+        "tree": {
+          "sha": "0bfb639bede7e495afbf527a54afd27c1fb6ae66",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/0bfb639bede7e495afbf527a54afd27c1fb6ae66"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/429102e52919a77c45ebf02ed79bca3ca631db68",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/429102e52919a77c45ebf02ed79bca3ca631db68",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/429102e52919a77c45ebf02ed79bca3ca631db68",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/429102e52919a77c45ebf02ed79bca3ca631db68/comments",
+      "author": {
+        "login": "Nitmi",
+        "id": 114425147,
+        "node_id": "U_kgDOBtH9Ow",
+        "avatar_url": "https://avatars.githubusercontent.com/u/114425147?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Nitmi",
+        "html_url": "https://github.com/Nitmi",
+        "followers_url": "https://api.github.com/users/Nitmi/followers",
+        "following_url": "https://api.github.com/users/Nitmi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Nitmi/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/Nitmi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Nitmi/subscriptions",
+        "organizations_url": "https://api.github.com/users/Nitmi/orgs",
+        "repos_url": "https://api.github.com/users/Nitmi/repos",
+        "events_url": "https://api.github.com/users/Nitmi/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/Nitmi/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "7e9a1dcde20da25138cf606292480a3589943887",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/7e9a1dcde20da25138cf606292480a3589943887",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/7e9a1dcde20da25138cf606292480a3589943887"
+        }
+      ]
+    },
+    {
+      "sha": "fe6a341852e5b80c8bef7a7e8cb1b33861fdf755",
+      "node_id": "C_kwDONN78Q9oAKGZlNmEzNDE4NTJlNWI4MGM4YmVmN2E3ZThjYjFiMzM4NjFmZGY3NTU",
+      "commit": {
+        "author": {
+          "name": "Nitmi",
+          "email": "114425147+Nitmi@users.noreply.github.com",
+          "date": "2024-11-12T08:48:49Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2024-11-12T08:48:49Z"
+        },
+        "message": "Update Custom_Clash.ini",
+        "tree": {
+          "sha": "3f85d3ca4ca0c0b9397c234af96284876ed2b62d",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/3f85d3ca4ca0c0b9397c234af96284876ed2b62d"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/fe6a341852e5b80c8bef7a7e8cb1b33861fdf755",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/fe6a341852e5b80c8bef7a7e8cb1b33861fdf755",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/fe6a341852e5b80c8bef7a7e8cb1b33861fdf755",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/fe6a341852e5b80c8bef7a7e8cb1b33861fdf755/comments",
+      "author": {
+        "login": "Nitmi",
+        "id": 114425147,
+        "node_id": "U_kgDOBtH9Ow",
+        "avatar_url": "https://avatars.githubusercontent.com/u/114425147?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Nitmi",
+        "html_url": "https://github.com/Nitmi",
+        "followers_url": "https://api.github.com/users/Nitmi/followers",
+        "following_url": "https://api.github.com/users/Nitmi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Nitmi/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/Nitmi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Nitmi/subscriptions",
+        "organizations_url": "https://api.github.com/users/Nitmi/orgs",
+        "repos_url": "https://api.github.com/users/Nitmi/repos",
+        "events_url": "https://api.github.com/users/Nitmi/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/Nitmi/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "429102e52919a77c45ebf02ed79bca3ca631db68",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/429102e52919a77c45ebf02ed79bca3ca631db68",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/429102e52919a77c45ebf02ed79bca3ca631db68"
+        }
+      ]
+    },
+    {
+      "sha": "ea40d3cb5b2e48072d43c5dedab8de9f244aa937",
+      "node_id": "C_kwDONN78Q9oAKGVhNDBkM2NiNWIyZTQ4MDcyZDQzYzVkZWRhYjhkZTlmMjQ0YWE5Mzc",
+      "commit": {
+        "author": {
+          "name": "Nitmi",
+          "email": "114425147+Nitmi@users.noreply.github.com",
+          "date": "2024-11-12T09:05:47Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2024-11-12T09:05:47Z"
+        },
+        "message": "Update Custom_Clash.ini",
+        "tree": {
+          "sha": "090bcaff5ddc98d543b22299fd946029ddeaa5d1",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/090bcaff5ddc98d543b22299fd946029ddeaa5d1"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/ea40d3cb5b2e48072d43c5dedab8de9f244aa937",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/ea40d3cb5b2e48072d43c5dedab8de9f244aa937",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/ea40d3cb5b2e48072d43c5dedab8de9f244aa937",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/ea40d3cb5b2e48072d43c5dedab8de9f244aa937/comments",
+      "author": {
+        "login": "Nitmi",
+        "id": 114425147,
+        "node_id": "U_kgDOBtH9Ow",
+        "avatar_url": "https://avatars.githubusercontent.com/u/114425147?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Nitmi",
+        "html_url": "https://github.com/Nitmi",
+        "followers_url": "https://api.github.com/users/Nitmi/followers",
+        "following_url": "https://api.github.com/users/Nitmi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Nitmi/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/Nitmi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Nitmi/subscriptions",
+        "organizations_url": "https://api.github.com/users/Nitmi/orgs",
+        "repos_url": "https://api.github.com/users/Nitmi/repos",
+        "events_url": "https://api.github.com/users/Nitmi/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/Nitmi/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "fe6a341852e5b80c8bef7a7e8cb1b33861fdf755",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/fe6a341852e5b80c8bef7a7e8cb1b33861fdf755",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/fe6a341852e5b80c8bef7a7e8cb1b33861fdf755"
+        }
+      ]
+    },
+    {
+      "sha": "cd69630f744f81187426ed218aeab735b27afcc5",
+      "node_id": "C_kwDONN78Q9oAKGNkNjk2MzBmNzQ0ZjgxMTg3NDI2ZWQyMThhZWFiNzM1YjI3YWZjYzU",
+      "commit": {
+        "author": {
+          "name": "Qi Rancky",
+          "email": "paulmoody3201@gmail.com",
+          "date": "2024-11-12T10:10:38Z"
+        },
+        "committer": {
+          "name": "Qi Rancky",
+          "email": "paulmoody3201@gmail.com",
+          "date": "2024-11-12T10:10:38Z"
+        },
+        "message": "update the proxy index",
+        "tree": {
+          "sha": "8145315e51563efa4f63c87762fb6199dd35d9f5",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/8145315e51563efa4f63c87762fb6199dd35d9f5"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/cd69630f744f81187426ed218aeab735b27afcc5",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/cd69630f744f81187426ed218aeab735b27afcc5",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/cd69630f744f81187426ed218aeab735b27afcc5",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/cd69630f744f81187426ed218aeab735b27afcc5/comments",
+      "author": {
+        "login": "paulmoody3201-ship-it",
+        "id": 278263341,
+        "node_id": "U_kgDOEJX2LQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/278263341?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/paulmoody3201-ship-it",
+        "html_url": "https://github.com/paulmoody3201-ship-it",
+        "followers_url": "https://api.github.com/users/paulmoody3201-ship-it/followers",
+        "following_url": "https://api.github.com/users/paulmoody3201-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/paulmoody3201-ship-it/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/paulmoody3201-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/paulmoody3201-ship-it/subscriptions",
+        "organizations_url": "https://api.github.com/users/paulmoody3201-ship-it/orgs",
+        "repos_url": "https://api.github.com/users/paulmoody3201-ship-it/repos",
+        "events_url": "https://api.github.com/users/paulmoody3201-ship-it/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/paulmoody3201-ship-it/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "paulmoody3201-ship-it",
+        "id": 278263341,
+        "node_id": "U_kgDOEJX2LQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/278263341?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/paulmoody3201-ship-it",
+        "html_url": "https://github.com/paulmoody3201-ship-it",
+        "followers_url": "https://api.github.com/users/paulmoody3201-ship-it/followers",
+        "following_url": "https://api.github.com/users/paulmoody3201-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/paulmoody3201-ship-it/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/paulmoody3201-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/paulmoody3201-ship-it/subscriptions",
+        "organizations_url": "https://api.github.com/users/paulmoody3201-ship-it/orgs",
+        "repos_url": "https://api.github.com/users/paulmoody3201-ship-it/repos",
+        "events_url": "https://api.github.com/users/paulmoody3201-ship-it/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/paulmoody3201-ship-it/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "ea40d3cb5b2e48072d43c5dedab8de9f244aa937",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/ea40d3cb5b2e48072d43c5dedab8de9f244aa937",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/ea40d3cb5b2e48072d43c5dedab8de9f244aa937"
+        }
+      ]
+    },
+    {
+      "sha": "8a27d832cab6f545d0b40ccb7a449bc87576df97",
+      "node_id": "C_kwDONN78Q9oAKDhhMjdkODMyY2FiNmY1NDVkMGI0MGNjYjdhNDQ5YmM4NzU3NmRmOTc",
+      "commit": {
+        "author": {
+          "name": "Qi Rancky",
+          "email": "paulmoody3201@gmail.com",
+          "date": "2024-11-12T11:11:37Z"
+        },
+        "committer": {
+          "name": "Qi Rancky",
+          "email": "paulmoody3201@gmail.com",
+          "date": "2024-11-12T11:14:21Z"
+        },
+        "message": "In the node selection proxy group, move Auto Select and Manual Select to the front.",
+        "tree": {
+          "sha": "f5ec43dbaf1cc5e5a265d4823391645dd2021777",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/f5ec43dbaf1cc5e5a265d4823391645dd2021777"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/8a27d832cab6f545d0b40ccb7a449bc87576df97",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/8a27d832cab6f545d0b40ccb7a449bc87576df97",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/8a27d832cab6f545d0b40ccb7a449bc87576df97",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/8a27d832cab6f545d0b40ccb7a449bc87576df97/comments",
+      "author": {
+        "login": "paulmoody3201-ship-it",
+        "id": 278263341,
+        "node_id": "U_kgDOEJX2LQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/278263341?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/paulmoody3201-ship-it",
+        "html_url": "https://github.com/paulmoody3201-ship-it",
+        "followers_url": "https://api.github.com/users/paulmoody3201-ship-it/followers",
+        "following_url": "https://api.github.com/users/paulmoody3201-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/paulmoody3201-ship-it/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/paulmoody3201-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/paulmoody3201-ship-it/subscriptions",
+        "organizations_url": "https://api.github.com/users/paulmoody3201-ship-it/orgs",
+        "repos_url": "https://api.github.com/users/paulmoody3201-ship-it/repos",
+        "events_url": "https://api.github.com/users/paulmoody3201-ship-it/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/paulmoody3201-ship-it/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "paulmoody3201-ship-it",
+        "id": 278263341,
+        "node_id": "U_kgDOEJX2LQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/278263341?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/paulmoody3201-ship-it",
+        "html_url": "https://github.com/paulmoody3201-ship-it",
+        "followers_url": "https://api.github.com/users/paulmoody3201-ship-it/followers",
+        "following_url": "https://api.github.com/users/paulmoody3201-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/paulmoody3201-ship-it/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/paulmoody3201-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/paulmoody3201-ship-it/subscriptions",
+        "organizations_url": "https://api.github.com/users/paulmoody3201-ship-it/orgs",
+        "repos_url": "https://api.github.com/users/paulmoody3201-ship-it/repos",
+        "events_url": "https://api.github.com/users/paulmoody3201-ship-it/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/paulmoody3201-ship-it/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "cd69630f744f81187426ed218aeab735b27afcc5",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/cd69630f744f81187426ed218aeab735b27afcc5",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/cd69630f744f81187426ed218aeab735b27afcc5"
+        }
+      ]
+    },
+    {
+      "sha": "b332043466c509ac85c4a9f07cd74cc3e1dd5f91",
+      "node_id": "C_kwDONN78Q9oAKGIzMzIwNDM0NjZjNTA5YWM4NWM0YTlmMDdjZDc0Y2MzZTFkZDVmOTE",
+      "commit": {
+        "author": {
+          "name": "Nitmi",
+          "email": "114425147+Nitmi@users.noreply.github.com",
+          "date": "2024-11-14T16:03:20Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2024-11-14T16:03:20Z"
+        },
+        "message": "Update Custom_Proxy.list\n\nCommented out the part about GooglePlay in custom_proxy.list",
+        "tree": {
+          "sha": "6919f6fb7d5bd7217ecab1418d2d23cf5d8627c2",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/6919f6fb7d5bd7217ecab1418d2d23cf5d8627c2"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/b332043466c509ac85c4a9f07cd74cc3e1dd5f91",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/b332043466c509ac85c4a9f07cd74cc3e1dd5f91",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/b332043466c509ac85c4a9f07cd74cc3e1dd5f91",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/b332043466c509ac85c4a9f07cd74cc3e1dd5f91/comments",
+      "author": {
+        "login": "Nitmi",
+        "id": 114425147,
+        "node_id": "U_kgDOBtH9Ow",
+        "avatar_url": "https://avatars.githubusercontent.com/u/114425147?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Nitmi",
+        "html_url": "https://github.com/Nitmi",
+        "followers_url": "https://api.github.com/users/Nitmi/followers",
+        "following_url": "https://api.github.com/users/Nitmi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Nitmi/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/Nitmi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Nitmi/subscriptions",
+        "organizations_url": "https://api.github.com/users/Nitmi/orgs",
+        "repos_url": "https://api.github.com/users/Nitmi/repos",
+        "events_url": "https://api.github.com/users/Nitmi/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/Nitmi/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "8a27d832cab6f545d0b40ccb7a449bc87576df97",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/8a27d832cab6f545d0b40ccb7a449bc87576df97",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/8a27d832cab6f545d0b40ccb7a449bc87576df97"
+        }
+      ]
+    },
+    {
+      "sha": "50353d15de77c3d2562f576291979e45d0471f00",
+      "node_id": "C_kwDONN78Q9oAKDUwMzUzZDE1ZGU3N2MzZDI1NjJmNTc2MjkxOTc5ZTQ1ZDA0NzFmMDA",
+      "commit": {
+        "author": {
+          "name": "Qi Rancky",
+          "email": "paulmoody3201@gmail.com",
+          "date": "2024-11-14T16:53:04Z"
+        },
+        "committer": {
+          "name": "Qi Rancky",
+          "email": "paulmoody3201@gmail.com",
+          "date": "2024-11-14T16:53:04Z"
+        },
+        "message": "更新 Custom_Clash.ini 和 Custom_Proxy.list 中的规则集链接",
+        "tree": {
+          "sha": "b9473286eff79fc3ce5fbc3e6e1e4244e6b63ba0",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/b9473286eff79fc3ce5fbc3e6e1e4244e6b63ba0"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/50353d15de77c3d2562f576291979e45d0471f00",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/50353d15de77c3d2562f576291979e45d0471f00",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/50353d15de77c3d2562f576291979e45d0471f00",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/50353d15de77c3d2562f576291979e45d0471f00/comments",
+      "author": {
+        "login": "paulmoody3201-ship-it",
+        "id": 278263341,
+        "node_id": "U_kgDOEJX2LQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/278263341?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/paulmoody3201-ship-it",
+        "html_url": "https://github.com/paulmoody3201-ship-it",
+        "followers_url": "https://api.github.com/users/paulmoody3201-ship-it/followers",
+        "following_url": "https://api.github.com/users/paulmoody3201-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/paulmoody3201-ship-it/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/paulmoody3201-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/paulmoody3201-ship-it/subscriptions",
+        "organizations_url": "https://api.github.com/users/paulmoody3201-ship-it/orgs",
+        "repos_url": "https://api.github.com/users/paulmoody3201-ship-it/repos",
+        "events_url": "https://api.github.com/users/paulmoody3201-ship-it/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/paulmoody3201-ship-it/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "paulmoody3201-ship-it",
+        "id": 278263341,
+        "node_id": "U_kgDOEJX2LQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/278263341?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/paulmoody3201-ship-it",
+        "html_url": "https://github.com/paulmoody3201-ship-it",
+        "followers_url": "https://api.github.com/users/paulmoody3201-ship-it/followers",
+        "following_url": "https://api.github.com/users/paulmoody3201-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/paulmoody3201-ship-it/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/paulmoody3201-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/paulmoody3201-ship-it/subscriptions",
+        "organizations_url": "https://api.github.com/users/paulmoody3201-ship-it/orgs",
+        "repos_url": "https://api.github.com/users/paulmoody3201-ship-it/repos",
+        "events_url": "https://api.github.com/users/paulmoody3201-ship-it/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/paulmoody3201-ship-it/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "b332043466c509ac85c4a9f07cd74cc3e1dd5f91",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/b332043466c509ac85c4a9f07cd74cc3e1dd5f91",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/b332043466c509ac85c4a9f07cd74cc3e1dd5f91"
+        }
+      ]
+    },
+    {
+      "sha": "6bc9aa50a3dcc7a7f8d4dcda371000c6bb3288d7",
+      "node_id": "C_kwDONN78Q9oAKDZiYzlhYTUwYTNkY2M3YTdmOGQ0ZGNkYTM3MTAwMGM2YmIzMjg4ZDc",
+      "commit": {
+        "author": {
+          "name": "Nitmi",
+          "email": "114425147+Nitmi@users.noreply.github.com",
+          "date": "2024-11-14T17:02:31Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2024-11-14T17:02:31Z"
+        },
+        "message": "Merge branch 'Aethersailor:main' into main",
+        "tree": {
+          "sha": "cde651471040f6ce06543fed315183c9279ba728",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/cde651471040f6ce06543fed315183c9279ba728"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/6bc9aa50a3dcc7a7f8d4dcda371000c6bb3288d7",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/6bc9aa50a3dcc7a7f8d4dcda371000c6bb3288d7",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/6bc9aa50a3dcc7a7f8d4dcda371000c6bb3288d7",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/6bc9aa50a3dcc7a7f8d4dcda371000c6bb3288d7/comments",
+      "author": {
+        "login": "Nitmi",
+        "id": 114425147,
+        "node_id": "U_kgDOBtH9Ow",
+        "avatar_url": "https://avatars.githubusercontent.com/u/114425147?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Nitmi",
+        "html_url": "https://github.com/Nitmi",
+        "followers_url": "https://api.github.com/users/Nitmi/followers",
+        "following_url": "https://api.github.com/users/Nitmi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Nitmi/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/Nitmi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Nitmi/subscriptions",
+        "organizations_url": "https://api.github.com/users/Nitmi/orgs",
+        "repos_url": "https://api.github.com/users/Nitmi/repos",
+        "events_url": "https://api.github.com/users/Nitmi/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/Nitmi/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "50353d15de77c3d2562f576291979e45d0471f00",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/50353d15de77c3d2562f576291979e45d0471f00",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/50353d15de77c3d2562f576291979e45d0471f00"
+        },
+        {
+          "sha": "9e175552b022f49c6407716b5702d86ddc9197db",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/9e175552b022f49c6407716b5702d86ddc9197db",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/9e175552b022f49c6407716b5702d86ddc9197db"
+        }
+      ]
+    },
+    {
+      "sha": "572282c8fe235e98be3cba0bc21f72757879d0e8",
+      "node_id": "C_kwDONN78Q9oAKDU3MjI4MmM4ZmUyMzVlOThiZTNjYmEwYmMyMWY3Mjc1Nzg3OWQwZTg",
+      "commit": {
+        "author": {
+          "name": "Qi Rancky",
+          "email": "paulmoody3201@gmail.com",
+          "date": "2024-11-14T17:33:55Z"
+        },
+        "committer": {
+          "name": "Qi Rancky",
+          "email": "paulmoody3201@gmail.com",
+          "date": "2024-11-14T17:33:55Z"
+        },
+        "message": "移除 Custom_Direct.list 中的 Google Play 相关条目",
+        "tree": {
+          "sha": "77577f70d00e34f352b8139f5225c90b6e14724b",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/77577f70d00e34f352b8139f5225c90b6e14724b"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/572282c8fe235e98be3cba0bc21f72757879d0e8",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/572282c8fe235e98be3cba0bc21f72757879d0e8",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/572282c8fe235e98be3cba0bc21f72757879d0e8",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/572282c8fe235e98be3cba0bc21f72757879d0e8/comments",
+      "author": {
+        "login": "paulmoody3201-ship-it",
+        "id": 278263341,
+        "node_id": "U_kgDOEJX2LQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/278263341?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/paulmoody3201-ship-it",
+        "html_url": "https://github.com/paulmoody3201-ship-it",
+        "followers_url": "https://api.github.com/users/paulmoody3201-ship-it/followers",
+        "following_url": "https://api.github.com/users/paulmoody3201-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/paulmoody3201-ship-it/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/paulmoody3201-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/paulmoody3201-ship-it/subscriptions",
+        "organizations_url": "https://api.github.com/users/paulmoody3201-ship-it/orgs",
+        "repos_url": "https://api.github.com/users/paulmoody3201-ship-it/repos",
+        "events_url": "https://api.github.com/users/paulmoody3201-ship-it/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/paulmoody3201-ship-it/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "paulmoody3201-ship-it",
+        "id": 278263341,
+        "node_id": "U_kgDOEJX2LQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/278263341?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/paulmoody3201-ship-it",
+        "html_url": "https://github.com/paulmoody3201-ship-it",
+        "followers_url": "https://api.github.com/users/paulmoody3201-ship-it/followers",
+        "following_url": "https://api.github.com/users/paulmoody3201-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/paulmoody3201-ship-it/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/paulmoody3201-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/paulmoody3201-ship-it/subscriptions",
+        "organizations_url": "https://api.github.com/users/paulmoody3201-ship-it/orgs",
+        "repos_url": "https://api.github.com/users/paulmoody3201-ship-it/repos",
+        "events_url": "https://api.github.com/users/paulmoody3201-ship-it/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/paulmoody3201-ship-it/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "6bc9aa50a3dcc7a7f8d4dcda371000c6bb3288d7",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/6bc9aa50a3dcc7a7f8d4dcda371000c6bb3288d7",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/6bc9aa50a3dcc7a7f8d4dcda371000c6bb3288d7"
+        }
+      ]
+    },
+    {
+      "sha": "9ab4d2e8f3edaf864d0f31873420ade894400ebe",
+      "node_id": "C_kwDONN78Q9oAKDlhYjRkMmU4ZjNlZGFmODY0ZDBmMzE4NzM0MjBhZGU4OTQ0MDBlYmU",
+      "commit": {
+        "author": {
+          "name": "Qi Rancky",
+          "email": "paulmoody3201@gmail.com",
+          "date": "2024-11-14T17:53:34Z"
+        },
+        "committer": {
+          "name": "Qi Rancky",
+          "email": "paulmoody3201@gmail.com",
+          "date": "2024-11-14T17:53:34Z"
+        },
+        "message": "更新 Custom_Clash.ini 和 Custom_Direct.list 中的规则集链接，注释掉不再使用的规则",
+        "tree": {
+          "sha": "036fe035747401017ff3859cd343cf2119df8739",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/036fe035747401017ff3859cd343cf2119df8739"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/9ab4d2e8f3edaf864d0f31873420ade894400ebe",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/9ab4d2e8f3edaf864d0f31873420ade894400ebe",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/9ab4d2e8f3edaf864d0f31873420ade894400ebe",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/9ab4d2e8f3edaf864d0f31873420ade894400ebe/comments",
+      "author": {
+        "login": "paulmoody3201-ship-it",
+        "id": 278263341,
+        "node_id": "U_kgDOEJX2LQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/278263341?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/paulmoody3201-ship-it",
+        "html_url": "https://github.com/paulmoody3201-ship-it",
+        "followers_url": "https://api.github.com/users/paulmoody3201-ship-it/followers",
+        "following_url": "https://api.github.com/users/paulmoody3201-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/paulmoody3201-ship-it/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/paulmoody3201-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/paulmoody3201-ship-it/subscriptions",
+        "organizations_url": "https://api.github.com/users/paulmoody3201-ship-it/orgs",
+        "repos_url": "https://api.github.com/users/paulmoody3201-ship-it/repos",
+        "events_url": "https://api.github.com/users/paulmoody3201-ship-it/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/paulmoody3201-ship-it/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "paulmoody3201-ship-it",
+        "id": 278263341,
+        "node_id": "U_kgDOEJX2LQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/278263341?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/paulmoody3201-ship-it",
+        "html_url": "https://github.com/paulmoody3201-ship-it",
+        "followers_url": "https://api.github.com/users/paulmoody3201-ship-it/followers",
+        "following_url": "https://api.github.com/users/paulmoody3201-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/paulmoody3201-ship-it/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/paulmoody3201-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/paulmoody3201-ship-it/subscriptions",
+        "organizations_url": "https://api.github.com/users/paulmoody3201-ship-it/orgs",
+        "repos_url": "https://api.github.com/users/paulmoody3201-ship-it/repos",
+        "events_url": "https://api.github.com/users/paulmoody3201-ship-it/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/paulmoody3201-ship-it/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "572282c8fe235e98be3cba0bc21f72757879d0e8",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/572282c8fe235e98be3cba0bc21f72757879d0e8",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/572282c8fe235e98be3cba0bc21f72757879d0e8"
+        }
+      ]
+    },
+    {
+      "sha": "89217aebd3023e0cc6f826cf0baa7942b4aabf48",
+      "node_id": "C_kwDONN78Q9oAKDg5MjE3YWViZDMwMjNlMGNjNmY4MjZjZjBiYWE3OTQyYjRhYWJmNDg",
+      "commit": {
+        "author": {
+          "name": "Qi Rancky",
+          "email": "paulmoody3201@gmail.com",
+          "date": "2024-11-15T09:49:31Z"
+        },
+        "committer": {
+          "name": "Qi Rancky",
+          "email": "paulmoody3201@gmail.com",
+          "date": "2024-11-15T09:49:31Z"
+        },
+        "message": "更新 Custom_Direct.list，添加 Google Play 相关条目；更新 Custom_Proxy.list，移除不再使用的 Google Play 条目",
+        "tree": {
+          "sha": "457012607b0eff4eb2018e0f9d54ad29b5eb90d4",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/457012607b0eff4eb2018e0f9d54ad29b5eb90d4"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/89217aebd3023e0cc6f826cf0baa7942b4aabf48",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/89217aebd3023e0cc6f826cf0baa7942b4aabf48",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/89217aebd3023e0cc6f826cf0baa7942b4aabf48",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/89217aebd3023e0cc6f826cf0baa7942b4aabf48/comments",
+      "author": {
+        "login": "paulmoody3201-ship-it",
+        "id": 278263341,
+        "node_id": "U_kgDOEJX2LQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/278263341?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/paulmoody3201-ship-it",
+        "html_url": "https://github.com/paulmoody3201-ship-it",
+        "followers_url": "https://api.github.com/users/paulmoody3201-ship-it/followers",
+        "following_url": "https://api.github.com/users/paulmoody3201-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/paulmoody3201-ship-it/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/paulmoody3201-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/paulmoody3201-ship-it/subscriptions",
+        "organizations_url": "https://api.github.com/users/paulmoody3201-ship-it/orgs",
+        "repos_url": "https://api.github.com/users/paulmoody3201-ship-it/repos",
+        "events_url": "https://api.github.com/users/paulmoody3201-ship-it/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/paulmoody3201-ship-it/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "paulmoody3201-ship-it",
+        "id": 278263341,
+        "node_id": "U_kgDOEJX2LQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/278263341?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/paulmoody3201-ship-it",
+        "html_url": "https://github.com/paulmoody3201-ship-it",
+        "followers_url": "https://api.github.com/users/paulmoody3201-ship-it/followers",
+        "following_url": "https://api.github.com/users/paulmoody3201-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/paulmoody3201-ship-it/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/paulmoody3201-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/paulmoody3201-ship-it/subscriptions",
+        "organizations_url": "https://api.github.com/users/paulmoody3201-ship-it/orgs",
+        "repos_url": "https://api.github.com/users/paulmoody3201-ship-it/repos",
+        "events_url": "https://api.github.com/users/paulmoody3201-ship-it/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/paulmoody3201-ship-it/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "9ab4d2e8f3edaf864d0f31873420ade894400ebe",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/9ab4d2e8f3edaf864d0f31873420ade894400ebe",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/9ab4d2e8f3edaf864d0f31873420ade894400ebe"
+        }
+      ]
+    },
+    {
+      "sha": "c5433c83744c9a3c1489033fef28e0b01d9dfc15",
+      "node_id": "C_kwDONN78Q9oAKGM1NDMzYzgzNzQ0YzlhM2MxNDg5MDMzZmVmMjhlMGIwMWQ5ZGZjMTU",
+      "commit": {
+        "author": {
+          "name": "Qi Rancky",
+          "email": "paulmoody3201@gmail.com",
+          "date": "2024-11-15T17:55:22Z"
+        },
+        "committer": {
+          "name": "Qi Rancky",
+          "email": "paulmoody3201@gmail.com",
+          "date": "2024-11-15T17:55:22Z"
+        },
+        "message": "更新 Custom_Proxy.list，添加嵌入式相关域名",
+        "tree": {
+          "sha": "4bde7542da3de4df01f760bf1ad9551f2873d537",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/4bde7542da3de4df01f760bf1ad9551f2873d537"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/c5433c83744c9a3c1489033fef28e0b01d9dfc15",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/c5433c83744c9a3c1489033fef28e0b01d9dfc15",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/c5433c83744c9a3c1489033fef28e0b01d9dfc15",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/c5433c83744c9a3c1489033fef28e0b01d9dfc15/comments",
+      "author": {
+        "login": "paulmoody3201-ship-it",
+        "id": 278263341,
+        "node_id": "U_kgDOEJX2LQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/278263341?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/paulmoody3201-ship-it",
+        "html_url": "https://github.com/paulmoody3201-ship-it",
+        "followers_url": "https://api.github.com/users/paulmoody3201-ship-it/followers",
+        "following_url": "https://api.github.com/users/paulmoody3201-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/paulmoody3201-ship-it/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/paulmoody3201-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/paulmoody3201-ship-it/subscriptions",
+        "organizations_url": "https://api.github.com/users/paulmoody3201-ship-it/orgs",
+        "repos_url": "https://api.github.com/users/paulmoody3201-ship-it/repos",
+        "events_url": "https://api.github.com/users/paulmoody3201-ship-it/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/paulmoody3201-ship-it/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "paulmoody3201-ship-it",
+        "id": 278263341,
+        "node_id": "U_kgDOEJX2LQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/278263341?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/paulmoody3201-ship-it",
+        "html_url": "https://github.com/paulmoody3201-ship-it",
+        "followers_url": "https://api.github.com/users/paulmoody3201-ship-it/followers",
+        "following_url": "https://api.github.com/users/paulmoody3201-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/paulmoody3201-ship-it/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/paulmoody3201-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/paulmoody3201-ship-it/subscriptions",
+        "organizations_url": "https://api.github.com/users/paulmoody3201-ship-it/orgs",
+        "repos_url": "https://api.github.com/users/paulmoody3201-ship-it/repos",
+        "events_url": "https://api.github.com/users/paulmoody3201-ship-it/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/paulmoody3201-ship-it/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "89217aebd3023e0cc6f826cf0baa7942b4aabf48",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/89217aebd3023e0cc6f826cf0baa7942b4aabf48",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/89217aebd3023e0cc6f826cf0baa7942b4aabf48"
+        }
+      ]
+    },
+    {
+      "sha": "f9c97b2a4d2f35a20e8611f1f9550c0710a367fc",
+      "node_id": "C_kwDONN78Q9oAKGY5Yzk3YjJhNGQyZjM1YTIwZTg2MTFmMWY5NTUwYzA3MTBhMzY3ZmM",
+      "commit": {
+        "author": {
+          "name": "Qi Rancky",
+          "email": "paulmoody3201@gmail.com",
+          "date": "2024-11-15T18:36:58Z"
+        },
+        "committer": {
+          "name": "Qi Rancky",
+          "email": "paulmoody3201@gmail.com",
+          "date": "2024-11-15T18:36:58Z"
+        },
+        "message": "更新 Custom_Clash.ini，调整漏网之鱼节点的选项顺序",
+        "tree": {
+          "sha": "55a1ace4ce4f646086687cc04c7f394732645df4",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/55a1ace4ce4f646086687cc04c7f394732645df4"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/f9c97b2a4d2f35a20e8611f1f9550c0710a367fc",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/f9c97b2a4d2f35a20e8611f1f9550c0710a367fc",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/f9c97b2a4d2f35a20e8611f1f9550c0710a367fc",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/f9c97b2a4d2f35a20e8611f1f9550c0710a367fc/comments",
+      "author": {
+        "login": "paulmoody3201-ship-it",
+        "id": 278263341,
+        "node_id": "U_kgDOEJX2LQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/278263341?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/paulmoody3201-ship-it",
+        "html_url": "https://github.com/paulmoody3201-ship-it",
+        "followers_url": "https://api.github.com/users/paulmoody3201-ship-it/followers",
+        "following_url": "https://api.github.com/users/paulmoody3201-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/paulmoody3201-ship-it/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/paulmoody3201-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/paulmoody3201-ship-it/subscriptions",
+        "organizations_url": "https://api.github.com/users/paulmoody3201-ship-it/orgs",
+        "repos_url": "https://api.github.com/users/paulmoody3201-ship-it/repos",
+        "events_url": "https://api.github.com/users/paulmoody3201-ship-it/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/paulmoody3201-ship-it/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "paulmoody3201-ship-it",
+        "id": 278263341,
+        "node_id": "U_kgDOEJX2LQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/278263341?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/paulmoody3201-ship-it",
+        "html_url": "https://github.com/paulmoody3201-ship-it",
+        "followers_url": "https://api.github.com/users/paulmoody3201-ship-it/followers",
+        "following_url": "https://api.github.com/users/paulmoody3201-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/paulmoody3201-ship-it/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/paulmoody3201-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/paulmoody3201-ship-it/subscriptions",
+        "organizations_url": "https://api.github.com/users/paulmoody3201-ship-it/orgs",
+        "repos_url": "https://api.github.com/users/paulmoody3201-ship-it/repos",
+        "events_url": "https://api.github.com/users/paulmoody3201-ship-it/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/paulmoody3201-ship-it/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "c5433c83744c9a3c1489033fef28e0b01d9dfc15",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/c5433c83744c9a3c1489033fef28e0b01d9dfc15",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/c5433c83744c9a3c1489033fef28e0b01d9dfc15"
+        }
+      ]
+    },
+    {
+      "sha": "3e0a619c68e84fc472b414ce65d00ae1941ba276",
+      "node_id": "C_kwDONN78Q9oAKDNlMGE2MTljNjhlODRmYzQ3MmI0MTRjZTY1ZDAwYWUxOTQxYmEyNzY",
+      "commit": {
+        "author": {
+          "name": "Qi Rancky",
+          "email": "paulmoody3201@gmail.com",
+          "date": "2024-11-15T18:42:50Z"
+        },
+        "committer": {
+          "name": "Qi Rancky",
+          "email": "paulmoody3201@gmail.com",
+          "date": "2024-11-15T18:42:50Z"
+        },
+        "message": "更新 Custom_Direct.list，添加嵌入式相关域名",
+        "tree": {
+          "sha": "788c2efba498c64127f92a4484a5aceb8a3f25f9",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/788c2efba498c64127f92a4484a5aceb8a3f25f9"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/3e0a619c68e84fc472b414ce65d00ae1941ba276",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/3e0a619c68e84fc472b414ce65d00ae1941ba276",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/3e0a619c68e84fc472b414ce65d00ae1941ba276",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/3e0a619c68e84fc472b414ce65d00ae1941ba276/comments",
+      "author": {
+        "login": "paulmoody3201-ship-it",
+        "id": 278263341,
+        "node_id": "U_kgDOEJX2LQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/278263341?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/paulmoody3201-ship-it",
+        "html_url": "https://github.com/paulmoody3201-ship-it",
+        "followers_url": "https://api.github.com/users/paulmoody3201-ship-it/followers",
+        "following_url": "https://api.github.com/users/paulmoody3201-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/paulmoody3201-ship-it/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/paulmoody3201-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/paulmoody3201-ship-it/subscriptions",
+        "organizations_url": "https://api.github.com/users/paulmoody3201-ship-it/orgs",
+        "repos_url": "https://api.github.com/users/paulmoody3201-ship-it/repos",
+        "events_url": "https://api.github.com/users/paulmoody3201-ship-it/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/paulmoody3201-ship-it/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "paulmoody3201-ship-it",
+        "id": 278263341,
+        "node_id": "U_kgDOEJX2LQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/278263341?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/paulmoody3201-ship-it",
+        "html_url": "https://github.com/paulmoody3201-ship-it",
+        "followers_url": "https://api.github.com/users/paulmoody3201-ship-it/followers",
+        "following_url": "https://api.github.com/users/paulmoody3201-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/paulmoody3201-ship-it/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/paulmoody3201-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/paulmoody3201-ship-it/subscriptions",
+        "organizations_url": "https://api.github.com/users/paulmoody3201-ship-it/orgs",
+        "repos_url": "https://api.github.com/users/paulmoody3201-ship-it/repos",
+        "events_url": "https://api.github.com/users/paulmoody3201-ship-it/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/paulmoody3201-ship-it/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "f9c97b2a4d2f35a20e8611f1f9550c0710a367fc",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/f9c97b2a4d2f35a20e8611f1f9550c0710a367fc",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/f9c97b2a4d2f35a20e8611f1f9550c0710a367fc"
+        }
+      ]
+    },
+    {
+      "sha": "ec37c8765d5fab1e04097047cc970c3ffd112ba1",
+      "node_id": "C_kwDONN78Q9oAKGVjMzdjODc2NWQ1ZmFiMWUwNDA5NzA0N2NjOTcwYzNmZmQxMTJiYTE",
+      "commit": {
+        "author": {
+          "name": "Qi Rancky",
+          "email": "paulmoody3201@gmail.com",
+          "date": "2024-11-15T18:46:47Z"
+        },
+        "committer": {
+          "name": "Qi Rancky",
+          "email": "paulmoody3201@gmail.com",
+          "date": "2024-11-15T18:46:47Z"
+        },
+        "message": "更新 Custom_Direct.list，修正嵌入式相关域名的格式",
+        "tree": {
+          "sha": "b92d33b6571792e9621bf71d2447122ecc7ebfb2",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/b92d33b6571792e9621bf71d2447122ecc7ebfb2"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/ec37c8765d5fab1e04097047cc970c3ffd112ba1",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/ec37c8765d5fab1e04097047cc970c3ffd112ba1",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/ec37c8765d5fab1e04097047cc970c3ffd112ba1",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/ec37c8765d5fab1e04097047cc970c3ffd112ba1/comments",
+      "author": {
+        "login": "paulmoody3201-ship-it",
+        "id": 278263341,
+        "node_id": "U_kgDOEJX2LQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/278263341?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/paulmoody3201-ship-it",
+        "html_url": "https://github.com/paulmoody3201-ship-it",
+        "followers_url": "https://api.github.com/users/paulmoody3201-ship-it/followers",
+        "following_url": "https://api.github.com/users/paulmoody3201-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/paulmoody3201-ship-it/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/paulmoody3201-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/paulmoody3201-ship-it/subscriptions",
+        "organizations_url": "https://api.github.com/users/paulmoody3201-ship-it/orgs",
+        "repos_url": "https://api.github.com/users/paulmoody3201-ship-it/repos",
+        "events_url": "https://api.github.com/users/paulmoody3201-ship-it/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/paulmoody3201-ship-it/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "paulmoody3201-ship-it",
+        "id": 278263341,
+        "node_id": "U_kgDOEJX2LQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/278263341?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/paulmoody3201-ship-it",
+        "html_url": "https://github.com/paulmoody3201-ship-it",
+        "followers_url": "https://api.github.com/users/paulmoody3201-ship-it/followers",
+        "following_url": "https://api.github.com/users/paulmoody3201-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/paulmoody3201-ship-it/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/paulmoody3201-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/paulmoody3201-ship-it/subscriptions",
+        "organizations_url": "https://api.github.com/users/paulmoody3201-ship-it/orgs",
+        "repos_url": "https://api.github.com/users/paulmoody3201-ship-it/repos",
+        "events_url": "https://api.github.com/users/paulmoody3201-ship-it/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/paulmoody3201-ship-it/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "3e0a619c68e84fc472b414ce65d00ae1941ba276",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/3e0a619c68e84fc472b414ce65d00ae1941ba276",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/3e0a619c68e84fc472b414ce65d00ae1941ba276"
+        }
+      ]
+    },
+    {
+      "sha": "273f17a6ac5b40e8467bb625264840dd7d76acbd",
+      "node_id": "C_kwDONN78Q9oAKDI3M2YxN2E2YWM1YjQwZTg0NjdiYjYyNTI2NDg0MGRkN2Q3NmFjYmQ",
+      "commit": {
+        "author": {
+          "name": "Qi Rancky",
+          "email": "paulmoody3201@gmail.com",
+          "date": "2024-11-15T18:47:37Z"
+        },
+        "committer": {
+          "name": "Qi Rancky",
+          "email": "paulmoody3201@gmail.com",
+          "date": "2024-11-15T18:47:37Z"
+        },
+        "message": "更新 Custom_Proxy.list，修正 arduino.cc 的域名格式",
+        "tree": {
+          "sha": "b7974f727a87b662e457accfba5a69ae21e6b178",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/b7974f727a87b662e457accfba5a69ae21e6b178"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/273f17a6ac5b40e8467bb625264840dd7d76acbd",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/273f17a6ac5b40e8467bb625264840dd7d76acbd",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/273f17a6ac5b40e8467bb625264840dd7d76acbd",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/273f17a6ac5b40e8467bb625264840dd7d76acbd/comments",
+      "author": {
+        "login": "paulmoody3201-ship-it",
+        "id": 278263341,
+        "node_id": "U_kgDOEJX2LQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/278263341?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/paulmoody3201-ship-it",
+        "html_url": "https://github.com/paulmoody3201-ship-it",
+        "followers_url": "https://api.github.com/users/paulmoody3201-ship-it/followers",
+        "following_url": "https://api.github.com/users/paulmoody3201-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/paulmoody3201-ship-it/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/paulmoody3201-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/paulmoody3201-ship-it/subscriptions",
+        "organizations_url": "https://api.github.com/users/paulmoody3201-ship-it/orgs",
+        "repos_url": "https://api.github.com/users/paulmoody3201-ship-it/repos",
+        "events_url": "https://api.github.com/users/paulmoody3201-ship-it/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/paulmoody3201-ship-it/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "paulmoody3201-ship-it",
+        "id": 278263341,
+        "node_id": "U_kgDOEJX2LQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/278263341?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/paulmoody3201-ship-it",
+        "html_url": "https://github.com/paulmoody3201-ship-it",
+        "followers_url": "https://api.github.com/users/paulmoody3201-ship-it/followers",
+        "following_url": "https://api.github.com/users/paulmoody3201-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/paulmoody3201-ship-it/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/paulmoody3201-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/paulmoody3201-ship-it/subscriptions",
+        "organizations_url": "https://api.github.com/users/paulmoody3201-ship-it/orgs",
+        "repos_url": "https://api.github.com/users/paulmoody3201-ship-it/repos",
+        "events_url": "https://api.github.com/users/paulmoody3201-ship-it/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/paulmoody3201-ship-it/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "ec37c8765d5fab1e04097047cc970c3ffd112ba1",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/ec37c8765d5fab1e04097047cc970c3ffd112ba1",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/ec37c8765d5fab1e04097047cc970c3ffd112ba1"
+        }
+      ]
+    },
+    {
+      "sha": "7426913a277987a5a56f8b487fe461ccc5628f57",
+      "node_id": "C_kwDONN78Q9oAKDc0MjY5MTNhMjc3OTg3YTVhNTZmOGI0ODdmZTQ2MWNjYzU2MjhmNTc",
+      "commit": {
+        "author": {
+          "name": "Qi Rancky",
+          "email": "paulmoody3201@gmail.com",
+          "date": "2024-11-18T05:43:45Z"
+        },
+        "committer": {
+          "name": "Qi Rancky",
+          "email": "paulmoody3201@gmail.com",
+          "date": "2024-11-18T05:43:45Z"
+        },
+        "message": "更新 Custom_Clash.ini，调整谷歌FCM和谷歌服务的选项顺序",
+        "tree": {
+          "sha": "30257bfb8cd8e35fed16235cf41cded877e48dee",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/30257bfb8cd8e35fed16235cf41cded877e48dee"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/7426913a277987a5a56f8b487fe461ccc5628f57",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/7426913a277987a5a56f8b487fe461ccc5628f57",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/7426913a277987a5a56f8b487fe461ccc5628f57",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/7426913a277987a5a56f8b487fe461ccc5628f57/comments",
+      "author": {
+        "login": "paulmoody3201-ship-it",
+        "id": 278263341,
+        "node_id": "U_kgDOEJX2LQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/278263341?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/paulmoody3201-ship-it",
+        "html_url": "https://github.com/paulmoody3201-ship-it",
+        "followers_url": "https://api.github.com/users/paulmoody3201-ship-it/followers",
+        "following_url": "https://api.github.com/users/paulmoody3201-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/paulmoody3201-ship-it/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/paulmoody3201-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/paulmoody3201-ship-it/subscriptions",
+        "organizations_url": "https://api.github.com/users/paulmoody3201-ship-it/orgs",
+        "repos_url": "https://api.github.com/users/paulmoody3201-ship-it/repos",
+        "events_url": "https://api.github.com/users/paulmoody3201-ship-it/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/paulmoody3201-ship-it/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "paulmoody3201-ship-it",
+        "id": 278263341,
+        "node_id": "U_kgDOEJX2LQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/278263341?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/paulmoody3201-ship-it",
+        "html_url": "https://github.com/paulmoody3201-ship-it",
+        "followers_url": "https://api.github.com/users/paulmoody3201-ship-it/followers",
+        "following_url": "https://api.github.com/users/paulmoody3201-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/paulmoody3201-ship-it/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/paulmoody3201-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/paulmoody3201-ship-it/subscriptions",
+        "organizations_url": "https://api.github.com/users/paulmoody3201-ship-it/orgs",
+        "repos_url": "https://api.github.com/users/paulmoody3201-ship-it/repos",
+        "events_url": "https://api.github.com/users/paulmoody3201-ship-it/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/paulmoody3201-ship-it/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "273f17a6ac5b40e8467bb625264840dd7d76acbd",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/273f17a6ac5b40e8467bb625264840dd7d76acbd",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/273f17a6ac5b40e8467bb625264840dd7d76acbd"
+        }
+      ]
+    },
+    {
+      "sha": "14b41429d4be38a9c5b4f6913b44b1e18c9f7074",
+      "node_id": "C_kwDONN78Q9oAKDE0YjQxNDI5ZDRiZTM4YTljNWI0ZjY5MTNiNDRiMWUxOGM5ZjcwNzQ",
+      "commit": {
+        "author": {
+          "name": "Qi Rancky",
+          "email": "paulmoody3201@gmail.com",
+          "date": "2024-11-18T05:45:55Z"
+        },
+        "committer": {
+          "name": "Qi Rancky",
+          "email": "paulmoody3201@gmail.com",
+          "date": "2024-11-18T05:45:55Z"
+        },
+        "message": "更新 Custom_Clash.ini，调整谷歌服务的选项顺序",
+        "tree": {
+          "sha": "41ab913e52da6ccfa11d235f3abe0bf74b4f4dce",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/41ab913e52da6ccfa11d235f3abe0bf74b4f4dce"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/14b41429d4be38a9c5b4f6913b44b1e18c9f7074",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/14b41429d4be38a9c5b4f6913b44b1e18c9f7074",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/14b41429d4be38a9c5b4f6913b44b1e18c9f7074",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/14b41429d4be38a9c5b4f6913b44b1e18c9f7074/comments",
+      "author": {
+        "login": "paulmoody3201-ship-it",
+        "id": 278263341,
+        "node_id": "U_kgDOEJX2LQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/278263341?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/paulmoody3201-ship-it",
+        "html_url": "https://github.com/paulmoody3201-ship-it",
+        "followers_url": "https://api.github.com/users/paulmoody3201-ship-it/followers",
+        "following_url": "https://api.github.com/users/paulmoody3201-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/paulmoody3201-ship-it/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/paulmoody3201-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/paulmoody3201-ship-it/subscriptions",
+        "organizations_url": "https://api.github.com/users/paulmoody3201-ship-it/orgs",
+        "repos_url": "https://api.github.com/users/paulmoody3201-ship-it/repos",
+        "events_url": "https://api.github.com/users/paulmoody3201-ship-it/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/paulmoody3201-ship-it/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "paulmoody3201-ship-it",
+        "id": 278263341,
+        "node_id": "U_kgDOEJX2LQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/278263341?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/paulmoody3201-ship-it",
+        "html_url": "https://github.com/paulmoody3201-ship-it",
+        "followers_url": "https://api.github.com/users/paulmoody3201-ship-it/followers",
+        "following_url": "https://api.github.com/users/paulmoody3201-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/paulmoody3201-ship-it/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/paulmoody3201-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/paulmoody3201-ship-it/subscriptions",
+        "organizations_url": "https://api.github.com/users/paulmoody3201-ship-it/orgs",
+        "repos_url": "https://api.github.com/users/paulmoody3201-ship-it/repos",
+        "events_url": "https://api.github.com/users/paulmoody3201-ship-it/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/paulmoody3201-ship-it/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "7426913a277987a5a56f8b487fe461ccc5628f57",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/7426913a277987a5a56f8b487fe461ccc5628f57",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/7426913a277987a5a56f8b487fe461ccc5628f57"
+        }
+      ]
+    },
+    {
+      "sha": "e8059097aab99a40ee2eb87815acaf75b40e5a5e",
+      "node_id": "C_kwDONN78Q9oAKGU4MDU5MDk3YWFiOTlhNDBlZTJlYjg3ODE1YWNhZjc1YjQwZTVhNWU",
+      "commit": {
+        "author": {
+          "name": "Qi Rancky",
+          "email": "paulmoody3201@gmail.com",
+          "date": "2024-11-18T05:47:01Z"
+        },
+        "committer": {
+          "name": "Qi Rancky",
+          "email": "paulmoody3201@gmail.com",
+          "date": "2024-11-18T05:47:01Z"
+        },
+        "message": "更新 Custom_Clash.ini，调整谷歌服务的选项格式",
+        "tree": {
+          "sha": "9ca09029d3011f4ce2d74db245dcf78334dda575",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/9ca09029d3011f4ce2d74db245dcf78334dda575"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/e8059097aab99a40ee2eb87815acaf75b40e5a5e",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/e8059097aab99a40ee2eb87815acaf75b40e5a5e",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/e8059097aab99a40ee2eb87815acaf75b40e5a5e",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/e8059097aab99a40ee2eb87815acaf75b40e5a5e/comments",
+      "author": {
+        "login": "paulmoody3201-ship-it",
+        "id": 278263341,
+        "node_id": "U_kgDOEJX2LQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/278263341?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/paulmoody3201-ship-it",
+        "html_url": "https://github.com/paulmoody3201-ship-it",
+        "followers_url": "https://api.github.com/users/paulmoody3201-ship-it/followers",
+        "following_url": "https://api.github.com/users/paulmoody3201-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/paulmoody3201-ship-it/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/paulmoody3201-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/paulmoody3201-ship-it/subscriptions",
+        "organizations_url": "https://api.github.com/users/paulmoody3201-ship-it/orgs",
+        "repos_url": "https://api.github.com/users/paulmoody3201-ship-it/repos",
+        "events_url": "https://api.github.com/users/paulmoody3201-ship-it/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/paulmoody3201-ship-it/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "paulmoody3201-ship-it",
+        "id": 278263341,
+        "node_id": "U_kgDOEJX2LQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/278263341?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/paulmoody3201-ship-it",
+        "html_url": "https://github.com/paulmoody3201-ship-it",
+        "followers_url": "https://api.github.com/users/paulmoody3201-ship-it/followers",
+        "following_url": "https://api.github.com/users/paulmoody3201-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/paulmoody3201-ship-it/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/paulmoody3201-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/paulmoody3201-ship-it/subscriptions",
+        "organizations_url": "https://api.github.com/users/paulmoody3201-ship-it/orgs",
+        "repos_url": "https://api.github.com/users/paulmoody3201-ship-it/repos",
+        "events_url": "https://api.github.com/users/paulmoody3201-ship-it/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/paulmoody3201-ship-it/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "14b41429d4be38a9c5b4f6913b44b1e18c9f7074",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/14b41429d4be38a9c5b4f6913b44b1e18c9f7074",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/14b41429d4be38a9c5b4f6913b44b1e18c9f7074"
+        }
+      ]
+    },
+    {
+      "sha": "0a8df16ea3d33b2c89721f319b134e9676698d2d",
+      "node_id": "C_kwDONN78Q9oAKDBhOGRmMTZlYTNkMzNiMmM4OTcyMWYzMTliMTM0ZTk2NzY2OThkMmQ",
+      "commit": {
+        "author": {
+          "name": "Qi Rancky",
+          "email": "paulmoody3201@gmail.com",
+          "date": "2024-11-18T05:52:34Z"
+        },
+        "committer": {
+          "name": "Qi Rancky",
+          "email": "paulmoody3201@gmail.com",
+          "date": "2024-11-18T05:52:34Z"
+        },
+        "message": "更新 Custom_Clash.ini，修正谷歌服务的选项格式",
+        "tree": {
+          "sha": "4e0ff8bdd82205cd4f314d8ecf02e30bb0f00b7a",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/4e0ff8bdd82205cd4f314d8ecf02e30bb0f00b7a"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/0a8df16ea3d33b2c89721f319b134e9676698d2d",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/0a8df16ea3d33b2c89721f319b134e9676698d2d",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/0a8df16ea3d33b2c89721f319b134e9676698d2d",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/0a8df16ea3d33b2c89721f319b134e9676698d2d/comments",
+      "author": {
+        "login": "paulmoody3201-ship-it",
+        "id": 278263341,
+        "node_id": "U_kgDOEJX2LQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/278263341?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/paulmoody3201-ship-it",
+        "html_url": "https://github.com/paulmoody3201-ship-it",
+        "followers_url": "https://api.github.com/users/paulmoody3201-ship-it/followers",
+        "following_url": "https://api.github.com/users/paulmoody3201-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/paulmoody3201-ship-it/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/paulmoody3201-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/paulmoody3201-ship-it/subscriptions",
+        "organizations_url": "https://api.github.com/users/paulmoody3201-ship-it/orgs",
+        "repos_url": "https://api.github.com/users/paulmoody3201-ship-it/repos",
+        "events_url": "https://api.github.com/users/paulmoody3201-ship-it/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/paulmoody3201-ship-it/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "paulmoody3201-ship-it",
+        "id": 278263341,
+        "node_id": "U_kgDOEJX2LQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/278263341?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/paulmoody3201-ship-it",
+        "html_url": "https://github.com/paulmoody3201-ship-it",
+        "followers_url": "https://api.github.com/users/paulmoody3201-ship-it/followers",
+        "following_url": "https://api.github.com/users/paulmoody3201-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/paulmoody3201-ship-it/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/paulmoody3201-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/paulmoody3201-ship-it/subscriptions",
+        "organizations_url": "https://api.github.com/users/paulmoody3201-ship-it/orgs",
+        "repos_url": "https://api.github.com/users/paulmoody3201-ship-it/repos",
+        "events_url": "https://api.github.com/users/paulmoody3201-ship-it/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/paulmoody3201-ship-it/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "e8059097aab99a40ee2eb87815acaf75b40e5a5e",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/e8059097aab99a40ee2eb87815acaf75b40e5a5e",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/e8059097aab99a40ee2eb87815acaf75b40e5a5e"
+        }
+      ]
+    },
+    {
+      "sha": "1e006bb7142c66de59177e90442f8ccc9fc92cea",
+      "node_id": "C_kwDONN78Q9oAKDFlMDA2YmI3MTQyYzY2ZGU1OTE3N2U5MDQ0MmY4Y2NjOWZjOTJjZWE",
+      "commit": {
+        "author": {
+          "name": "Qi Rancky",
+          "email": "paulmoody3201@gmail.com",
+          "date": "2024-11-18T05:54:53Z"
+        },
+        "committer": {
+          "name": "Qi Rancky",
+          "email": "paulmoody3201@gmail.com",
+          "date": "2024-11-18T05:54:53Z"
+        },
+        "message": "更新 Custom_Clash.ini，修正谷歌服务的选项前缀",
+        "tree": {
+          "sha": "9ca09029d3011f4ce2d74db245dcf78334dda575",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/9ca09029d3011f4ce2d74db245dcf78334dda575"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/1e006bb7142c66de59177e90442f8ccc9fc92cea",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/1e006bb7142c66de59177e90442f8ccc9fc92cea",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/1e006bb7142c66de59177e90442f8ccc9fc92cea",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/1e006bb7142c66de59177e90442f8ccc9fc92cea/comments",
+      "author": {
+        "login": "paulmoody3201-ship-it",
+        "id": 278263341,
+        "node_id": "U_kgDOEJX2LQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/278263341?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/paulmoody3201-ship-it",
+        "html_url": "https://github.com/paulmoody3201-ship-it",
+        "followers_url": "https://api.github.com/users/paulmoody3201-ship-it/followers",
+        "following_url": "https://api.github.com/users/paulmoody3201-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/paulmoody3201-ship-it/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/paulmoody3201-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/paulmoody3201-ship-it/subscriptions",
+        "organizations_url": "https://api.github.com/users/paulmoody3201-ship-it/orgs",
+        "repos_url": "https://api.github.com/users/paulmoody3201-ship-it/repos",
+        "events_url": "https://api.github.com/users/paulmoody3201-ship-it/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/paulmoody3201-ship-it/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "paulmoody3201-ship-it",
+        "id": 278263341,
+        "node_id": "U_kgDOEJX2LQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/278263341?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/paulmoody3201-ship-it",
+        "html_url": "https://github.com/paulmoody3201-ship-it",
+        "followers_url": "https://api.github.com/users/paulmoody3201-ship-it/followers",
+        "following_url": "https://api.github.com/users/paulmoody3201-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/paulmoody3201-ship-it/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/paulmoody3201-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/paulmoody3201-ship-it/subscriptions",
+        "organizations_url": "https://api.github.com/users/paulmoody3201-ship-it/orgs",
+        "repos_url": "https://api.github.com/users/paulmoody3201-ship-it/repos",
+        "events_url": "https://api.github.com/users/paulmoody3201-ship-it/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/paulmoody3201-ship-it/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "0a8df16ea3d33b2c89721f319b134e9676698d2d",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/0a8df16ea3d33b2c89721f319b134e9676698d2d",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/0a8df16ea3d33b2c89721f319b134e9676698d2d"
+        }
+      ]
+    },
+    {
+      "sha": "441e3898aa823057f00849256f4aa8fb7741d009",
+      "node_id": "C_kwDONN78Q9oAKDQ0MWUzODk4YWE4MjMwNTdmMDA4NDkyNTZmNGFhOGZiNzc0MWQwMDk",
+      "commit": {
+        "author": {
+          "name": "Qi Rancky",
+          "email": "paulmoody3201@gmail.com",
+          "date": "2024-11-21T05:22:30Z"
+        },
+        "committer": {
+          "name": "Qi Rancky",
+          "email": "paulmoody3201@gmail.com",
+          "date": "2024-11-21T05:22:30Z"
+        },
+        "message": "更新 Custom_Proxy.list，添加多个图书相关域名",
+        "tree": {
+          "sha": "251cac621ca9020b6edba7f5276c9301408ae66c",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/251cac621ca9020b6edba7f5276c9301408ae66c"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/441e3898aa823057f00849256f4aa8fb7741d009",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/441e3898aa823057f00849256f4aa8fb7741d009",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/441e3898aa823057f00849256f4aa8fb7741d009",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/441e3898aa823057f00849256f4aa8fb7741d009/comments",
+      "author": {
+        "login": "paulmoody3201-ship-it",
+        "id": 278263341,
+        "node_id": "U_kgDOEJX2LQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/278263341?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/paulmoody3201-ship-it",
+        "html_url": "https://github.com/paulmoody3201-ship-it",
+        "followers_url": "https://api.github.com/users/paulmoody3201-ship-it/followers",
+        "following_url": "https://api.github.com/users/paulmoody3201-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/paulmoody3201-ship-it/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/paulmoody3201-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/paulmoody3201-ship-it/subscriptions",
+        "organizations_url": "https://api.github.com/users/paulmoody3201-ship-it/orgs",
+        "repos_url": "https://api.github.com/users/paulmoody3201-ship-it/repos",
+        "events_url": "https://api.github.com/users/paulmoody3201-ship-it/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/paulmoody3201-ship-it/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "paulmoody3201-ship-it",
+        "id": 278263341,
+        "node_id": "U_kgDOEJX2LQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/278263341?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/paulmoody3201-ship-it",
+        "html_url": "https://github.com/paulmoody3201-ship-it",
+        "followers_url": "https://api.github.com/users/paulmoody3201-ship-it/followers",
+        "following_url": "https://api.github.com/users/paulmoody3201-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/paulmoody3201-ship-it/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/paulmoody3201-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/paulmoody3201-ship-it/subscriptions",
+        "organizations_url": "https://api.github.com/users/paulmoody3201-ship-it/orgs",
+        "repos_url": "https://api.github.com/users/paulmoody3201-ship-it/repos",
+        "events_url": "https://api.github.com/users/paulmoody3201-ship-it/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/paulmoody3201-ship-it/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "1e006bb7142c66de59177e90442f8ccc9fc92cea",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/1e006bb7142c66de59177e90442f8ccc9fc92cea",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/1e006bb7142c66de59177e90442f8ccc9fc92cea"
+        }
+      ]
+    },
+    {
+      "sha": "a25b83bf213862a7baf85edcd997ef8a25c66dc3",
+      "node_id": "C_kwDONN78Q9oAKGEyNWI4M2JmMjEzODYyYTdiYWY4NWVkY2Q5OTdlZjhhMjVjNjZkYzM",
+      "commit": {
+        "author": {
+          "name": "Qi Rancky",
+          "email": "paulmoody3201@gmail.com",
+          "date": "2024-11-21T05:23:22Z"
+        },
+        "committer": {
+          "name": "Qi Rancky",
+          "email": "paulmoody3201@gmail.com",
+          "date": "2024-11-21T05:23:22Z"
+        },
+        "message": "更新 Custom_Proxy.list，将“book”注释修改为“library”",
+        "tree": {
+          "sha": "a62162ec33e0ce65f648b331a307210b46b9a063",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/a62162ec33e0ce65f648b331a307210b46b9a063"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/a25b83bf213862a7baf85edcd997ef8a25c66dc3",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/a25b83bf213862a7baf85edcd997ef8a25c66dc3",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/a25b83bf213862a7baf85edcd997ef8a25c66dc3",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/a25b83bf213862a7baf85edcd997ef8a25c66dc3/comments",
+      "author": {
+        "login": "paulmoody3201-ship-it",
+        "id": 278263341,
+        "node_id": "U_kgDOEJX2LQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/278263341?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/paulmoody3201-ship-it",
+        "html_url": "https://github.com/paulmoody3201-ship-it",
+        "followers_url": "https://api.github.com/users/paulmoody3201-ship-it/followers",
+        "following_url": "https://api.github.com/users/paulmoody3201-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/paulmoody3201-ship-it/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/paulmoody3201-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/paulmoody3201-ship-it/subscriptions",
+        "organizations_url": "https://api.github.com/users/paulmoody3201-ship-it/orgs",
+        "repos_url": "https://api.github.com/users/paulmoody3201-ship-it/repos",
+        "events_url": "https://api.github.com/users/paulmoody3201-ship-it/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/paulmoody3201-ship-it/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "paulmoody3201-ship-it",
+        "id": 278263341,
+        "node_id": "U_kgDOEJX2LQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/278263341?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/paulmoody3201-ship-it",
+        "html_url": "https://github.com/paulmoody3201-ship-it",
+        "followers_url": "https://api.github.com/users/paulmoody3201-ship-it/followers",
+        "following_url": "https://api.github.com/users/paulmoody3201-ship-it/following{/other_user}",
+        "gists_url": "https://api.github.com/users/paulmoody3201-ship-it/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/paulmoody3201-ship-it/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/paulmoody3201-ship-it/subscriptions",
+        "organizations_url": "https://api.github.com/users/paulmoody3201-ship-it/orgs",
+        "repos_url": "https://api.github.com/users/paulmoody3201-ship-it/repos",
+        "events_url": "https://api.github.com/users/paulmoody3201-ship-it/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/paulmoody3201-ship-it/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "441e3898aa823057f00849256f4aa8fb7741d009",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/441e3898aa823057f00849256f4aa8fb7741d009",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/441e3898aa823057f00849256f4aa8fb7741d009"
+        }
+      ]
+    },
+    {
+      "sha": "33c0ce7b80e6658f62289e7e808fe12b93e9e401",
+      "node_id": "C_kwDONN78Q9oAKDMzYzBjZTdiODBlNjY1OGY2MjI4OWU3ZTgwOGZlMTJiOTNlOWU0MDE",
+      "commit": {
+        "author": {
+          "name": "Nitmi",
+          "email": "114425147+Nitmi@users.noreply.github.com",
+          "date": "2024-11-22T15:34:26Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2024-11-22T15:34:26Z"
+        },
+        "message": "Update Custom_Direct.list\n\n添加 jiepei.com 到直连",
+        "tree": {
+          "sha": "172afd39e67d3fdaa1ae6c50fdd55e66655e1bb5",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/172afd39e67d3fdaa1ae6c50fdd55e66655e1bb5"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/33c0ce7b80e6658f62289e7e808fe12b93e9e401",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/33c0ce7b80e6658f62289e7e808fe12b93e9e401",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/33c0ce7b80e6658f62289e7e808fe12b93e9e401",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/33c0ce7b80e6658f62289e7e808fe12b93e9e401/comments",
+      "author": {
+        "login": "Nitmi",
+        "id": 114425147,
+        "node_id": "U_kgDOBtH9Ow",
+        "avatar_url": "https://avatars.githubusercontent.com/u/114425147?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Nitmi",
+        "html_url": "https://github.com/Nitmi",
+        "followers_url": "https://api.github.com/users/Nitmi/followers",
+        "following_url": "https://api.github.com/users/Nitmi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Nitmi/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/Nitmi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Nitmi/subscriptions",
+        "organizations_url": "https://api.github.com/users/Nitmi/orgs",
+        "repos_url": "https://api.github.com/users/Nitmi/repos",
+        "events_url": "https://api.github.com/users/Nitmi/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/Nitmi/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "a25b83bf213862a7baf85edcd997ef8a25c66dc3",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/a25b83bf213862a7baf85edcd997ef8a25c66dc3",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/a25b83bf213862a7baf85edcd997ef8a25c66dc3"
+        }
+      ]
+    },
+    {
+      "sha": "2d1692e5f2026287bafe5f7cd50a22f02d3c527e",
+      "node_id": "C_kwDONN78Q9oAKDJkMTY5MmU1ZjIwMjYyODdiYWZlNWY3Y2Q1MGEyMmYwMmQzYzUyN2U",
+      "commit": {
+        "author": {
+          "name": "Nitmi",
+          "email": "114425147+Nitmi@users.noreply.github.com",
+          "date": "2024-11-23T03:01:17Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2024-11-23T03:01:17Z"
+        },
+        "message": "Merge branch 'main' into main",
+        "tree": {
+          "sha": "16a71062eef0f2ea9571226fcc4817e11554f424",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/16a71062eef0f2ea9571226fcc4817e11554f424"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/2d1692e5f2026287bafe5f7cd50a22f02d3c527e",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/2d1692e5f2026287bafe5f7cd50a22f02d3c527e",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/2d1692e5f2026287bafe5f7cd50a22f02d3c527e",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/2d1692e5f2026287bafe5f7cd50a22f02d3c527e/comments",
+      "author": {
+        "login": "Nitmi",
+        "id": 114425147,
+        "node_id": "U_kgDOBtH9Ow",
+        "avatar_url": "https://avatars.githubusercontent.com/u/114425147?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Nitmi",
+        "html_url": "https://github.com/Nitmi",
+        "followers_url": "https://api.github.com/users/Nitmi/followers",
+        "following_url": "https://api.github.com/users/Nitmi/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Nitmi/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/Nitmi/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Nitmi/subscriptions",
+        "organizations_url": "https://api.github.com/users/Nitmi/orgs",
+        "repos_url": "https://api.github.com/users/Nitmi/repos",
+        "events_url": "https://api.github.com/users/Nitmi/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/Nitmi/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "33c0ce7b80e6658f62289e7e808fe12b93e9e401",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/33c0ce7b80e6658f62289e7e808fe12b93e9e401",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/33c0ce7b80e6658f62289e7e808fe12b93e9e401"
+        },
+        {
+          "sha": "dd1e7ef804aeb4c00952ef09609432f75bbd55ff",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/dd1e7ef804aeb4c00952ef09609432f75bbd55ff",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/dd1e7ef804aeb4c00952ef09609432f75bbd55ff"
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "sha": "cafcaa5d0dd53e160fae7f67f1e1a45f8db696af",
+      "filename": "README.md",
+      "status": "modified",
+      "additions": 10,
+      "deletions": 10,
+      "changes": 20,
+      "blob_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/2d1692e5f2026287bafe5f7cd50a22f02d3c527e/README.md",
+      "raw_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/raw/2d1692e5f2026287bafe5f7cd50a22f02d3c527e/README.md",
+      "contents_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/contents/README.md?ref=2d1692e5f2026287bafe5f7cd50a22f02d3c527e",
+      "patch": "@@ -1,3 +1,13 @@\n+## own description\n+### 参考项目\n+- https://github.com/Aethersailor/Custom_OpenClash_Rules\n+- https://github.com/ACL4SSR/ACL4SSR/tree/master\n+- https://github.com/sataniczack/Custom_Clash_Rules/tree/main\n+- https://github.com/Nitmi/shellclash-/blob/master/rules/ShellClash_Full.ini\n+> the third is forked from the first.\n+\n+\n+\n <h1 align=\"center\">OpenClash 保姆级设置方案<br>&<br>全分组防泄漏订阅转换模板</h1>\n \n <p align=\"center\">\n@@ -139,13 +149,3 @@ Traffic、GB、Expire\n [![](https://licensebuttons.net/l/by-sa/4.0/88x31.png)](https://creativecommons.org/licenses/by-sa/4.0/deed.zh)\n * CC-BY-SA-4.0  \n **谴责所有不遵循 LICENSE 的搬运行为。** \n-\n-## 星标记录\n-\n-<a href=\"https://star-history.com/#Aethersailor/Custom_OpenClash_Rules&Date\">\n- <picture>\n-   <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.star-history.com/svg?repos=Aethersailor/Custom_OpenClash_Rules&type=Date&theme=dark\" />\n-   <source media=\"(prefers-color-scheme: light)\" srcset=\"https://api.star-history.com/svg?repos=Aethersailor/Custom_OpenClash_Rules&type=Date\" />\n-   <img alt=\"Star History Chart\" src=\"https://api.star-history.com/svg?repos=Aethersailor/Custom_OpenClash_Rules&type=Date\" />\n- </picture>\n-</a>"
+    },
+    {
+      "sha": "c7106392ccbbfcdb7ca49ef5a3e1be041259e016",
+      "filename": "cfg/Custom_Clash.ini",
+      "status": "modified",
+      "additions": 51,
+      "deletions": 52,
+      "changes": 103,
+      "blob_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/2d1692e5f2026287bafe5f7cd50a22f02d3c527e/cfg%2FCustom_Clash.ini",
+      "raw_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/raw/2d1692e5f2026287bafe5f7cd50a22f02d3c527e/cfg%2FCustom_Clash.ini",
+      "contents_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/contents/cfg%2FCustom_Clash.ini?ref=2d1692e5f2026287bafe5f7cd50a22f02d3c527e",
+      "patch": "@@ -1,23 +1,19 @@\n-;Custom_OpenClash_Rules\n-;全分组防DNS泄漏订阅转换模板\n-;作者：https://github.com/Aethersailor\n-;基于 ACL4SSR 模板魔改而来\n-;项目地址：https://github.com/Aethersailor/Custom_OpenClash_Rules\n-;强烈建议搭配本项目配套教程，实现最佳化的 OpenClash 使用效果！\n-;教程：https://github.com/Aethersailor/Custom_OpenClash_Rules/wiki/OpenClash-%E8%AE%BE%E7%BD%AE%E6%96%B9%E6%A1%88\n-;有问题可提 issue，或者加入本项目 Telegram 群组进行讨论\n-;Telegram 群组：https://t.me/custom_openclash_rules_group\n-;Telegram 通知频道：https://t.me/custom_openclash_rules\n+;Nitmi_Custom_Clash_Rules\n+;超全分组防DNS泄漏订阅转换模板\n+;作者：nitmi\n+;基于 ACL4SSR 等模板魔改而来\n+;项目地址：https://github.com/Nitmi/Nitmi_Rules\n+\n \n [custom]\n ;设置规则标志位\n ;以下规则，按照从上往下的顺序遍历，优先命中上位规则\n ;修改顺序会影响分流效果\n \n ruleset=🎯 全球直连,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Lan/Lan.list\n-ruleset=🎯 全球直连,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Direct/Direct.list\n-ruleset=🎯 全球直连,https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Custom_Direct.list\n-ruleset=🚀 节点选择,https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Custom_Proxy.list\n+;ruleset=🎯 全球直连,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Direct/Direct.list\n+ruleset=🎯 全球直连,https://raw.githubusercontent.com/Nitmi/Nitmi_Rules/refs/heads/main/rule/Custom_Direct.list\n+ruleset=🚀 节点选择,https://raw.githubusercontent.com/Nitmi/Nitmi_Rules/refs/heads/main/rule/Custom_Proxy.list\n ruleset=📢 谷歌FCM,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GoogleFCM/GoogleFCM.list\n ruleset=🎯 全球直连,https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/GoogleCN.list\n ruleset=🚀 节点选择,https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/GoogleCNProxyIP.list\n@@ -33,7 +29,9 @@ ruleset=🤖 AI服务,https://raw.githubusercontent.com/blackmatrix7/ios_rule_sc\n ruleset=🚀 GitHub,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GitHub/GitHub.list\n ruleset=🚀 测速工具,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Speedtest/Speedtest.list\n ruleset=🍎 苹果服务,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Apple/Apple.list\n-ruleset=Ⓜ️ 微软服务,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Microsoft/Microsoft.list\n+ruleset=Ⓜ️ 微软Bing,https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Bing.list\n+ruleset=Ⓜ️ 微软云盘,https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/OneDrive.list\n+ruleset=Ⓜ️ 微软服务,https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Microsoft.list\n ruleset=📹 YouTube,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/YouTube/YouTube.list\n ruleset=🇬 谷歌服务,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Google/Google.list\n ruleset=🍘️ 小米服务,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/XiaoMi/XiaoMi.list\n@@ -72,52 +70,53 @@ ruleset=🐟 漏网之鱼,[]FINAL\n ;设置规则标志位结束\n \n ;设置节点分组标志位\n-custom_proxy_group=🚀 节点选择`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]♻️ 自动选择`[]🚀 手动切换\n+custom_proxy_group=🚀 节点选择`select`[]♻️ 自动选择`[]🚀 手动切换`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`.*\n custom_proxy_group=🚀 手动切换`select`.*\n-custom_proxy_group=♻️ 自动选择`url-test`.*`http://cp.cloudflare.com/generate_204`300,,50\n-custom_proxy_group=🚀 GitHub`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换`[]🎯 全球直连\n-custom_proxy_group=📲 Telegram`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换\n-custom_proxy_group=🕊️ Twitter(X)`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换`.*\n-custom_proxy_group=💬 ChatGPT`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换`.*\n-custom_proxy_group=💬 Copilot`select`[]🇺🇸 美国节点`[]🇭🇰 香港节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换`[]🎯 全球直连`.*\n-custom_proxy_group=🤖 AI服务`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换`.*\n-custom_proxy_group=🎶 TikTok`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换`[]🎯 全球直连`.*\n-custom_proxy_group=📹 YouTube`select`[]🇸🇬 新加坡节点`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换`.*\n-custom_proxy_group=🎥 Netflix`select`[]🇸🇬 新加坡节点`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换`.*\n-custom_proxy_group=🎥 DisneyPlus`select`[]🇸🇬 新加坡节点`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换`.*\n-custom_proxy_group=🎥 HBO`select`[]🇸🇬 新加坡节点`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换`[]🎯 全球直连`.*\n-custom_proxy_group=🎥 PrimeVideo`select`[]🇸🇬 新加坡节点`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换`[]🎯 全球直连`.*\n-custom_proxy_group=🎥 Emby`select`[]🎯 全球直连`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换`.*\n-custom_proxy_group=🎻 Spotify`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换`[]🎯 全球直连`.*\n-custom_proxy_group=📺 Bahamut`select`[]🇹🇼 台湾节点`[]🚀 节点选择`[]🚀 手动切换`[]🎯 全球直连\n+custom_proxy_group=♻️ 自动选择`url-test`.*`http://www.gstatic.com/generate_204`300,,50\n+custom_proxy_group=🚀 GitHub`select`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🇭🇰 香港节点`[]🇹🇼 台湾节点`[]🎯 全球直连`.*\n+custom_proxy_group=📲 Telegram`select`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🇭🇰 香港节点`[]🇹🇼 台湾节点`[]🎯 全球直连`.*\n+custom_proxy_group=🕊️ Twitter(X)`select`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🇭🇰 香港节点`[]🇹🇼 台湾节点`[]🎯 全球直连`.*\n+custom_proxy_group=💬 ChatGPT`select`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇭🇰 香港节点`[]🇹🇼 台湾节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换`🎯 全球直连`.*\n+custom_proxy_group=💬 Copilot`select`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇭🇰 香港节点`[]🇹🇼 台湾节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换`🎯 全球直连`.*\n+custom_proxy_group=🤖 人工智能`select`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇭🇰 香港节点`[]🇹🇼 台湾节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换`🎯 全球直连`.*\n+custom_proxy_group=🎶 TikTok`select`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇭🇰 香港节点`[]🇹🇼 台湾节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换`🎯 全球直连`.*\n+custom_proxy_group=📹 YouTube`select`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🇭🇰 香港节点`[]🇹🇼 台湾节点`[]🎯 全球直连`.*\n+custom_proxy_group=🎥 Netflix`select`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇭🇰 香港节点`[]🇹🇼 台湾节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换`🎯 全球直连`.*\n+custom_proxy_group=🎥 DisneyPlus`select`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🇭🇰 香港节点`[]🇹🇼 台湾节点`[]🎯 全球直连`.*\n+custom_proxy_group=🎥 HBO`select`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🇭🇰 香港节点`[]🇹🇼 台湾节点`[]🎯 全球直连`.*\n+custom_proxy_group=🎥 Emby`select`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🇭🇰 香港节点`[]🇹🇼 台湾节点`[]🎯 全球直连`.*\n+custom_proxy_group=🎻 Spotify`select`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇭🇰 香港节点`[]🇹🇼 台湾节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换`🎯 全球直连`.*\n+custom_proxy_group=📺 Bahamut`select`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🇭🇰 香港节点`[]🇹🇼 台湾节点`[]🎯 全球直连`.*\n custom_proxy_group=🎶 网易音乐`select`[]🎯 全球直连`[]🚀 节点选择`[]♻️ 自动选择`(网易|音乐|解锁|Music|NetEase)\n custom_proxy_group=📺 国内媒体`select`[]🎯 全球直连`[]🇹🇼 台湾节点`[]🇭🇰 香港节点\n-custom_proxy_group=🌎 国外媒体`select`[]🇸🇬 新加坡节点`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换`[]🎯 全球直连`.*\n-custom_proxy_group=🛒 国外电商`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换`.*\n-custom_proxy_group=📢 谷歌FCM`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换`[]🎯 全球直连\n-custom_proxy_group=🇬 谷歌服务`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换`[]🎯 全球直连\n-custom_proxy_group=🍎 苹果服务`select`[]🎯 全球直连`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换\n-custom_proxy_group=Ⓜ️ 微软服务`select`[]🎯 全球直连`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换\n+custom_proxy_group=🌎 国外媒体`select`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🇭🇰 香港节点`[]🇹🇼 台湾节点`[]🎯 全球直连`.*\n+custom_proxy_group=📢 谷歌FCM`select`[]🎯 全球直连`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🇭🇰 香港节点`[]🇹🇼 台湾节点`.*\n+custom_proxy_group=🇬 谷歌服务`select`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换`[]🎯 全球直连`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🇭🇰 香港节点`[]🇹🇼 台湾节点`.*\n+custom_proxy_group=🍎 苹果服务`select`[]🎯 全球直连`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇭🇰 香港节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换\n+custom_proxy_group=Ⓜ️ 微软Bing`select`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇭🇰 香港节点`[]🇹🇼 台湾节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换`🎯 全球直连`.*\n+custom_proxy_group=Ⓜ️ 微软云盘`select`[]🎯 全球直连`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换`.*\n+custom_proxy_group=Ⓜ️ 微软服务`select`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇭🇰 香港节点`[]🇹🇼 台湾节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换`🎯 全球直连`.*\n custom_proxy_group=🍘️ 小米服务`select`[]🎯 全球直连`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换\n custom_proxy_group=🎮 游戏平台`select`[]🎯 全球直连`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换\n custom_proxy_group=🎮 Steam`select`[]🎯 全球直连`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换`.*\n custom_proxy_group=🚀 测速工具`select`[]🎯 全球直连`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换`.*\n-custom_proxy_group=🐟 漏网之鱼`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换`[]🎯 全球直连`.*\n+custom_proxy_group=🐟 漏网之鱼`select`[]🚀 节点选择`[]♻️ 自动选择`[]🚀 手动切换`[]🎯 全球直连`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`.*\n custom_proxy_group=🎯 全球直连`select`[]DIRECT\n-custom_proxy_group=🇭🇰 香港节点`url-test`(港|HK|hk|Hong Kong|HongKong|hongkong|深港)`http://cp.cloudflare.com/generate_204`300,,50\n-custom_proxy_group=🇺🇸 美国节点`url-test`(美|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|US|United States|UnitedStates)`http://cp.cloudflare.com/generate_204`300,,50\n-custom_proxy_group=🇯🇵 日本节点`url-test`(日本|川日|东京|大阪|泉日|埼玉|沪日|深日|[^-]日|JP|Japan)`http://cp.cloudflare.com/generate_204`300,,50\n-custom_proxy_group=🇸🇬 新加坡节点`url-test`(新加坡|坡|狮城|SG|Singapore)`http://cp.cloudflare.com/generate_204`300,,50\n-custom_proxy_group=🇹🇼 台湾节点`url-test`(台|新北|彰化|TW|Taiwan)`http://cp.cloudflare.com/generate_204`300,,50\n-custom_proxy_group=🇰🇷 韩国节点`url-test`(KR|Korea|KOR|首尔|韩|韓)`http://cp.cloudflare.com/generate_204`300,,50\n-custom_proxy_group=🇨🇦 加拿大节点`url-test`(加拿大|Canada|渥太华|温哥华|卡尔加里)`http://cp.cloudflare.com/generate_204`300,,50\n-custom_proxy_group=🇬🇧 英国节点`url-test`(英国|Great Britain)`http://cp.cloudflare.com/generate_204`300,,50\n-custom_proxy_group=🇫🇷 法国节点`url-test`(法国|France|巴黎)`http://cp.cloudflare.com/generate_204`300,,50\n-custom_proxy_group=🇩🇪 德国节点`url-test`(德国|Germany|柏林|法兰克福)`http://cp.cloudflare.com/generate_204`300,,50\n-custom_proxy_group=🇳🇱 荷兰节点`url-test`(荷兰|Netherlands|阿姆斯特丹)`http://cp.cloudflare.com/generate_204`300,,50\n-custom_proxy_group=🇹🇷 土耳其节点`url-test`(土耳其|Turkey|Türkiye)`http://cp.cloudflare.com/generate_204`300,,50\n-;custom_proxy_group=🇮🇳 印度节点`url-test`(印度|India|新德里|孟买)`http://cp.cloudflare.com/generate_204`300,,50\n-custom_proxy_group=🇻🇳 越南节点`url-test`(越南|Vietnam)`http://cp.cloudflare.com/generate_204`300,,50\n+\n+custom_proxy_group=🇭🇰 香港节点`url-test`(港|HK|hk|Hong Kong|HongKong|hongkong|深港)`http://www.gstatic.com/generate_204`300,,50\n+custom_proxy_group=🇺🇸 美国节点`url-test`(美|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|US|United States|UnitedStates)`http://www.gstatic.com/generate_204`300,,50\n+custom_proxy_group=🇯🇵 日本节点`url-test`(日本|川日|东京|大阪|泉日|埼玉|沪日|深日|[^-]日|JP|Japan)`http://www.gstatic.com/generate_204`300,,50\n+custom_proxy_group=🇸🇬 新加坡节点`url-test`(新加坡|坡|狮城|SG|Singapore)`http://www.gstatic.com/generate_204`300,,50\n+custom_proxy_group=🇹🇼 台湾节点`url-test`(台|新北|彰化|TW|Taiwan)`http://www.gstatic.com/generate_204`300,,50\n+custom_proxy_group=🇰🇷 韩国节点`url-test`(KR|Korea|KOR|首尔|韩|韓)`http://www.gstatic.com/generate_204`300,,50\n+custom_proxy_group=🇨🇦 加拿大节点`url-test`(加拿大|Canada|渥太华|温哥华|卡尔加里)`http://www.gstatic.com/generate_204`300,,50\n+custom_proxy_group=🇬🇧 英国节点`url-test`(英国|Great Britain)`http://www.gstatic.com/generate_204`300,,50\n+custom_proxy_group=🇫🇷 法国节点`url-test`(法国|France|巴黎)`http://www.gstatic.com/generate_204`300,,50\n+custom_proxy_group=🇩🇪 德国节点`url-test`(德国|Germany|柏林|法兰克福)`http://www.gstatic.com/generate_204`300,,50\n+custom_proxy_group=🇳🇱 荷兰节点`url-test`(荷兰|Netherlands|阿姆斯特丹)`http://www.gstatic.com/generate_204`300,,50\n+custom_proxy_group=🇹🇷 土耳其节点`url-test`(土耳其|Turkey|Türkiye)`http://www.gstatic.com/generate_204`300,,50\n+custom_proxy_group=🇮🇳 印度节点`url-test`(印度|India|新德里|孟买)`http://www.gstatic.com/generate_204`300,,50\n+custom_proxy_group=🇻🇳 越南节点`url-test`(越南|Vietnam)`http://www.gstatic.com/generate_204`300,,50\n ;设置分组标志位\n \n ;下方参数请勿修改"
+    },
+    {
+      "sha": "da313ae67914db5586a1c983ea7c93867e85589f",
+      "filename": "rule/Custom_Direct.list",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 2,
+      "changes": 2,
+      "blob_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/2d1692e5f2026287bafe5f7cd50a22f02d3c527e/rule%2FCustom_Direct.list",
+      "raw_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/raw/2d1692e5f2026287bafe5f7cd50a22f02d3c527e/rule%2FCustom_Direct.list",
+      "contents_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/contents/rule%2FCustom_Direct.list?ref=2d1692e5f2026287bafe5f7cd50a22f02d3c527e",
+      "patch": "@@ -53,8 +53,6 @@ DOMAIN-SUFFIX,xiaoyakeeper.u.1996999.xyz\n DOMAIN-SUFFIX,wwwh.eu.org\n # 国内 CDN\n DOMAIN-SUFFIX,cjjd19.com\n-# UniGetUI\n-DOMAIN-SUFFIX,powershellgallery.com\n # NTP Pool Project\n DOMAIN-SUFFIX,pool.ntp.org\n # Dell"
+    },
+    {
+      "sha": "e6759776f809b347d9efd8d5058b422bdebd60ab",
+      "filename": "rule/Custom_Proxy.list",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 2,
+      "changes": 3,
+      "blob_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/2d1692e5f2026287bafe5f7cd50a22f02d3c527e/rule%2FCustom_Proxy.list",
+      "raw_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/raw/2d1692e5f2026287bafe5f7cd50a22f02d3c527e/rule%2FCustom_Proxy.list",
+      "contents_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/contents/rule%2FCustom_Proxy.list?ref=2d1692e5f2026287bafe5f7cd50a22f02d3c527e",
+      "patch": "@@ -8,8 +8,6 @@\n # GooglePlay 相关\n DOMAIN-SUFFIX,services.googleapis.cn\n DOMAIN-SUFFIX,clientservices.googleapis.com\n-DOMAIN-SUFFIX,googleapis.cn\n-DOMAIN-SUFFIX,xn--ngstr-lra8j.com\n # PS5 STUN\n DOMAIN-SUFFIX,stun.playstation.net\n # Cloudflare DNS\n@@ -18,3 +16,4 @@ IP-CIDR,1.0.0.1/32,no-resolve\n # 嵌入式相关\n DOMAIN-SUFFIX,platformio.org\n DOMAIN-SUFFIX,arduino.cc\n+"
+    }
+  ]
+}

@@ -1,0 +1,2987 @@
+{
+  "issue": {
+    "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/218",
+    "repository_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules",
+    "labels_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/218/labels{/name}",
+    "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/218/comments",
+    "events_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/218/events",
+    "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/pull/218",
+    "id": 3023532874,
+    "node_id": "PR_kwDOLAxyNs6UF9z-",
+    "number": 218,
+    "title": "rules/Custom_Direct",
+    "user": {
+      "login": "ryxiang",
+      "id": 52651563,
+      "node_id": "MDQ6VXNlcjUyNjUxNTYz",
+      "avatar_url": "https://avatars.githubusercontent.com/u/52651563?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/ryxiang",
+      "html_url": "https://github.com/ryxiang",
+      "followers_url": "https://api.github.com/users/ryxiang/followers",
+      "following_url": "https://api.github.com/users/ryxiang/following{/other_user}",
+      "gists_url": "https://api.github.com/users/ryxiang/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/ryxiang/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/ryxiang/subscriptions",
+      "organizations_url": "https://api.github.com/users/ryxiang/orgs",
+      "repos_url": "https://api.github.com/users/ryxiang/repos",
+      "events_url": "https://api.github.com/users/ryxiang/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/ryxiang/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "labels": [],
+    "state": "closed",
+    "locked": false,
+    "assignees": [],
+    "milestone": null,
+    "comments": 2,
+    "created_at": "2025-04-28T02:28:10Z",
+    "updated_at": "2025-04-28T03:35:11Z",
+    "closed_at": "2025-04-28T03:35:10Z",
+    "assignee": null,
+    "author_association": "CONTRIBUTOR",
+    "active_lock_reason": null,
+    "draft": false,
+    "pull_request": {
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/218",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/pull/218",
+      "diff_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/pull/218.diff",
+      "patch_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/pull/218.patch",
+      "merged_at": "2025-04-28T03:35:10Z"
+    },
+    "body": " rules/Custom_Direct中增加一些PT和未泱阅读",
+    "closed_by": {
+      "login": "Aethersailor",
+      "id": 22260104,
+      "node_id": "MDQ6VXNlcjIyMjYwMTA0",
+      "avatar_url": "https://avatars.githubusercontent.com/u/22260104?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Aethersailor",
+      "html_url": "https://github.com/Aethersailor",
+      "followers_url": "https://api.github.com/users/Aethersailor/followers",
+      "following_url": "https://api.github.com/users/Aethersailor/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Aethersailor/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Aethersailor/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Aethersailor/subscriptions",
+      "organizations_url": "https://api.github.com/users/Aethersailor/orgs",
+      "repos_url": "https://api.github.com/users/Aethersailor/repos",
+      "events_url": "https://api.github.com/users/Aethersailor/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Aethersailor/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "reactions": {
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/218/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "timeline_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/218/timeline",
+    "performed_via_github_app": null,
+    "state_reason": null
+  },
+  "comments": [
+    {
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/comments/2833865655",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/pull/218#issuecomment-2833865655",
+      "issue_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/218",
+      "id": 2833865655,
+      "node_id": "IC_kwDOLAxyNs6o6Vu3",
+      "user": {
+        "login": "Aethersailor",
+        "id": 22260104,
+        "node_id": "MDQ6VXNlcjIyMjYwMTA0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/22260104?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aethersailor",
+        "html_url": "https://github.com/Aethersailor",
+        "followers_url": "https://api.github.com/users/Aethersailor/followers",
+        "following_url": "https://api.github.com/users/Aethersailor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Aethersailor/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/Aethersailor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Aethersailor/subscriptions",
+        "organizations_url": "https://api.github.com/users/Aethersailor/orgs",
+        "repos_url": "https://api.github.com/users/Aethersailor/repos",
+        "events_url": "https://api.github.com/users/Aethersailor/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/Aethersailor/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2025-04-28T03:03:35Z",
+      "updated_at": "2025-04-28T03:11:00Z",
+      "body": "1. 52pt.site 已包含在 geosite:cn 中，无需重复添加。\r\n\r\n2. 以上 PT 站点指向的大多是 Cloudflare CDN 地址，属于境外网站，原则上此类站点不应该也不需要被收录为直连，大部分使用高速机场的用户可以使用代理(走漏网之鱼)去访问以上站点实现更好的访问体验。除非这些站点限制访问者必须使用中国大陆的 IP 地址。麻烦筛选一下。\r\n\r\n3. 建议将 PT 站点域名 PR 至 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community) 的 data/category-pt 中，我会在本项目的 Custom_Clash_Full.ini 添加 使用 category-pt 的 PT 分流规则。",
+      "author_association": "OWNER",
+      "reactions": {
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/comments/2833865655/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    },
+    {
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/comments/2833894272",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/pull/218#issuecomment-2833894272",
+      "issue_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/218",
+      "id": 2833894272,
+      "node_id": "IC_kwDOLAxyNs6o6cuA",
+      "user": {
+        "login": "ryxiang",
+        "id": 52651563,
+        "node_id": "MDQ6VXNlcjUyNjUxNTYz",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52651563?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/ryxiang",
+        "html_url": "https://github.com/ryxiang",
+        "followers_url": "https://api.github.com/users/ryxiang/followers",
+        "following_url": "https://api.github.com/users/ryxiang/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ryxiang/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/ryxiang/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ryxiang/subscriptions",
+        "organizations_url": "https://api.github.com/users/ryxiang/orgs",
+        "repos_url": "https://api.github.com/users/ryxiang/repos",
+        "events_url": "https://api.github.com/users/ryxiang/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/ryxiang/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2025-04-28T03:32:22Z",
+      "updated_at": "2025-04-28T03:32:22Z",
+      "body": "只保留了未泱，PT会PR到上游",
+      "author_association": "CONTRIBUTOR",
+      "reactions": {
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/comments/2833894272/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    }
+  ],
+  "pull": {
+    "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/218",
+    "id": 2484591870,
+    "node_id": "PR_kwDOLAxyNs6UF9z-",
+    "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/pull/218",
+    "diff_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/pull/218.diff",
+    "patch_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/pull/218.patch",
+    "issue_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/218",
+    "number": 218,
+    "state": "closed",
+    "locked": false,
+    "title": "rules/Custom_Direct",
+    "user": {
+      "login": "ryxiang",
+      "id": 52651563,
+      "node_id": "MDQ6VXNlcjUyNjUxNTYz",
+      "avatar_url": "https://avatars.githubusercontent.com/u/52651563?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/ryxiang",
+      "html_url": "https://github.com/ryxiang",
+      "followers_url": "https://api.github.com/users/ryxiang/followers",
+      "following_url": "https://api.github.com/users/ryxiang/following{/other_user}",
+      "gists_url": "https://api.github.com/users/ryxiang/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/ryxiang/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/ryxiang/subscriptions",
+      "organizations_url": "https://api.github.com/users/ryxiang/orgs",
+      "repos_url": "https://api.github.com/users/ryxiang/repos",
+      "events_url": "https://api.github.com/users/ryxiang/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/ryxiang/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "body": " rules/Custom_Direct中增加一些PT和未泱阅读",
+    "created_at": "2025-04-28T02:28:10Z",
+    "updated_at": "2025-04-28T03:35:11Z",
+    "closed_at": "2025-04-28T03:35:10Z",
+    "merged_at": "2025-04-28T03:35:10Z",
+    "merge_commit_sha": "bb5fbc9216c00df42a5263ce438b2b8d64fa252a",
+    "assignees": [],
+    "requested_reviewers": [],
+    "requested_teams": [],
+    "labels": [],
+    "milestone": null,
+    "draft": false,
+    "commits_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/218/commits",
+    "review_comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/218/comments",
+    "review_comment_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/comments{/number}",
+    "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/218/comments",
+    "statuses_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/statuses/b00525a188820590739356acad0178376f84ab05",
+    "head": {
+      "label": "ryxiang:ryxiang",
+      "ref": "ryxiang",
+      "sha": "b00525a188820590739356acad0178376f84ab05",
+      "user": {
+        "login": "ryxiang",
+        "id": 52651563,
+        "node_id": "MDQ6VXNlcjUyNjUxNTYz",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52651563?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/ryxiang",
+        "html_url": "https://github.com/ryxiang",
+        "followers_url": "https://api.github.com/users/ryxiang/followers",
+        "following_url": "https://api.github.com/users/ryxiang/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ryxiang/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/ryxiang/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ryxiang/subscriptions",
+        "organizations_url": "https://api.github.com/users/ryxiang/orgs",
+        "repos_url": "https://api.github.com/users/ryxiang/repos",
+        "events_url": "https://api.github.com/users/ryxiang/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/ryxiang/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "repo": null
+    },
+    "base": {
+      "label": "Aethersailor:main",
+      "ref": "main",
+      "sha": "c5d04de2053e0fd6e6255aae973106381d3d54bf",
+      "user": {
+        "login": "Aethersailor",
+        "id": 22260104,
+        "node_id": "MDQ6VXNlcjIyMjYwMTA0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/22260104?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aethersailor",
+        "html_url": "https://github.com/Aethersailor",
+        "followers_url": "https://api.github.com/users/Aethersailor/followers",
+        "following_url": "https://api.github.com/users/Aethersailor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Aethersailor/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/Aethersailor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Aethersailor/subscriptions",
+        "organizations_url": "https://api.github.com/users/Aethersailor/orgs",
+        "repos_url": "https://api.github.com/users/Aethersailor/repos",
+        "events_url": "https://api.github.com/users/Aethersailor/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/Aethersailor/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "repo": {
+        "id": 739013174,
+        "node_id": "R_kgDOLAxyNg",
+        "name": "Custom_OpenClash_Rules",
+        "full_name": "Aethersailor/Custom_OpenClash_Rules",
+        "private": false,
+        "owner": {
+          "login": "Aethersailor",
+          "id": 22260104,
+          "node_id": "MDQ6VXNlcjIyMjYwMTA0",
+          "avatar_url": "https://avatars.githubusercontent.com/u/22260104?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Aethersailor",
+          "html_url": "https://github.com/Aethersailor",
+          "followers_url": "https://api.github.com/users/Aethersailor/followers",
+          "following_url": "https://api.github.com/users/Aethersailor/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Aethersailor/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Aethersailor/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Aethersailor/subscriptions",
+          "organizations_url": "https://api.github.com/users/Aethersailor/orgs",
+          "repos_url": "https://api.github.com/users/Aethersailor/repos",
+          "events_url": "https://api.github.com/users/Aethersailor/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Aethersailor/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules",
+        "description": "面向 OpenClash 用户的综合配置与扩展资源库，提供图文设置方案、订阅转换模板、YAML 配置示例与远程 YAML 部署方式，收录直连、代理、Steam CDN、加密 DNS 及游戏等规则碎片，并配套 OpenClash 安装、更新与架构检测脚本、覆写模块资源，以及 IPv6 配置方案和故障排除文档。",
+        "fork": false,
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules",
+        "forks_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/forks",
+        "keys_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/teams",
+        "hooks_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/hooks",
+        "issue_events_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/events",
+        "assignees_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/tags",
+        "blobs_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/languages",
+        "stargazers_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/stargazers",
+        "contributors_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/contributors",
+        "subscribers_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/subscribers",
+        "subscription_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/subscription",
+        "commits_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/merges",
+        "archive_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/downloads",
+        "issues_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/labels{/name}",
+        "releases_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/deployments",
+        "created_at": "2024-01-04T15:15:35Z",
+        "updated_at": "2026-08-04T12:03:54Z",
+        "pushed_at": "2026-08-04T05:09:36Z",
+        "git_url": "git://github.com/Aethersailor/Custom_OpenClash_Rules.git",
+        "ssh_url": "git@github.com:Aethersailor/Custom_OpenClash_Rules.git",
+        "clone_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules.git",
+        "svn_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules",
+        "homepage": "",
+        "size": 11976,
+        "stargazers_count": 6252,
+        "watchers_count": 6252,
+        "language": "Shell",
+        "has_issues": true,
+        "has_projects": false,
+        "has_downloads": false,
+        "has_wiki": true,
+        "has_pages": true,
+        "has_discussions": true,
+        "forks_count": 1347,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": {
+          "key": "cc-by-sa-4.0",
+          "name": "Creative Commons Attribution Share Alike 4.0 International",
+          "spdx_id": "CC-BY-SA-4.0",
+          "url": "https://api.github.com/licenses/cc-by-sa-4.0",
+          "node_id": "MDc6TGljZW5zZTI2"
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "clash",
+          "clash-meta",
+          "gfwlist",
+          "openclash",
+          "openwrt",
+          "ruleset",
+          "vless"
+        ],
+        "visibility": "public",
+        "forks": 1347,
+        "open_issues": 0,
+        "watchers": 6252,
+        "default_branch": "main"
+      }
+    },
+    "_links": {
+      "self": {
+        "href": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/218"
+      },
+      "html": {
+        "href": "https://github.com/Aethersailor/Custom_OpenClash_Rules/pull/218"
+      },
+      "issue": {
+        "href": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/218"
+      },
+      "comments": {
+        "href": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/218/comments"
+      },
+      "review_comments": {
+        "href": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/218/comments"
+      },
+      "review_comment": {
+        "href": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/comments{/number}"
+      },
+      "commits": {
+        "href": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/218/commits"
+      },
+      "statuses": {
+        "href": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/statuses/b00525a188820590739356acad0178376f84ab05"
+      }
+    },
+    "author_association": "CONTRIBUTOR",
+    "auto_merge": null,
+    "assignee": null,
+    "active_lock_reason": null,
+    "merged": true,
+    "mergeable": null,
+    "rebaseable": null,
+    "mergeable_state": "unknown",
+    "merged_by": {
+      "login": "Aethersailor",
+      "id": 22260104,
+      "node_id": "MDQ6VXNlcjIyMjYwMTA0",
+      "avatar_url": "https://avatars.githubusercontent.com/u/22260104?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Aethersailor",
+      "html_url": "https://github.com/Aethersailor",
+      "followers_url": "https://api.github.com/users/Aethersailor/followers",
+      "following_url": "https://api.github.com/users/Aethersailor/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Aethersailor/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Aethersailor/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Aethersailor/subscriptions",
+      "organizations_url": "https://api.github.com/users/Aethersailor/orgs",
+      "repos_url": "https://api.github.com/users/Aethersailor/repos",
+      "events_url": "https://api.github.com/users/Aethersailor/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Aethersailor/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "comments": 2,
+    "review_comments": 0,
+    "maintainer_can_modify": false,
+    "commits": 30,
+    "additions": 2,
+    "deletions": 0,
+    "changed_files": 1
+  },
+  "reviews": [],
+  "review_comments": [],
+  "commits": [
+    {
+      "sha": "61c0fe52ded6182a81715b898c7c4af67663f644",
+      "node_id": "C_kwDOLAxyNtoAKDYxYzBmZTUyZGVkNjE4MmE4MTcxNWI4OThjN2M0YWY2NzY2M2Y2NDQ",
+      "commit": {
+        "author": {
+          "name": "ryxiang",
+          "email": "52651563+ryxiang@users.noreply.github.com",
+          "date": "2025-03-26T01:39:17Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-03-26T01:39:17Z"
+        },
+        "message": "Add files via upload",
+        "tree": {
+          "sha": "d41e8095fd7fa7cbf4858d9a27ad42d769cf0716",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/d41e8095fd7fa7cbf4858d9a27ad42d769cf0716"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/61c0fe52ded6182a81715b898c7c4af67663f644",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJn41rFCRC1aQ7uu5UhlAAAxAsQABPFYe/58vUC/WWhhJKaaZxs\nYHuL7I68J44bw8cpfjzfDkr2wLuA56/IZ10rqMMMUneyVeqb02TqJtZb1lPnGFAk\n+kOQEd2erCeRjolRophbDvTc8E0iyq+2iRPYBLZxEsgb6O6tKRjueqYO1p4r3CkI\n60LCtSxw8SMu/aFmgUgKyxxm0wG+bz0vr+tfyhky2BBSEMcsfZtQV9Oz0is1il5H\nse7E3co4YoyW+2FZeNVv6Tly7x0mcyrB+ekZNajFt/iM0ZGYx252A0gEA358e+/X\nr9xY5RqaUbdVOGHqrWCPma+lypviy6IvBm84bayTp1AEV/boAI4AqnXT98/yehDB\nZkq31F+5d8XiC8p/vu8l1IEpVdgHQ9mgCk3u+39w6DDxTOhOPGiREYECUOGPSkQP\nIiqqr1Ns2x4o1Tqr2ZkXiCEsbxO2v2ESHcQHJOdzOwf+klKxKoqrvdMICLTQDBPm\nygpAcl5cDOXxVvUmLnm7DA0H88a2/CzphpRLrQJL7Le+MNLrakaeuIjoiLtmO2hx\n0qo1qttMqNuwg6WHxKDkcCaGjc+l9C+0qidEUWvDtkrRYlhJufxgV9jpH65J27mx\nDR1/h85YkXbLQevhCYOnkOACxgXwnav1B1a61CZOX0LG+/VM7BbF58SSUlaGdSLh\nqIEBT+lqG4Q+ViuvwLip\n=aHat\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree d41e8095fd7fa7cbf4858d9a27ad42d769cf0716\nparent a20f41a9487f5443a9b0a8f1f960a3b2b93b9a7d\nauthor ryxiang <52651563+ryxiang@users.noreply.github.com> 1742953157 +0800\ncommitter GitHub <noreply@github.com> 1742953157 +0800\n\nAdd files via upload",
+          "verified_at": "2025-03-26T01:44:19Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/61c0fe52ded6182a81715b898c7c4af67663f644",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/61c0fe52ded6182a81715b898c7c4af67663f644",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/61c0fe52ded6182a81715b898c7c4af67663f644/comments",
+      "author": {
+        "login": "ryxiang",
+        "id": 52651563,
+        "node_id": "MDQ6VXNlcjUyNjUxNTYz",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52651563?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/ryxiang",
+        "html_url": "https://github.com/ryxiang",
+        "followers_url": "https://api.github.com/users/ryxiang/followers",
+        "following_url": "https://api.github.com/users/ryxiang/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ryxiang/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/ryxiang/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ryxiang/subscriptions",
+        "organizations_url": "https://api.github.com/users/ryxiang/orgs",
+        "repos_url": "https://api.github.com/users/ryxiang/repos",
+        "events_url": "https://api.github.com/users/ryxiang/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/ryxiang/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "a20f41a9487f5443a9b0a8f1f960a3b2b93b9a7d",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/a20f41a9487f5443a9b0a8f1f960a3b2b93b9a7d",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/a20f41a9487f5443a9b0a8f1f960a3b2b93b9a7d"
+        }
+      ]
+    },
+    {
+      "sha": "2cbbac2a7a6ba5e0d8fefc4b5655622d2bb2f350",
+      "node_id": "C_kwDOLAxyNtoAKDJjYmJhYzJhN2E2YmE1ZTBkOGZlZmM0YjU2NTU2MjJkMmJiMmYzNTA",
+      "commit": {
+        "author": {
+          "name": "ryxiang",
+          "email": "52651563+ryxiang@users.noreply.github.com",
+          "date": "2025-04-03T09:05:00Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-03T09:05:00Z"
+        },
+        "message": "Merge branch 'Aethersailor:main' into main",
+        "tree": {
+          "sha": "7c95ce94c3f4b67923ccd604a120289b0531913d",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/7c95ce94c3f4b67923ccd604a120289b0531913d"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/2cbbac2a7a6ba5e0d8fefc4b5655622d2bb2f350",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJn7k88CRC1aQ7uu5UhlAAAAJoQABiat7ljuvBIX3SLAQ2YQY70\n9Mzhx9+ovApE11g88Gsbi3clp8U1Tw1ER84d4fuXmCMN9KyoufPf6HHcODXFGKXD\nHAtO54Pc3GTRMG6qXM3WpxtQ1tFjtZmEKy6qw9qIIMncOfBK0CLliMZkEsaWzYqf\nSIsg7k+SNCAGkSZH449/j0xDeUuFTtKD+i7yV8BvF5dlRmdJCqcnrsB2q/RA5xT3\ndYFyJyxnD8dCtm0xkCi9A+cmTe1iVAGM93VSIqH7c7ZqDeAJcECgoJSP687rZEMh\ngZi1v5Wf3cjTJ5s2SNxR27p5W2c8w+HCbCVorDZqRrIsqNBBGr4Far5f/ukvYy7L\n0Kyx5AenpHHI5jYaL2tctTfmlAqqSckWws9n0bZ6Uyxx/Jkp/gn+YSbrlJBoNtzu\nuWqUvn0n6Xil1vDOLD3nWs7xiZg9sVtyLej327CqO2aD1jqSMJ4giqZEhXEuvYdI\nFbqTg0F4P6n7gRh3Pf1Z7YVVq5KWnrGa64ICvWDpWdL8ob1y4WVz0NMJyUpiA+Wm\nzXbEJUwydPbtPYbhGrFJbFoxxdzEgpwsxBSogtoU1qMzUI7vg1IUQTzWn3qjDyHw\njUaa7jeS7I/4z6n0QA66H0dzgJ93lSdF/o7yva1JL137HqEvAmvgns3DkMCvhyyM\nXiORIMd0ZuY/Vj9HWXnR\n=2X8Q\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree 7c95ce94c3f4b67923ccd604a120289b0531913d\nparent 61c0fe52ded6182a81715b898c7c4af67663f644\nparent 2f042f713795acce0b0a810c69cecadfaed4a5ef\nauthor ryxiang <52651563+ryxiang@users.noreply.github.com> 1743671100 +0800\ncommitter GitHub <noreply@github.com> 1743671100 +0800\n\nMerge branch 'Aethersailor:main' into main\n",
+          "verified_at": "2025-04-03T09:10:02Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/2cbbac2a7a6ba5e0d8fefc4b5655622d2bb2f350",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/2cbbac2a7a6ba5e0d8fefc4b5655622d2bb2f350",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/2cbbac2a7a6ba5e0d8fefc4b5655622d2bb2f350/comments",
+      "author": {
+        "login": "ryxiang",
+        "id": 52651563,
+        "node_id": "MDQ6VXNlcjUyNjUxNTYz",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52651563?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/ryxiang",
+        "html_url": "https://github.com/ryxiang",
+        "followers_url": "https://api.github.com/users/ryxiang/followers",
+        "following_url": "https://api.github.com/users/ryxiang/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ryxiang/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/ryxiang/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ryxiang/subscriptions",
+        "organizations_url": "https://api.github.com/users/ryxiang/orgs",
+        "repos_url": "https://api.github.com/users/ryxiang/repos",
+        "events_url": "https://api.github.com/users/ryxiang/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/ryxiang/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "61c0fe52ded6182a81715b898c7c4af67663f644",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/61c0fe52ded6182a81715b898c7c4af67663f644",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/61c0fe52ded6182a81715b898c7c4af67663f644"
+        },
+        {
+          "sha": "2f042f713795acce0b0a810c69cecadfaed4a5ef",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/2f042f713795acce0b0a810c69cecadfaed4a5ef",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/2f042f713795acce0b0a810c69cecadfaed4a5ef"
+        }
+      ]
+    },
+    {
+      "sha": "434caadf3710444865a554a4dc9ef013ad97e5d2",
+      "node_id": "C_kwDOLAxyNtoAKDQzNGNhYWRmMzcxMDQ0NDg2NWE1NTRhNGRjOWVmMDEzYWQ5N2U1ZDI",
+      "commit": {
+        "author": {
+          "name": "ryxiang",
+          "email": "52651563+ryxiang@users.noreply.github.com",
+          "date": "2025-04-03T09:15:42Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-03T09:15:42Z"
+        },
+        "message": "Update ryxiang_Clash.ini",
+        "tree": {
+          "sha": "bd7e4330872468dbea217810095acee9937af733",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/bd7e4330872468dbea217810095acee9937af733"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/434caadf3710444865a554a4dc9ef013ad97e5d2",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJn7lG/CRC1aQ7uu5UhlAAA6YcQAJENp5/Kv5utNjmZgru/fqdX\nMOc3ICnskzgY54R/MEyh2zxct9GxMFCvWfRje0jXgs9rNLkmQ9fpvFhPUQ04dtmC\n4BDDunBrC4uaRck7xkaIpxqmb3A7hKws4T7hLQkJyQRl/0BcLzpplLA4IvRPdE9K\nRkj5LYUHqaswUx+8AfHTC55MFMRs5RzDpM9YKVWsE4kMb0p/K8rLSIfQfpzpl+67\nVndKuvpHBF3imsi+VWz4RDqIzDUQNmUSK1jRI8ZnhOzCaiJt2PKGTM8p+0fqVXZy\nUztr4FpIaITuThX2JhznM2sd0QO8kfiI8dI3xttHOG18qIJFYMIDOXxUMkA2aq/X\nYNLI5AvOzMU/pi5MRWsDfNtLe9C4pEx8O7S0T6iMtR0h1LXXO34MDdBfRQBpTm8d\nO1qBl2/CFjX9JQw9rIw32DJh9X5LgtyBHOBb1vmsTSvUAd5IX74mDXwZP3Tepw+q\nb9npUuFrNk/ojawLZF/clpXGBPmU+gmjkhWwhiw3LQCTgt9OHthOx40o2x46MFhI\nKEqVzbwTIddEEw+2+bWfUt5/7QkPVmFtKFZagPODrKyTUAYOT1OBMMkDjC1qU7kb\naJg1i6d8aNFGSWR1RdDRSu4+ECOHntk0cSVDHTL7my0XaZxCP1Lq7uc0UQv8Je37\nF9SPEKX3RN+ofJnaKoiM\n=ze39\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree bd7e4330872468dbea217810095acee9937af733\nparent 2cbbac2a7a6ba5e0d8fefc4b5655622d2bb2f350\nauthor ryxiang <52651563+ryxiang@users.noreply.github.com> 1743671742 +0800\ncommitter GitHub <noreply@github.com> 1743671742 +0800\n\nUpdate ryxiang_Clash.ini",
+          "verified_at": "2025-04-03T09:20:44Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/434caadf3710444865a554a4dc9ef013ad97e5d2",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/434caadf3710444865a554a4dc9ef013ad97e5d2",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/434caadf3710444865a554a4dc9ef013ad97e5d2/comments",
+      "author": {
+        "login": "ryxiang",
+        "id": 52651563,
+        "node_id": "MDQ6VXNlcjUyNjUxNTYz",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52651563?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/ryxiang",
+        "html_url": "https://github.com/ryxiang",
+        "followers_url": "https://api.github.com/users/ryxiang/followers",
+        "following_url": "https://api.github.com/users/ryxiang/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ryxiang/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/ryxiang/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ryxiang/subscriptions",
+        "organizations_url": "https://api.github.com/users/ryxiang/orgs",
+        "repos_url": "https://api.github.com/users/ryxiang/repos",
+        "events_url": "https://api.github.com/users/ryxiang/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/ryxiang/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "2cbbac2a7a6ba5e0d8fefc4b5655622d2bb2f350",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/2cbbac2a7a6ba5e0d8fefc4b5655622d2bb2f350",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/2cbbac2a7a6ba5e0d8fefc4b5655622d2bb2f350"
+        }
+      ]
+    },
+    {
+      "sha": "0ae0b79341298ec11a5746199586614e67d27d4b",
+      "node_id": "C_kwDOLAxyNtoAKDBhZTBiNzkzNDEyOThlYzExYTU3NDYxOTk1ODY2MTRlNjdkMjdkNGI",
+      "commit": {
+        "author": {
+          "name": "ryxiang",
+          "email": "52651563+ryxiang@users.noreply.github.com",
+          "date": "2025-04-03T09:24:13Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-03T09:24:13Z"
+        },
+        "message": "Update ryxiang_Clash.ini",
+        "tree": {
+          "sha": "22991264d3d87876a2f890ae8e532b4720b27a30",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/22991264d3d87876a2f890ae8e532b4720b27a30"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/0ae0b79341298ec11a5746199586614e67d27d4b",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJn7lO9CRC1aQ7uu5UhlAAA/mUQAFNygBlWyPISLveqLoT7ja25\nareFPIiBilf86SGUKQ7guLSDaMRcDg0nBlLCpQCcHANT+AoNUDDersm1lPnGDlHH\nDNuOQWctb2LHuvdbusxi1NahH2NERBQuXdyn2AjGDSzOtt2yyhVlI72rjQGXRxIl\nHszwatVtKnXaW9fSc3UH9Qi6f9erOEpb31U99soURCTCxzUwLBP75E3KXcxTGNIJ\nhmF5Wlzd6Z2l0QXYNhx9Hz/oHEyRi6z8y+q+KBomyVZ6+fqtBTDZuiw7lLD0+BSr\n6LLHh7HMFh9o/ebgAJ2Ld9l3SxzHNgrxypxPYpyPGb2ZVR1vsAn+ihvJZJpkkVRX\nQxW1NyPjhYIDoSb8wZZeuqsNgzrGKua2nUUusT0k5muuzfeGQ/Ya5RGBJJq18kq7\nWrMEW8YOEqe0Uxd/nZaTaD/1wmBtBGBdW3uVIPZCqxA73WMvRCailqi/ND+QgdLM\n5PT1SWDhPw6EIZgLmzfSvmssYsvWpjFczGwBiCYKVD8zFAHreeAm31o9GHR2uKrt\nSEyBJ9i541u0QdqUx/jmdEASgot107/U1rvFkDh8c2Y5qfDgDmeHzSC6Ma+/PV4T\n84BH6yR2eK+7MkPK83Fh7M0L5ek5UB5awhvuhWL4FYuVhB2LZoVX8QnH9nM7EHw6\nkwxJElIzSFJmnyWFzLkM\n=Wg+c\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree 22991264d3d87876a2f890ae8e532b4720b27a30\nparent 434caadf3710444865a554a4dc9ef013ad97e5d2\nauthor ryxiang <52651563+ryxiang@users.noreply.github.com> 1743672253 +0800\ncommitter GitHub <noreply@github.com> 1743672253 +0800\n\nUpdate ryxiang_Clash.ini",
+          "verified_at": "2025-04-03T09:29:15Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/0ae0b79341298ec11a5746199586614e67d27d4b",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/0ae0b79341298ec11a5746199586614e67d27d4b",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/0ae0b79341298ec11a5746199586614e67d27d4b/comments",
+      "author": {
+        "login": "ryxiang",
+        "id": 52651563,
+        "node_id": "MDQ6VXNlcjUyNjUxNTYz",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52651563?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/ryxiang",
+        "html_url": "https://github.com/ryxiang",
+        "followers_url": "https://api.github.com/users/ryxiang/followers",
+        "following_url": "https://api.github.com/users/ryxiang/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ryxiang/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/ryxiang/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ryxiang/subscriptions",
+        "organizations_url": "https://api.github.com/users/ryxiang/orgs",
+        "repos_url": "https://api.github.com/users/ryxiang/repos",
+        "events_url": "https://api.github.com/users/ryxiang/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/ryxiang/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "434caadf3710444865a554a4dc9ef013ad97e5d2",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/434caadf3710444865a554a4dc9ef013ad97e5d2",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/434caadf3710444865a554a4dc9ef013ad97e5d2"
+        }
+      ]
+    },
+    {
+      "sha": "c8abc99b64c3b8b18794a09d68c89eec9bb546f4",
+      "node_id": "C_kwDOLAxyNtoAKGM4YWJjOTliNjRjM2I4YjE4Nzk0YTA5ZDY4Yzg5ZWVjOWJiNTQ2ZjQ",
+      "commit": {
+        "author": {
+          "name": "ryxiang",
+          "email": "52651563+ryxiang@users.noreply.github.com",
+          "date": "2025-04-03T09:46:52Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-03T09:46:52Z"
+        },
+        "message": "Update ryxiang_Clash.ini",
+        "tree": {
+          "sha": "4c0b3d288fa23eb39139c63a37c89e414cf6c12a",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/4c0b3d288fa23eb39139c63a37c89e414cf6c12a"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/c8abc99b64c3b8b18794a09d68c89eec9bb546f4",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJn7lkNCRC1aQ7uu5UhlAAAE3gQAGkLSUI4TZg0CwnJojuOh7aa\nV2rkO1BhDWOn45Dg/rb5ti85Um8eDxpO2Zzm7JLZM87dX9eqpmqq+NHdoiAvFJ2m\nlZv0+M1Si1pGLBujqsQ1zjESDYsGwB1xNRtkcNT2JaHCfulUA6yDZN/eFMkALAcn\ni7ay9Qx80vq67rmGlI9w5CSgh9lwlpzrN3io7mmd5NpNU9a22Ep7lLnR6UTyzzt8\n9hUOkQAqGwCrJaTogryJw8hRApfSidzoYh6bZHSM9zPu1evxdfotLjnzNMAOmJHG\nKUo3ArU3T/kIQohQ41eFuxP2B0m85kSx1++rPkYnTUgbNeNibj+BV/feqgWKm4CL\nw8zajCPCLODP4gov4RAyOafs2qs7OMdG+hbbsw5f3q99rjoIwNxpGuVo4C1T/bem\nM/kCKf/WdKVHPLhBTvMwVwdGwFg0lpHfde9oqNn32zd+Tdo2a953to9Vn4sNDQyY\noexWzaqEf9R1wlL/wm80cnjX7k98dUeRBAA3+ygAahvAWqCqVL/z6vWOA1xyGb9v\nEDA4ImRw23BZ98yRI+SVusgdJnTgBu3A+9kfLwZUu4N7fmL/JhbsrKrTrqgROOIG\nnEpyDkX1BZ7LuQOUMxk56AOg5fiqaLifmWZMMfEtiPpCjhHuy9EGcWUYOLEGwTvf\nSEQo3ad0Mq+77dCCtWB5\n=4t1V\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree 4c0b3d288fa23eb39139c63a37c89e414cf6c12a\nparent 0ae0b79341298ec11a5746199586614e67d27d4b\nauthor ryxiang <52651563+ryxiang@users.noreply.github.com> 1743673612 +0800\ncommitter GitHub <noreply@github.com> 1743673612 +0800\n\nUpdate ryxiang_Clash.ini",
+          "verified_at": "2025-04-03T09:51:55Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/c8abc99b64c3b8b18794a09d68c89eec9bb546f4",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/c8abc99b64c3b8b18794a09d68c89eec9bb546f4",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/c8abc99b64c3b8b18794a09d68c89eec9bb546f4/comments",
+      "author": {
+        "login": "ryxiang",
+        "id": 52651563,
+        "node_id": "MDQ6VXNlcjUyNjUxNTYz",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52651563?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/ryxiang",
+        "html_url": "https://github.com/ryxiang",
+        "followers_url": "https://api.github.com/users/ryxiang/followers",
+        "following_url": "https://api.github.com/users/ryxiang/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ryxiang/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/ryxiang/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ryxiang/subscriptions",
+        "organizations_url": "https://api.github.com/users/ryxiang/orgs",
+        "repos_url": "https://api.github.com/users/ryxiang/repos",
+        "events_url": "https://api.github.com/users/ryxiang/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/ryxiang/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "0ae0b79341298ec11a5746199586614e67d27d4b",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/0ae0b79341298ec11a5746199586614e67d27d4b",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/0ae0b79341298ec11a5746199586614e67d27d4b"
+        }
+      ]
+    },
+    {
+      "sha": "1db29a15f7693ccb58d9772dfa92a2c530274e00",
+      "node_id": "C_kwDOLAxyNtoAKDFkYjI5YTE1Zjc2OTNjY2I1OGQ5NzcyZGZhOTJhMmM1MzAyNzRlMDA",
+      "commit": {
+        "author": {
+          "name": "ryxiang",
+          "email": "52651563+ryxiang@users.noreply.github.com",
+          "date": "2025-04-03T09:52:56Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-03T09:52:56Z"
+        },
+        "message": "Update ryxiang_Clash.ini",
+        "tree": {
+          "sha": "33968fd60db8c02d1b1b23236104818e31c88c96",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/33968fd60db8c02d1b1b23236104818e31c88c96"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/1db29a15f7693ccb58d9772dfa92a2c530274e00",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJn7lp4CRC1aQ7uu5UhlAAAaawQAKoX1WMJJc+mWQs4u0aE2FMN\n/mflKrpyNkeM/7d1DRMZXhfoB9QajT6VvcIaKnMEYnuQRcNejO59mzU3g48gd4uI\n86F+7FwONWt7ersTt6WRGwNP+A8HWwgS+H4DmATln8lLaAk1UfPKtbW/ge5v5pWH\nZULzD2+WDTMS9PSkwZdrsYVyN/PJCGEAHTPodr0Aaw9M+i+bI3VYZku/ixv4LHvI\nEbmXFGeYG2YrYFooYQP4l6lDqAfbRJj4wM+0tqYD8RLC0RQvOFiqtaRmbZXEptIK\nmMV9IL4jwXMTG9Rpq28KHKtyo1WAFX23zUynvQ603idWxNWvvT0D7dq2MTb0VtVV\nNtZVPiBsvQYW7I9M5c5pJoDdXhYKqOOHgUilMFti8dKusb0W9TrHyyW70JE1tm/b\nxN16hXlqT/djUpIevaonrCNXsH3Uk6AjFvK2AX7cJwxXIKkBjzCkNMe1hJnGKlec\nnhqgmR+EzGZswsGbhWdOEJb636qpruOPRAYpl97oqB74W2qdmgqKtQpg6gtKJBTC\nmLhGcg85c4fRHlib9paWI9a62usXqlS8CCb6zQ3oDivXriIcq684RIdAJbrpRSXq\nkjiIaQRaYS5duHIfB3U8YpNh1qeGtIjaSe30sPLYt8gF/ZojaV9O+CRhidBteqFo\nuSDEuPwI0VGN2XRwyLac\n=lWss\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree 33968fd60db8c02d1b1b23236104818e31c88c96\nparent c8abc99b64c3b8b18794a09d68c89eec9bb546f4\nauthor ryxiang <52651563+ryxiang@users.noreply.github.com> 1743673976 +0800\ncommitter GitHub <noreply@github.com> 1743673976 +0800\n\nUpdate ryxiang_Clash.ini",
+          "verified_at": "2025-04-03T09:57:58Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/1db29a15f7693ccb58d9772dfa92a2c530274e00",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/1db29a15f7693ccb58d9772dfa92a2c530274e00",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/1db29a15f7693ccb58d9772dfa92a2c530274e00/comments",
+      "author": {
+        "login": "ryxiang",
+        "id": 52651563,
+        "node_id": "MDQ6VXNlcjUyNjUxNTYz",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52651563?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/ryxiang",
+        "html_url": "https://github.com/ryxiang",
+        "followers_url": "https://api.github.com/users/ryxiang/followers",
+        "following_url": "https://api.github.com/users/ryxiang/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ryxiang/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/ryxiang/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ryxiang/subscriptions",
+        "organizations_url": "https://api.github.com/users/ryxiang/orgs",
+        "repos_url": "https://api.github.com/users/ryxiang/repos",
+        "events_url": "https://api.github.com/users/ryxiang/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/ryxiang/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "c8abc99b64c3b8b18794a09d68c89eec9bb546f4",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/c8abc99b64c3b8b18794a09d68c89eec9bb546f4",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/c8abc99b64c3b8b18794a09d68c89eec9bb546f4"
+        }
+      ]
+    },
+    {
+      "sha": "b3d48fcf83061cc737e16d6227e1e1530a45fbc3",
+      "node_id": "C_kwDOLAxyNtoAKGIzZDQ4ZmNmODMwNjFjYzczN2UxNmQ2MjI3ZTFlMTUzMGE0NWZiYzM",
+      "commit": {
+        "author": {
+          "name": "ryxiang",
+          "email": "52651563+ryxiang@users.noreply.github.com",
+          "date": "2025-04-03T10:01:31Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-03T10:01:31Z"
+        },
+        "message": "Update ryxiang_Clash.ini",
+        "tree": {
+          "sha": "16b173ce1446853ff3b8135eb9be7b91d60f9ae1",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/16b173ce1446853ff3b8135eb9be7b91d60f9ae1"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/b3d48fcf83061cc737e16d6227e1e1530a45fbc3",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJn7lx7CRC1aQ7uu5UhlAAAgCMQAKMT8LW8UMhMf9goRaVHv9JD\nxLNt/y6VVyprTC7jTPWGOcG+l9L2uQ6yIhPiiygpIJ99sKF7jYzzwBwDnckIqHwd\nUiuXznXGKeHpYmCBnkWKsInd9qYXh5ZFvq5DkPoYgYsshGmAyF0IglEEMrxfAsEk\n5YQGBiglXEQkOneAw0PIDAK4Odlaq0nKfh1okNQEtotqeh8Nr3vd+6b50ujC20Sd\nkt5iLPzJUwdleyf+M26wZg3pxQm7LIIQr769h4q7tNKabiHIC8D1UsZsid3lhfjj\n5fvg5AlvHEsnb9exS8ZtwLdOiAAzxFRIn3pbqFNuXUtBQDVDTJKEGVtCDZdFFZtP\nfo0Ta7J+AoLl+yBPnaZgSAmCEkxpse9h58JMyG7hdZXlN6SpS3/ElBpgIROH/Pgl\nk6f1oo6kVOGQuB1fn6RKeagb8B65EsX86FZkBmpPvGcUqwE0uIB11T7f4SrdQtQ2\n99SQwWM25AfuwYCLptjvNup+1wXRA/LiC2C7WuoMa2FeB8dS1ckcKkexsE+6E/Pw\ndC2cOhV9taDxrU4jYw36MX5RURk1/Kxws6WEOTSjvqYzsJJVOtrLUaWgmLOuzQkE\n4FwQ5jYzopH8ErD1LppEraLIV4FZN2gJGZoYDkGfnD8Lo2QClElpGPR8Vv7uqAHc\naswRlfOIc0i+okUGxGnE\n=sKQK\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree 16b173ce1446853ff3b8135eb9be7b91d60f9ae1\nparent 1db29a15f7693ccb58d9772dfa92a2c530274e00\nauthor ryxiang <52651563+ryxiang@users.noreply.github.com> 1743674491 +0800\ncommitter GitHub <noreply@github.com> 1743674491 +0800\n\nUpdate ryxiang_Clash.ini",
+          "verified_at": "2025-04-03T10:06:33Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/b3d48fcf83061cc737e16d6227e1e1530a45fbc3",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/b3d48fcf83061cc737e16d6227e1e1530a45fbc3",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/b3d48fcf83061cc737e16d6227e1e1530a45fbc3/comments",
+      "author": {
+        "login": "ryxiang",
+        "id": 52651563,
+        "node_id": "MDQ6VXNlcjUyNjUxNTYz",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52651563?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/ryxiang",
+        "html_url": "https://github.com/ryxiang",
+        "followers_url": "https://api.github.com/users/ryxiang/followers",
+        "following_url": "https://api.github.com/users/ryxiang/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ryxiang/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/ryxiang/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ryxiang/subscriptions",
+        "organizations_url": "https://api.github.com/users/ryxiang/orgs",
+        "repos_url": "https://api.github.com/users/ryxiang/repos",
+        "events_url": "https://api.github.com/users/ryxiang/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/ryxiang/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "1db29a15f7693ccb58d9772dfa92a2c530274e00",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/1db29a15f7693ccb58d9772dfa92a2c530274e00",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/1db29a15f7693ccb58d9772dfa92a2c530274e00"
+        }
+      ]
+    },
+    {
+      "sha": "4ab56e235726de458190c8b1c0d1109840543084",
+      "node_id": "C_kwDOLAxyNtoAKDRhYjU2ZTIzNTcyNmRlNDU4MTkwYzhiMWMwZDExMDk4NDA1NDMwODQ",
+      "commit": {
+        "author": {
+          "name": "ryxiang",
+          "email": "52651563+ryxiang@users.noreply.github.com",
+          "date": "2025-04-03T10:06:46Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-03T10:06:46Z"
+        },
+        "message": "Update ryxiang_Clash.ini",
+        "tree": {
+          "sha": "00aeaa0b429c0962a930bb40dab9d9684c82fe6e",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/00aeaa0b429c0962a930bb40dab9d9684c82fe6e"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/4ab56e235726de458190c8b1c0d1109840543084",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJn7l22CRC1aQ7uu5UhlAAAlmwQAG/NxsD7TiWoj2aVhX4jiQ7/\n5RR6XnRbik1j4v1wHHJKB7LKHO+WrPSXhUFA85fAJP3oRmQsPqWkvtWtcRYo2+gZ\nN4fO0nqEr7MlQJmsjIt/Pd1Awv3ps0Bgi9Bl/kpvfl4yDerE/bUsjORdLhStoi01\nN/xMcs3ZpV7MTe/gV+7AvGeHxC/SK/E7fXh7D7xU236KWhGq2B79WLF+BptRPpWb\njrWENDaSBiQbVtEDB16QaCYNZffv9oRkJ1l9tKFy5/LqHKHRlWUvaUZae0ouzE09\n7traO8wTnNPMmO0h+B4tQaw0ovaYMeSF/odtifdTTfH8Lo4J02wSl/t9CKWCqj6E\neVqElLwTcjh5zBJa/acIGID91buSlu2lOlb2gFbr2riaE6oDL3wmrUbEKtOTeLzD\nIBFUqRKWkeIQ4NvVLafUTGnENMgFOb39VSOhH8m1yLgBz9+J9qb1XVDP7qCLHPvs\nOIdjtadFuYSFzdhtuL3thRey8u5ts7l7zOLKE03UgXoALV5+OI1mfFd63MqvtL9p\nUSsqRTYEus2vkHfX8Vl0DRnp3LFua9A6Nw+htKkzbwQoK3/9zC06BkG8sUNqQW6J\nX/0aMEChaonKvxOipuSk3yrQSdhpM/iD3ZjRZ2leg8R5yQncKTxbtSmbEhaSBkr2\nokVX/KNKAI3/COrcaP7K\n=3kVN\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree 00aeaa0b429c0962a930bb40dab9d9684c82fe6e\nparent b3d48fcf83061cc737e16d6227e1e1530a45fbc3\nauthor ryxiang <52651563+ryxiang@users.noreply.github.com> 1743674806 +0800\ncommitter GitHub <noreply@github.com> 1743674806 +0800\n\nUpdate ryxiang_Clash.ini",
+          "verified_at": "2025-04-03T10:11:48Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/4ab56e235726de458190c8b1c0d1109840543084",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/4ab56e235726de458190c8b1c0d1109840543084",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/4ab56e235726de458190c8b1c0d1109840543084/comments",
+      "author": {
+        "login": "ryxiang",
+        "id": 52651563,
+        "node_id": "MDQ6VXNlcjUyNjUxNTYz",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52651563?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/ryxiang",
+        "html_url": "https://github.com/ryxiang",
+        "followers_url": "https://api.github.com/users/ryxiang/followers",
+        "following_url": "https://api.github.com/users/ryxiang/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ryxiang/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/ryxiang/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ryxiang/subscriptions",
+        "organizations_url": "https://api.github.com/users/ryxiang/orgs",
+        "repos_url": "https://api.github.com/users/ryxiang/repos",
+        "events_url": "https://api.github.com/users/ryxiang/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/ryxiang/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "b3d48fcf83061cc737e16d6227e1e1530a45fbc3",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/b3d48fcf83061cc737e16d6227e1e1530a45fbc3",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/b3d48fcf83061cc737e16d6227e1e1530a45fbc3"
+        }
+      ]
+    },
+    {
+      "sha": "c40652e029bf9a973393d4e2c39f10cab414ce94",
+      "node_id": "C_kwDOLAxyNtoAKGM0MDY1MmUwMjliZjlhOTczMzkzZDRlMmMzOWYxMGNhYjQxNGNlOTQ",
+      "commit": {
+        "author": {
+          "name": "ryxiang",
+          "email": "52651563+ryxiang@users.noreply.github.com",
+          "date": "2025-04-08T04:35:54Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-08T04:35:54Z"
+        },
+        "message": "Merge branch 'Aethersailor:main' into main",
+        "tree": {
+          "sha": "30981531bd50c5c109a2d332a1e098f9e686261e",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/30981531bd50c5c109a2d332a1e098f9e686261e"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/c40652e029bf9a973393d4e2c39f10cab414ce94",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJn9KeqCRC1aQ7uu5UhlAAAUcIQAKCfmcMOcT9Ja0Citc8zqljw\n+cYbLyLPntxFB9JQPSn3V7P+w8QWheQK+0p3exSI8rBr1S41AycBZwg3QLGLvmO6\nGieY3mITJE6b/8OJQr/+ElpAeS3M4ohSikglZsfKxcL9j2fiS7PfbI7DUVefflFB\nFkSdBLXbym+U0B8BPD4dxczOjXlz+5VUJiFalVQPQ9/nhsDIg9/ftKzH5w+nXaQK\ntB/9XvmJlhacHHd1fDsHwOUBq8GciSkMlIptFSLaNYkEr7StTjRNO/iauorJgL4N\nZahM8YaXJnHAV6KQzd1IxVnjPZ6Evd3dT9h3KuMHviQ3aZUFfPXm7sSSCckU15qd\nGcAL6mTEJYdh9xbcteUEqnII31ijJSQ42Eu2LiXFAV8hqWjgTH07BNYK9tM8fxLb\nTriAGhBZHaQ3m2rpq6aVxbBU6bLIohn7NBVUuzpbEkchI4QHi/3vKDQrcodnacpL\naKVyooHv0stVaLMIf/uDo4u5mkC+aCOXsBGR5yCnsq1ardZqVdGDDZeGXKegSfKC\np6RjztN22ShOG/gVK3AJIAMxF2cVCQ1Hafw2l5swgHq3NchFOPCICdtYkRlDSSbV\nuJT9o6DTShxbRXZWcjNqH9DoUY2M2I41KusD2pgqHgC7BZs+m7Noeaa97ujYtwdc\npvcTjkb6EojGvAEEiWsT\n=Pjvb\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree 30981531bd50c5c109a2d332a1e098f9e686261e\nparent 4ab56e235726de458190c8b1c0d1109840543084\nparent 405139884af0ebd45cd88f19b6ff0563b6293018\nauthor ryxiang <52651563+ryxiang@users.noreply.github.com> 1744086954 +0800\ncommitter GitHub <noreply@github.com> 1744086954 +0800\n\nMerge branch 'Aethersailor:main' into main\n",
+          "verified_at": "2025-04-08T04:40:56Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/c40652e029bf9a973393d4e2c39f10cab414ce94",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/c40652e029bf9a973393d4e2c39f10cab414ce94",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/c40652e029bf9a973393d4e2c39f10cab414ce94/comments",
+      "author": {
+        "login": "ryxiang",
+        "id": 52651563,
+        "node_id": "MDQ6VXNlcjUyNjUxNTYz",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52651563?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/ryxiang",
+        "html_url": "https://github.com/ryxiang",
+        "followers_url": "https://api.github.com/users/ryxiang/followers",
+        "following_url": "https://api.github.com/users/ryxiang/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ryxiang/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/ryxiang/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ryxiang/subscriptions",
+        "organizations_url": "https://api.github.com/users/ryxiang/orgs",
+        "repos_url": "https://api.github.com/users/ryxiang/repos",
+        "events_url": "https://api.github.com/users/ryxiang/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/ryxiang/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "4ab56e235726de458190c8b1c0d1109840543084",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/4ab56e235726de458190c8b1c0d1109840543084",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/4ab56e235726de458190c8b1c0d1109840543084"
+        },
+        {
+          "sha": "405139884af0ebd45cd88f19b6ff0563b6293018",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/405139884af0ebd45cd88f19b6ff0563b6293018",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/405139884af0ebd45cd88f19b6ff0563b6293018"
+        }
+      ]
+    },
+    {
+      "sha": "8ca8585a753d0ef7c5a99ed3d9ef0d34e8f9e7a5",
+      "node_id": "C_kwDOLAxyNtoAKDhjYTg1ODVhNzUzZDBlZjdjNWE5OWVkM2Q5ZWYwZDM0ZThmOWU3YTU",
+      "commit": {
+        "author": {
+          "name": "ryxiang",
+          "email": "52651563+ryxiang@users.noreply.github.com",
+          "date": "2025-04-08T04:54:27Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-08T04:54:27Z"
+        },
+        "message": "Update ryxiang_Clash.ini",
+        "tree": {
+          "sha": "67fc6e641f6fcf06e53d169c47c790d64e2bbc66",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/67fc6e641f6fcf06e53d169c47c790d64e2bbc66"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/8ca8585a753d0ef7c5a99ed3d9ef0d34e8f9e7a5",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJn9KwDCRC1aQ7uu5UhlAAAymMQACbKZULc//67WUd7CzMd6vJ+\n9aiS/zTHxpVBjmi533NvDqdOvss17WVetG2v1FnJmLa+gCmXwah3graU12/19V5U\nQCBZA1d2TohgEyM+Q+vIscCowRoc1gzu9nOIhL8R8PjIdeY9PqAHRpS3f8/ufWqy\nZJVglLL+WjvqOTl7L1w644ojn7Ur3pro26nJxpt6Tt5L5obKInUVWvX6Rf5BE6Ps\nZtLJSQxmQjlpzoC+LK2r3FTx4SV15flp0ulcLXtIiwouRdFHv6+sqNz2UPxlVbsM\nnqttH75Vwthhq+XrksICzGKhksGx3CfQiWP82qzbngYWBUyUC6M8x2uErJhv3eTb\noGsK2W2ZNsgZgjsid81ixRJE0n0rP/s8KN/I3mGLx+Bpfke5/o1SmTnH7RqdXp6j\nJ40FiBKZw0RGlaDZTfXw+Ajz9y45Kj9QKq/Y4fWmfzK1z4VqpfbLxg9VfMytIj9p\ngsRM/iDRNZDaNcnLZr076H4UNheRbGT5fFspd1whGB3lJH62AG19t+eUfSrrbF5a\nKoB8PVZnkYSLWUCdkYPak7CvCerbYzSEeGGcnxxkCpP10077hi27+XcuYvt7VKBB\nhUvkRglhFyCAEIQNmDT/oZRs3UBFYy04m9JHD4aWTMjEPzhWduPMFbFPicSCgS/7\na63+03yAVeueVb0O8gVR\n=FeBP\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree 67fc6e641f6fcf06e53d169c47c790d64e2bbc66\nparent c40652e029bf9a973393d4e2c39f10cab414ce94\nauthor ryxiang <52651563+ryxiang@users.noreply.github.com> 1744088067 +0800\ncommitter GitHub <noreply@github.com> 1744088067 +0800\n\nUpdate ryxiang_Clash.ini",
+          "verified_at": "2025-04-08T04:59:29Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/8ca8585a753d0ef7c5a99ed3d9ef0d34e8f9e7a5",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/8ca8585a753d0ef7c5a99ed3d9ef0d34e8f9e7a5",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/8ca8585a753d0ef7c5a99ed3d9ef0d34e8f9e7a5/comments",
+      "author": {
+        "login": "ryxiang",
+        "id": 52651563,
+        "node_id": "MDQ6VXNlcjUyNjUxNTYz",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52651563?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/ryxiang",
+        "html_url": "https://github.com/ryxiang",
+        "followers_url": "https://api.github.com/users/ryxiang/followers",
+        "following_url": "https://api.github.com/users/ryxiang/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ryxiang/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/ryxiang/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ryxiang/subscriptions",
+        "organizations_url": "https://api.github.com/users/ryxiang/orgs",
+        "repos_url": "https://api.github.com/users/ryxiang/repos",
+        "events_url": "https://api.github.com/users/ryxiang/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/ryxiang/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "c40652e029bf9a973393d4e2c39f10cab414ce94",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/c40652e029bf9a973393d4e2c39f10cab414ce94",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/c40652e029bf9a973393d4e2c39f10cab414ce94"
+        }
+      ]
+    },
+    {
+      "sha": "efc7b6d826cef1aa3cc7a0fb4bca6363bf6dc4c8",
+      "node_id": "C_kwDOLAxyNtoAKGVmYzdiNmQ4MjZjZWYxYWEzY2M3YTBmYjRiY2E2MzYzYmY2ZGM0Yzg",
+      "commit": {
+        "author": {
+          "name": "ryxiang",
+          "email": "52651563+ryxiang@users.noreply.github.com",
+          "date": "2025-04-08T05:11:54Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-08T05:11:54Z"
+        },
+        "message": "Update ryxiang_Clash.ini",
+        "tree": {
+          "sha": "1068df0d3581ffcfd28d67ffa6f6a9e4cec47e84",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/1068df0d3581ffcfd28d67ffa6f6a9e4cec47e84"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/efc7b6d826cef1aa3cc7a0fb4bca6363bf6dc4c8",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJn9LAaCRC1aQ7uu5UhlAAAYjQQAB2/LPlq4xCqgLME7jDLVQzG\nCwln59hb+9XNZbOpkJF47Bh8xQncgN+aVcmIJFgkwZ5vXhJuoGiCEzbk5AOBROXz\n4hf1Xbemc705Dv1QkVDERNMumDwLJBq2GdT4ONhbELDaUeiL4fOSYontZdknKIOk\nw7gyQuZL+OTd4D4oFdmmKl63pQdFRZoD03rEVn73NAVPUgSAmAw+cth5Bvvt8oni\nl48tohyt10xVU3ZGe+MkwkZvShHbYBs4ZDz4zPkdhJ/cXtVQX6IERNSKk6b2YAgC\nWXHdlPQv2xq7o9JeXoww1oZb1LLTPhgdKzmH05dl3AvJimKNYzaTq9aW4zOwnTQR\nlht0eMrc2C59wkoH5zm+Y7dzrkBxZgiH4xtKsLUXLhO5/MuvWfm5+X9WJJ6EOdhc\nbVSI7fLeLheC/1d3EaihxpxBoXnCjw9S2lHEMsZl/bvLZAFC5gWse8gLHplCD2oC\ntZLmdC3H2DtqesGXl31spVkMXkSYuDYwoWmXqa+Y3k2wwUn8mA6f1ZbB4ihvLiHX\nRKRMwJC3YQLdZ+KoYDX9FXi+TWLEGtx16GyRS41+d+CNtl4Q1KzlG/eKWqapDAKp\nVq+U2BjcAeqCvWMBBEfsTTIZxbfJVtFMZHo9nQ9Erd0cErsUTe+HIZafWVO0ml03\nj9lsUqhOgYt9GsrKmtTC\n=Q4Wd\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree 1068df0d3581ffcfd28d67ffa6f6a9e4cec47e84\nparent 8ca8585a753d0ef7c5a99ed3d9ef0d34e8f9e7a5\nauthor ryxiang <52651563+ryxiang@users.noreply.github.com> 1744089114 +0800\ncommitter GitHub <noreply@github.com> 1744089114 +0800\n\nUpdate ryxiang_Clash.ini",
+          "verified_at": "2025-04-08T05:16:56Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/efc7b6d826cef1aa3cc7a0fb4bca6363bf6dc4c8",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/efc7b6d826cef1aa3cc7a0fb4bca6363bf6dc4c8",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/efc7b6d826cef1aa3cc7a0fb4bca6363bf6dc4c8/comments",
+      "author": {
+        "login": "ryxiang",
+        "id": 52651563,
+        "node_id": "MDQ6VXNlcjUyNjUxNTYz",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52651563?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/ryxiang",
+        "html_url": "https://github.com/ryxiang",
+        "followers_url": "https://api.github.com/users/ryxiang/followers",
+        "following_url": "https://api.github.com/users/ryxiang/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ryxiang/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/ryxiang/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ryxiang/subscriptions",
+        "organizations_url": "https://api.github.com/users/ryxiang/orgs",
+        "repos_url": "https://api.github.com/users/ryxiang/repos",
+        "events_url": "https://api.github.com/users/ryxiang/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/ryxiang/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "8ca8585a753d0ef7c5a99ed3d9ef0d34e8f9e7a5",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/8ca8585a753d0ef7c5a99ed3d9ef0d34e8f9e7a5",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/8ca8585a753d0ef7c5a99ed3d9ef0d34e8f9e7a5"
+        }
+      ]
+    },
+    {
+      "sha": "aeb22da216c6a5c65f37956fd9d70f08d6f7642e",
+      "node_id": "C_kwDOLAxyNtoAKGFlYjIyZGEyMTZjNmE1YzY1ZjM3OTU2ZmQ5ZDcwZjA4ZDZmNzY0MmU",
+      "commit": {
+        "author": {
+          "name": "ryxiang",
+          "email": "52651563+ryxiang@users.noreply.github.com",
+          "date": "2025-04-08T05:22:49Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-08T05:22:49Z"
+        },
+        "message": "Update ryxiang_Clash.ini",
+        "tree": {
+          "sha": "ee343a1c8bd67d4a3debf9fcb65cbf1a91f015b0",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/ee343a1c8bd67d4a3debf9fcb65cbf1a91f015b0"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/aeb22da216c6a5c65f37956fd9d70f08d6f7642e",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJn9LKpCRC1aQ7uu5UhlAAAbSMQAAE6kDQrJCHCU911qw9lA32N\nVScG5spjfnPGF1x5ty9hpLuI3ujqwJ5OBKf7PGqVq4mTED0WGl82k+nL51AAO+4c\n5U7yMf33hAv8aOXQHgPvYohPwXiP02z4nfwE3bl3Zt5NcR3XAs8NQYkRLo5Wt0Ez\nC2XZBg+UohNsYVW5yLClSBqQ+Nt5JevZZ3f1Hz+Cs3v1iFS/FaBMRiOzTAnlmppm\nU7CpS0uLCxXE6P0edZ9fC7EkeXI6GE9pu3CthYVf5nIrtNhEBzhNRYxEQfJhhA06\nb1KQeF6nJGiLFy73BvAaDdm/XJSDZShZOwBwqoK6oHbgV4yTZxKw/dn8o3ToPFHE\ncelCa+yy/ekSS0iJO4ZWOC+MaxpkenmNQLsXy0RhkVs7U4bn/l3MiNbb29gE0y8D\nOhd/GMlpJnKnR+bfXgX/O1iCcu+zXFPuU7DzA8Vx6qqdlpvDXvgGoqXtz6dnc2v9\nubJ9EYIF+HBJ1H1MQ3QS/ZTxKg6ikWJwlJOVC4eRHWegHEtC7/8jmTMmSe4GHzH9\nSMIA4a3c8xhug65N7Fm/6XLt9hNyNMKK7dPD4kopzXvEMYkMynMx87QHxWC6+x+j\n4f9TcVCDa+YXPY07juL3O+HjxIq4yhXbivj/16zGd1T67FV53/PaYUpFlFLLaFMN\nsbVmke0ChYTbNiUJYJEQ\n=BAKs\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree ee343a1c8bd67d4a3debf9fcb65cbf1a91f015b0\nparent efc7b6d826cef1aa3cc7a0fb4bca6363bf6dc4c8\nauthor ryxiang <52651563+ryxiang@users.noreply.github.com> 1744089769 +0800\ncommitter GitHub <noreply@github.com> 1744089769 +0800\n\nUpdate ryxiang_Clash.ini",
+          "verified_at": "2025-04-08T05:27:51Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/aeb22da216c6a5c65f37956fd9d70f08d6f7642e",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/aeb22da216c6a5c65f37956fd9d70f08d6f7642e",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/aeb22da216c6a5c65f37956fd9d70f08d6f7642e/comments",
+      "author": {
+        "login": "ryxiang",
+        "id": 52651563,
+        "node_id": "MDQ6VXNlcjUyNjUxNTYz",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52651563?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/ryxiang",
+        "html_url": "https://github.com/ryxiang",
+        "followers_url": "https://api.github.com/users/ryxiang/followers",
+        "following_url": "https://api.github.com/users/ryxiang/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ryxiang/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/ryxiang/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ryxiang/subscriptions",
+        "organizations_url": "https://api.github.com/users/ryxiang/orgs",
+        "repos_url": "https://api.github.com/users/ryxiang/repos",
+        "events_url": "https://api.github.com/users/ryxiang/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/ryxiang/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "efc7b6d826cef1aa3cc7a0fb4bca6363bf6dc4c8",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/efc7b6d826cef1aa3cc7a0fb4bca6363bf6dc4c8",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/efc7b6d826cef1aa3cc7a0fb4bca6363bf6dc4c8"
+        }
+      ]
+    },
+    {
+      "sha": "01b45a22f1c217e369d09fe495ed326cff08833c",
+      "node_id": "C_kwDOLAxyNtoAKDAxYjQ1YTIyZjFjMjE3ZTM2OWQwOWZlNDk1ZWQzMjZjZmYwODgzM2M",
+      "commit": {
+        "author": {
+          "name": "ryxiang",
+          "email": "52651563+ryxiang@users.noreply.github.com",
+          "date": "2025-04-08T05:32:09Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-08T05:32:09Z"
+        },
+        "message": "Update ryxiang_Clash.ini",
+        "tree": {
+          "sha": "0ae9f13cf9c5ca257da143f9988df1f4d8f55c52",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/0ae9f13cf9c5ca257da143f9988df1f4d8f55c52"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/01b45a22f1c217e369d09fe495ed326cff08833c",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJn9LTZCRC1aQ7uu5UhlAAANdwQAIr+75hLy2NRSoB36pNx/mpF\nTri0I1g73lO0o5PaCvNEMK8jxh105vaz+Guy1TMIs8QKESKsyPAXvQ6jiwLwjasy\nMRRR1wS3VBuAd0ccKbMtVKJMwFiXyklvmJxr/7qLmibOcHtYzRl7cTUwgKFO2JLD\nke7KGmTQPcATBQascL+PYXkmGLRisNsxsJExpK+jH2RAoTztFb0emVQ849GaPDs3\n+NY0m7lBuKdvlo40yDefaLI0DBfLrWVf3rMX9WUh33wP6HV1ptH8F1lVQqqbBy8E\ncoUE/KKVeeLjq1jiD9mdTQ9+asDCyMO6nkOQsUhExioEpnMnHnln+tn7UJWt6mE3\nf3zFX9ALCOf1qdGcOJtOdHAZiqwSwMjRtHuqThSjD4sRM/2hA9tnD09+0JBE59Ub\n3oR11zcm5zlR/5D8NOjj32fHpcmFX0zm0qFH+eKn2zYBIkAkXTZxPfGsNiUrf1J6\nko3EX9FFee5HOSuLc6/V8pex7zO0kk1LpwHY/fKvgTjlSZ+BBt8dwvBk5ok+4pnC\nH0/08Hoh16diABJRvtawDcEK2GClgbw/hLcDjkwKl/af2GrdtFRlHcrw23MlYYNQ\nkL91d55zo6xkfsGj/dq2QsviS3K4w/k7O8oh+7DaybSEcDx7ER0CTsc0WJHB2ThS\nTeReF4y3Lt1z8pcCQa/C\n=3xc6\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree 0ae9f13cf9c5ca257da143f9988df1f4d8f55c52\nparent aeb22da216c6a5c65f37956fd9d70f08d6f7642e\nauthor ryxiang <52651563+ryxiang@users.noreply.github.com> 1744090329 +0800\ncommitter GitHub <noreply@github.com> 1744090329 +0800\n\nUpdate ryxiang_Clash.ini",
+          "verified_at": "2025-04-08T05:37:12Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/01b45a22f1c217e369d09fe495ed326cff08833c",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/01b45a22f1c217e369d09fe495ed326cff08833c",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/01b45a22f1c217e369d09fe495ed326cff08833c/comments",
+      "author": {
+        "login": "ryxiang",
+        "id": 52651563,
+        "node_id": "MDQ6VXNlcjUyNjUxNTYz",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52651563?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/ryxiang",
+        "html_url": "https://github.com/ryxiang",
+        "followers_url": "https://api.github.com/users/ryxiang/followers",
+        "following_url": "https://api.github.com/users/ryxiang/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ryxiang/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/ryxiang/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ryxiang/subscriptions",
+        "organizations_url": "https://api.github.com/users/ryxiang/orgs",
+        "repos_url": "https://api.github.com/users/ryxiang/repos",
+        "events_url": "https://api.github.com/users/ryxiang/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/ryxiang/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "aeb22da216c6a5c65f37956fd9d70f08d6f7642e",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/aeb22da216c6a5c65f37956fd9d70f08d6f7642e",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/aeb22da216c6a5c65f37956fd9d70f08d6f7642e"
+        }
+      ]
+    },
+    {
+      "sha": "7389345d4efa7c2904e30a532eb2510e14b9b611",
+      "node_id": "C_kwDOLAxyNtoAKDczODkzNDVkNGVmYTdjMjkwNGUzMGE1MzJlYjI1MTBlMTRiOWI2MTE",
+      "commit": {
+        "author": {
+          "name": "ryxiang",
+          "email": "52651563+ryxiang@users.noreply.github.com",
+          "date": "2025-04-08T06:22:41Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-08T06:22:41Z"
+        },
+        "message": "Update ryxiang_Clash.ini",
+        "tree": {
+          "sha": "e1d484d08ff036c8264b0a4b48525074a93569e2",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/e1d484d08ff036c8264b0a4b48525074a93569e2"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/7389345d4efa7c2904e30a532eb2510e14b9b611",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJn9MCyCRC1aQ7uu5UhlAAAYQkQAAHM/LJ95jJ/rQVDkk0INwQD\n3PZeAgLxbVKfKlBdIorFgVSr5kVzVk8XrFCY3cDrLeEcNdAniBraxb0Bt+mA9AsB\nCCp4nys9sduqQBXcjiy1elspPOMZRL/OMjzz6MT1f7c2HZhotlMitdu+xzmM/jPo\nt918mGOsLUfM84VI+Jbal7wOVujFo/Sv3VRuBmcz9TDQN7oyVnD5mwdbHTxrb7HJ\nNqY0NEgA6PLfKCzHF8xfXHP24X7gNeCf9vJ6WmcoxXrNXSfhFCiECZSoH+pnbTlh\namE1fwY2fKTnjILkXYV8EJbk+9Asxx0uOWlw5u7BINv+moQEsvXjLYLNY/+46MrM\nYFnOGlwuikcan/vCiErhBR7gShix+o/RV4kdJUfbcScPaqh+TljQbf8Z/j/029q+\nMS1bHGVQ8ym0w5+oW2K7Hm6xImNM+PEOPhRzy4wyTA5OG4vTT5uW+AzV4q8798Av\nDTE+5mbqTMrHyR9gYqnliHbmSwncfKmc1/y2ttvbF0k8Qszm3MjHEO1ZaJNMzvQX\nVHnMKQa9HhG9Jfwfrw3t9z6PcsQWGUDM7ln02yfC+F6Ezt97GJ0lQ64ObKAMvJmQ\nqw50t+FPBm2kETrlKi5gqCYAoccQiHe8HszNHK5i/DiOgtxk0hDlyzfMN0T8cxV3\nRJb3p33NniiFpaPqQKKy\n=FQp0\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree e1d484d08ff036c8264b0a4b48525074a93569e2\nparent 01b45a22f1c217e369d09fe495ed326cff08833c\nauthor ryxiang <52651563+ryxiang@users.noreply.github.com> 1744093361 +0800\ncommitter GitHub <noreply@github.com> 1744093361 +0800\n\nUpdate ryxiang_Clash.ini",
+          "verified_at": "2025-04-08T06:27:45Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/7389345d4efa7c2904e30a532eb2510e14b9b611",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/7389345d4efa7c2904e30a532eb2510e14b9b611",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/7389345d4efa7c2904e30a532eb2510e14b9b611/comments",
+      "author": {
+        "login": "ryxiang",
+        "id": 52651563,
+        "node_id": "MDQ6VXNlcjUyNjUxNTYz",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52651563?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/ryxiang",
+        "html_url": "https://github.com/ryxiang",
+        "followers_url": "https://api.github.com/users/ryxiang/followers",
+        "following_url": "https://api.github.com/users/ryxiang/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ryxiang/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/ryxiang/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ryxiang/subscriptions",
+        "organizations_url": "https://api.github.com/users/ryxiang/orgs",
+        "repos_url": "https://api.github.com/users/ryxiang/repos",
+        "events_url": "https://api.github.com/users/ryxiang/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/ryxiang/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "01b45a22f1c217e369d09fe495ed326cff08833c",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/01b45a22f1c217e369d09fe495ed326cff08833c",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/01b45a22f1c217e369d09fe495ed326cff08833c"
+        }
+      ]
+    },
+    {
+      "sha": "79d022bc36495e77b46fd10bd7e984e86860fd4c",
+      "node_id": "C_kwDOLAxyNtoAKDc5ZDAyMmJjMzY0OTVlNzdiNDZmZDEwYmQ3ZTk4NGU4Njg2MGZkNGM",
+      "commit": {
+        "author": {
+          "name": "ryxiang",
+          "email": "52651563+ryxiang@users.noreply.github.com",
+          "date": "2025-04-08T06:31:58Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-08T06:31:58Z"
+        },
+        "message": "Update ryxiang_Clash.ini",
+        "tree": {
+          "sha": "97b77b8595f5fc84d81010275fdc643967995d7b",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/97b77b8595f5fc84d81010275fdc643967995d7b"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/79d022bc36495e77b46fd10bd7e984e86860fd4c",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJn9MLeCRC1aQ7uu5UhlAAAqe0QAGXZoIGNJQ7TRr5HKc6xQZuK\nofeHv+aroQ3RTEWxNFvpVeF9ZGRoRqvY6sgPKitzsxpwneC2AL4vmRlK0ApsrVE9\nFduE091/ih8/kC/TfFd3y5yvAhIAHSFt1MHg9yaEzD2VkoR1jq15Z/4I6pOZ9+NC\ntvFpTmI5sJJ8NWsYh82hLErYkkaAqHHlHOS4HFwhrZDGSFXte2Jlmdy4+UL17K1p\nq9PQkL/8QrYR2vVWorn3U6k82COIg25FraA7Hqzjx40xI5mpCCZ2HEJpAKc84Slx\ncJK74Kpb8fhIKnmXOM5PEjniCMtxPk0LHpYMcUzyeEgdC6yDzdrcHUgbmEKzo6Sr\nqXHCgMG24c2mRebPPTA7tqdrnk6mGiE2XwwNFWh2/ZNa3s2JelIXLmSn6JOqK54U\nhVTvGpICnasNv6+ChhmIqtPxnf4STOlBArm9JYLrALxMoAXALBOadACWMqUBy7Tv\n9XwpCPMoFeqp0Wd+2CF1NmqidFy5YW/VELdqCuc+eUWYuQdRiaxrLC6WbTfb7HKv\n7OPAyKIiRBTr+Gz+ro3l+LEGHnEFcslgwdB7P5kKtVURSm0/fTfIbnCrIMuuyfq/\ns4xTo3MFWPupic88eJVAgi8Qcck4PlpN317fQ8KSHEbGz6myMTrLg7OtVuSFw/Qb\nqMd1aobcgmk8EzocXUr1\n=fzk7\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree 97b77b8595f5fc84d81010275fdc643967995d7b\nparent 7389345d4efa7c2904e30a532eb2510e14b9b611\nauthor ryxiang <52651563+ryxiang@users.noreply.github.com> 1744093918 +0800\ncommitter GitHub <noreply@github.com> 1744093918 +0800\n\nUpdate ryxiang_Clash.ini",
+          "verified_at": "2025-04-08T06:37:01Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/79d022bc36495e77b46fd10bd7e984e86860fd4c",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/79d022bc36495e77b46fd10bd7e984e86860fd4c",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/79d022bc36495e77b46fd10bd7e984e86860fd4c/comments",
+      "author": {
+        "login": "ryxiang",
+        "id": 52651563,
+        "node_id": "MDQ6VXNlcjUyNjUxNTYz",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52651563?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/ryxiang",
+        "html_url": "https://github.com/ryxiang",
+        "followers_url": "https://api.github.com/users/ryxiang/followers",
+        "following_url": "https://api.github.com/users/ryxiang/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ryxiang/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/ryxiang/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ryxiang/subscriptions",
+        "organizations_url": "https://api.github.com/users/ryxiang/orgs",
+        "repos_url": "https://api.github.com/users/ryxiang/repos",
+        "events_url": "https://api.github.com/users/ryxiang/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/ryxiang/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "7389345d4efa7c2904e30a532eb2510e14b9b611",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/7389345d4efa7c2904e30a532eb2510e14b9b611",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/7389345d4efa7c2904e30a532eb2510e14b9b611"
+        }
+      ]
+    },
+    {
+      "sha": "b9c8c0e1d537feff833d741bc91355079a102efb",
+      "node_id": "C_kwDOLAxyNtoAKGI5YzhjMGUxZDUzN2ZlZmY4MzNkNzQxYmM5MTM1NTA3OWExMDJlZmI",
+      "commit": {
+        "author": {
+          "name": "ryxiang",
+          "email": "52651563+ryxiang@users.noreply.github.com",
+          "date": "2025-04-09T03:04:12Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-09T03:04:12Z"
+        },
+        "message": "Merge branch 'Aethersailor:main' into main",
+        "tree": {
+          "sha": "010e4679d75c3007910dcfa9fca45a4453b5226f",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/010e4679d75c3007910dcfa9fca45a4453b5226f"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/b9c8c0e1d537feff833d741bc91355079a102efb",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJn9eOsCRC1aQ7uu5UhlAAAwdAQAHlo0ZYWHGeaPUU3HY8Duvvq\nqo0utR1aEU70KvTHGAgiYH07ChcJa0OB7J0qxvDgAr0UZG1bl4omx+OBsU/KoLs7\nEHxFQaGpxyytk0oXdYXlqz5SUqSrXkko2bmjK9erM9JEWkEqNhDPDsG0B1091nIH\naPCCoamjfH5DrNkJ8wxXD8UC9ZZYv2oFkO7o7+XEfdsIf6LqTCDGh+/Uro+7dJS1\nv9xuskf/9wvWLkm9lxpyopLhbnHVUqZU10JFBECL+TFTYwm9fIVk1wnWf2EnsQj2\nfeXE3osIkNyUIs5hx/N1VvWyMWUw46l/c9owiiEuktSx1sAjuYwG44LNOJB2me22\nOf3cO/bYuwxEcjCmgM+U2wcTcdubYlTMj7TuHAH4oNkMVC48mXl3xgI3SiouJnYx\nS8hSwTWd/aAazHttJjGT5GWSex+bZbjVYuEfB1jlNxSXOoIEYASHkj+eoJuK10x/\nwG/+SDUSW0IlgI/W/NSWAtOjdEdpiIMVYVUvT9+ZN1AFy9PlN5hXsjL4jgL4WtpX\nICYzc05ss3xtk7sHcmW7h67Ky+vqygB+bejCG7ErreTYUjVHCUO/uZeccxPxxt4S\n8fWUmNIrveR7/6NVNT1K36qnvGdl6s9FM5D+wMHYGJm0poZ9ktezWBApxcGTLE3s\nzvHJsYjHHnGoyzBlcMRw\n=z3KG\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree 010e4679d75c3007910dcfa9fca45a4453b5226f\nparent 79d022bc36495e77b46fd10bd7e984e86860fd4c\nparent 6ee4bb6725ec7d62ab6ccd428f06f18d71970d10\nauthor ryxiang <52651563+ryxiang@users.noreply.github.com> 1744167852 +0800\ncommitter GitHub <noreply@github.com> 1744167852 +0800\n\nMerge branch 'Aethersailor:main' into main\n",
+          "verified_at": "2025-04-09T03:09:14Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/b9c8c0e1d537feff833d741bc91355079a102efb",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/b9c8c0e1d537feff833d741bc91355079a102efb",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/b9c8c0e1d537feff833d741bc91355079a102efb/comments",
+      "author": {
+        "login": "ryxiang",
+        "id": 52651563,
+        "node_id": "MDQ6VXNlcjUyNjUxNTYz",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52651563?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/ryxiang",
+        "html_url": "https://github.com/ryxiang",
+        "followers_url": "https://api.github.com/users/ryxiang/followers",
+        "following_url": "https://api.github.com/users/ryxiang/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ryxiang/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/ryxiang/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ryxiang/subscriptions",
+        "organizations_url": "https://api.github.com/users/ryxiang/orgs",
+        "repos_url": "https://api.github.com/users/ryxiang/repos",
+        "events_url": "https://api.github.com/users/ryxiang/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/ryxiang/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "79d022bc36495e77b46fd10bd7e984e86860fd4c",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/79d022bc36495e77b46fd10bd7e984e86860fd4c",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/79d022bc36495e77b46fd10bd7e984e86860fd4c"
+        },
+        {
+          "sha": "6ee4bb6725ec7d62ab6ccd428f06f18d71970d10",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/6ee4bb6725ec7d62ab6ccd428f06f18d71970d10",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/6ee4bb6725ec7d62ab6ccd428f06f18d71970d10"
+        }
+      ]
+    },
+    {
+      "sha": "c6b8e0fe01e9c23298ce626af8ef76d905cff524",
+      "node_id": "C_kwDOLAxyNtoAKGM2YjhlMGZlMDFlOWMyMzI5OGNlNjI2YWY4ZWY3NmQ5MDVjZmY1MjQ",
+      "commit": {
+        "author": {
+          "name": "ryxiang",
+          "email": "52651563+ryxiang@users.noreply.github.com",
+          "date": "2025-04-09T08:38:48Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-09T08:38:48Z"
+        },
+        "message": "Update ryxiang_Clash.ini",
+        "tree": {
+          "sha": "c80218521cb8573709a7ca1605557fab938798e1",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/c80218521cb8573709a7ca1605557fab938798e1"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/c6b8e0fe01e9c23298ce626af8ef76d905cff524",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJn9jIYCRC1aQ7uu5UhlAAAed8QAGEAehVeI8F7gI1sXZ9NSVr0\n7b3Uou0iTJuGpuCeOm+zXuP0j6Yyf1iaf17zU84dxkfFc+RgQ/D2y9/r7s+7vjT7\nqDYCOIiUWm6CXtw/UGkq6UnYV0ZJ9npsqv1GM48MvvO0C0z+kqrShmD7BkL5Mlb9\nozvlLPYTQVFDSQfJ+Vlc7u2bY7BwrtHPyqdJ8OYDHv5zPwtAc3C7YEHBoj8wxL3h\nnaH6G+GJrDltWqv7596XT4TgpirzOuafFskmdNtwCicIXWxMFQi5Fq4vfauhTEqL\n9+lH1sguUksQlG0x9rZxfy2pET5EGxMVQ+utQ28U/VgUghqh5xb29k6DjrXrmZ3n\nBFhfR6rib52aLKzqwTbQPVK0AobKEKrFSK7qOE64sWJPfgQDwm+7nv6J29rtvjKs\ndCXeOXTRA8lJBR24oNoQzwj6Ofo76BYdcgGmNxVbCSKr7pGL74LzxLQpMG0R9GZ1\n26Su7RujxYUbnazylWj3zpG5pq8X04Ge7JkTfeRxDhbTp3kZmb8yZZ6VoWVRoT61\nnBvUZEcJDTglhLEsFMocJ0IVthTTM5c90hyELQhBs+osEpe4L3s93hTfEaPMrelR\nwgGC7nl/vmDf1VjCHjwPx9nZIn5kG/VCrJGcAC4b9O4RZnmyAoDfRoOqgenzfJrE\nrbm2j042boZfz5RZoR1M\n=JqmR\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree c80218521cb8573709a7ca1605557fab938798e1\nparent b9c8c0e1d537feff833d741bc91355079a102efb\nauthor ryxiang <52651563+ryxiang@users.noreply.github.com> 1744187928 +0800\ncommitter GitHub <noreply@github.com> 1744187928 +0800\n\nUpdate ryxiang_Clash.ini",
+          "verified_at": "2025-04-09T08:39:19Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/c6b8e0fe01e9c23298ce626af8ef76d905cff524",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/c6b8e0fe01e9c23298ce626af8ef76d905cff524",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/c6b8e0fe01e9c23298ce626af8ef76d905cff524/comments",
+      "author": {
+        "login": "ryxiang",
+        "id": 52651563,
+        "node_id": "MDQ6VXNlcjUyNjUxNTYz",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52651563?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/ryxiang",
+        "html_url": "https://github.com/ryxiang",
+        "followers_url": "https://api.github.com/users/ryxiang/followers",
+        "following_url": "https://api.github.com/users/ryxiang/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ryxiang/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/ryxiang/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ryxiang/subscriptions",
+        "organizations_url": "https://api.github.com/users/ryxiang/orgs",
+        "repos_url": "https://api.github.com/users/ryxiang/repos",
+        "events_url": "https://api.github.com/users/ryxiang/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/ryxiang/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "b9c8c0e1d537feff833d741bc91355079a102efb",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/b9c8c0e1d537feff833d741bc91355079a102efb",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/b9c8c0e1d537feff833d741bc91355079a102efb"
+        }
+      ]
+    },
+    {
+      "sha": "6f65b9c705702793464314e28743e5fd3dfbc0f7",
+      "node_id": "C_kwDOLAxyNtoAKDZmNjViOWM3MDU3MDI3OTM0NjQzMTRlMjg3NDNlNWZkM2RmYmMwZjc",
+      "commit": {
+        "author": {
+          "name": "ryxiang",
+          "email": "52651563+ryxiang@users.noreply.github.com",
+          "date": "2025-04-09T08:45:36Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-09T08:45:36Z"
+        },
+        "message": "Update ryxiang_Clash.ini",
+        "tree": {
+          "sha": "504a43ca0df0c664f57fa4a41cf41280537c84e6",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/504a43ca0df0c664f57fa4a41cf41280537c84e6"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/6f65b9c705702793464314e28743e5fd3dfbc0f7",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJn9jOxCRC1aQ7uu5UhlAAAqj0QABCMamZ3akWpWrRkrJ+AzUM4\nDlAuawZd3O+viQLkzUKM88xTmDEEW97DoZny4Dwadd6bLm9gnaGK2EISpu6h41Jn\nvJ09DPCQt6/6TIGvK6H1jZ9592fmG0jTgqdWd6ubOXsGPqStwlf63h+Rrmw5VJHo\ntzhHlCC2PLoYNIjbf5k1btDZyiu1DV9YXR9E3d50+5GW/KB1Kr4RMTc4U+Heg+0z\nLHxlL1d/Xc8B1AOZEgDQiGmMOV2edHODIUeQflTS3FXGOrzAdLPXc8iL1S+ssF7/\nF3JWvJ79eEyp9Gmx2S2leToWH7bmL9tIgwSAuLF9QebvCzaCRurdpoQJbSbgyNq3\nBGqi35G5zChrpG+iGybqphLfqLg2vNEJR4iPMFEKogx2PfKFL7nqH7HP1qu9KsYc\nr+ZMZUv0Jgf0lNU7fl/4tl/z3DQADDI+jnSfx9VDAyyM1RPUJzesHiz2pr5C63II\nwpbv4C9FEyCT4eRalgA7IB5AAolD2vPgKDJ73jOaLxtfbgU9g8CwqNjuk29Yv+49\n99jlQm6v8hmpji/LTRIUALvE2afQN2VsTYBfcu4YKhBfObyGOAI4iXXrW2c6ZpkN\nos2NiNTvB2Zl+eTyN1VGjOcoiGWRN/4YhpvKbFdNaYDfZTRSY7YwbzIIkKvIK3f+\n+Idlb7gx59C0JnwnzEQt\n=MIQP\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree 504a43ca0df0c664f57fa4a41cf41280537c84e6\nparent c6b8e0fe01e9c23298ce626af8ef76d905cff524\nauthor ryxiang <52651563+ryxiang@users.noreply.github.com> 1744188336 +0800\ncommitter GitHub <noreply@github.com> 1744188336 +0800\n\nUpdate ryxiang_Clash.ini",
+          "verified_at": "2025-04-09T08:50:39Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/6f65b9c705702793464314e28743e5fd3dfbc0f7",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/6f65b9c705702793464314e28743e5fd3dfbc0f7",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/6f65b9c705702793464314e28743e5fd3dfbc0f7/comments",
+      "author": {
+        "login": "ryxiang",
+        "id": 52651563,
+        "node_id": "MDQ6VXNlcjUyNjUxNTYz",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52651563?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/ryxiang",
+        "html_url": "https://github.com/ryxiang",
+        "followers_url": "https://api.github.com/users/ryxiang/followers",
+        "following_url": "https://api.github.com/users/ryxiang/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ryxiang/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/ryxiang/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ryxiang/subscriptions",
+        "organizations_url": "https://api.github.com/users/ryxiang/orgs",
+        "repos_url": "https://api.github.com/users/ryxiang/repos",
+        "events_url": "https://api.github.com/users/ryxiang/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/ryxiang/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "c6b8e0fe01e9c23298ce626af8ef76d905cff524",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/c6b8e0fe01e9c23298ce626af8ef76d905cff524",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/c6b8e0fe01e9c23298ce626af8ef76d905cff524"
+        }
+      ]
+    },
+    {
+      "sha": "e8892864e30f49cdda75b96f89755b87e8058f5f",
+      "node_id": "C_kwDOLAxyNtoAKGU4ODkyODY0ZTMwZjQ5Y2RkYTc1Yjk2Zjg5NzU1Yjg3ZTgwNThmNWY",
+      "commit": {
+        "author": {
+          "name": "ryxiang",
+          "email": "52651563+ryxiang@users.noreply.github.com",
+          "date": "2025-04-10T02:24:11Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-10T02:24:11Z"
+        },
+        "message": "Update ryxiang_Clash.ini",
+        "tree": {
+          "sha": "edb655404450eafbed31d3798fb2416f6234614b",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/edb655404450eafbed31d3798fb2416f6234614b"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/e8892864e30f49cdda75b96f89755b87e8058f5f",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJn9yvLCRC1aQ7uu5UhlAAALfoQAB4Iw435rv+xyzwwPvBKqtRX\nLyepIez0CBn5RZf/EOz26NsbIWxgJQLw7crDAfsHjWca8RhUq876VOpo+0pRYVcb\n1JFGva/SYngfq/YaPpcb+CyvYBSKuGCp45c6LXuMIwuNASa40MpVFKXCOTIVjtZM\nxw7SUd6FMcnvmgA8zmLea6QjZQ3ZO15zu8UzTlvBycVFSo1I0NqS1sqI5oTlON8s\n+hUDK0p+CdQ4IVeMfg7y1diCx5i0PB/Uy53Vj6upBKYIaka3xDY5O3D+gQj9ajlb\nbJbabTeG/hXBxI+VW5v76lYpPJuxiflNDXBSZmZEjVNPgxYUEYBd87kaPirnIK3N\ncs3VX/cNluFn0j8xf4aijtkC29ARmEimwKyOMfC8XvWK3/Kmk8fT0/3YBrOljpsZ\nwu/6w6ERwsvdxQ/9qWGacobxJrOP9aj21t7ZXjlyg61VS60/jwzIP91PiLyqCkL9\nq6zbN6OBEBbmCY4GsuO8hMTQ+9CY5D8cdjwFUlkwy52dY54GGo9na0ej2RatMQVm\nPL6kCSCg3aCx4DaHvU2Kmqec2ig35DX/MhPjbo5W/0QCh3rJYdsVg+l+1CVf+DZT\nee7PIBxmEnpdK3twDivdwoe10n1lHbT2N/nr57feHXEpS3NKBdtBpHD5KGcRaqV5\nOwxL2aY25okEKXlVJRTD\n=ifD4\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree edb655404450eafbed31d3798fb2416f6234614b\nparent 6f65b9c705702793464314e28743e5fd3dfbc0f7\nauthor ryxiang <52651563+ryxiang@users.noreply.github.com> 1744251851 +0800\ncommitter GitHub <noreply@github.com> 1744251851 +0800\n\nUpdate ryxiang_Clash.ini",
+          "verified_at": "2025-04-10T02:29:13Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/e8892864e30f49cdda75b96f89755b87e8058f5f",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/e8892864e30f49cdda75b96f89755b87e8058f5f",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/e8892864e30f49cdda75b96f89755b87e8058f5f/comments",
+      "author": {
+        "login": "ryxiang",
+        "id": 52651563,
+        "node_id": "MDQ6VXNlcjUyNjUxNTYz",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52651563?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/ryxiang",
+        "html_url": "https://github.com/ryxiang",
+        "followers_url": "https://api.github.com/users/ryxiang/followers",
+        "following_url": "https://api.github.com/users/ryxiang/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ryxiang/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/ryxiang/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ryxiang/subscriptions",
+        "organizations_url": "https://api.github.com/users/ryxiang/orgs",
+        "repos_url": "https://api.github.com/users/ryxiang/repos",
+        "events_url": "https://api.github.com/users/ryxiang/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/ryxiang/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "6f65b9c705702793464314e28743e5fd3dfbc0f7",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/6f65b9c705702793464314e28743e5fd3dfbc0f7",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/6f65b9c705702793464314e28743e5fd3dfbc0f7"
+        }
+      ]
+    },
+    {
+      "sha": "98a6e5ed134401dd91722d457990308b1c7d478b",
+      "node_id": "C_kwDOLAxyNtoAKDk4YTZlNWVkMTM0NDAxZGQ5MTcyMmQ0NTc5OTAzMDhiMWM3ZDQ3OGI",
+      "commit": {
+        "author": {
+          "name": "ryxiang",
+          "email": "52651563+ryxiang@users.noreply.github.com",
+          "date": "2025-04-14T15:32:03Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-14T15:32:03Z"
+        },
+        "message": "Merge branch 'Aethersailor:main' into main",
+        "tree": {
+          "sha": "c35bdedf8c927b790ee49c57cece7324f63197e9",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/c35bdedf8c927b790ee49c57cece7324f63197e9"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/98a6e5ed134401dd91722d457990308b1c7d478b",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJn/SpzCRC1aQ7uu5UhlAAA4NEQACMsfoAqbPwnqMynAKdTY+CO\nyh7at+83FI6jvBJf5J+ItS1wcct4YQRzt3TH0lRh3LHHBz/dteszC/iVCaWL05+4\n02woWgKLUl3lD3UZqOHvEAzVilvmlkFkmFAvInGJSkh45l8XYVFXqpoDbkgiKI7k\nF5S0igD7kMmDr3B+8WfnXSlW4zYErixiNmbvSDm1cryzHXSpFQl8bxOIX3nLsBMY\nmT494IKDlF5N86spF2M47JCNKQ7tQGDWYiqlx9IO3YxwgqrMq7zlg7tnqpf2na4M\nXR+180kRpxHs1Ns52tqQ9NkNsMaSOceGMoVezWc+5Am8R1BSveHdF9YaxItJz0oJ\ndQP3a3eARaSDflwUdGaCRQ7J4gIsVWm18O9ZvhXbm/z/Ycewjob9FIEJzlRRkaIt\n1vdxNI3UnIYX5n8CwMlafovlFb/psjsoEPUAJIt+2ienBjI8zyx/M7grvSruxa7R\n0TUjKxfMDVa7JXesgi9h9X+z/SOvGnQDeFusq/UmBekOMjb5IsAETsZUoCiFF1/m\nVQTnqQNxFoGsFD0XKNJa16iIYR1en1CS/U3QPC5ASrjJNAmG1jaGABK/wcK0hfBC\nEBpdZA3OwXGgZFsj8e3XtTu+cC64kMdK1+RPXeAsxh3ojx8k+amtPdva5iBguYtw\niDpyQm60Aa1KSBk4UOTH\n=wxea\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree c35bdedf8c927b790ee49c57cece7324f63197e9\nparent e8892864e30f49cdda75b96f89755b87e8058f5f\nparent 27cbdce67242bf626f21b437c1a8770e8dbf52e1\nauthor ryxiang <52651563+ryxiang@users.noreply.github.com> 1744644723 +0800\ncommitter GitHub <noreply@github.com> 1744644723 +0800\n\nMerge branch 'Aethersailor:main' into main\n",
+          "verified_at": "2025-04-14T15:37:06Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/98a6e5ed134401dd91722d457990308b1c7d478b",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/98a6e5ed134401dd91722d457990308b1c7d478b",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/98a6e5ed134401dd91722d457990308b1c7d478b/comments",
+      "author": {
+        "login": "ryxiang",
+        "id": 52651563,
+        "node_id": "MDQ6VXNlcjUyNjUxNTYz",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52651563?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/ryxiang",
+        "html_url": "https://github.com/ryxiang",
+        "followers_url": "https://api.github.com/users/ryxiang/followers",
+        "following_url": "https://api.github.com/users/ryxiang/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ryxiang/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/ryxiang/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ryxiang/subscriptions",
+        "organizations_url": "https://api.github.com/users/ryxiang/orgs",
+        "repos_url": "https://api.github.com/users/ryxiang/repos",
+        "events_url": "https://api.github.com/users/ryxiang/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/ryxiang/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "e8892864e30f49cdda75b96f89755b87e8058f5f",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/e8892864e30f49cdda75b96f89755b87e8058f5f",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/e8892864e30f49cdda75b96f89755b87e8058f5f"
+        },
+        {
+          "sha": "27cbdce67242bf626f21b437c1a8770e8dbf52e1",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/27cbdce67242bf626f21b437c1a8770e8dbf52e1",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/27cbdce67242bf626f21b437c1a8770e8dbf52e1"
+        }
+      ]
+    },
+    {
+      "sha": "617e77d9b93305b7503d519e52d4d27f16418bfb",
+      "node_id": "C_kwDOLAxyNtoAKDYxN2U3N2Q5YjkzMzA1Yjc1MDNkNTE5ZTUyZDRkMjdmMTY0MThiZmI",
+      "commit": {
+        "author": {
+          "name": "ryxiang",
+          "email": "52651563+ryxiang@users.noreply.github.com",
+          "date": "2025-04-20T06:07:15Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-20T06:07:15Z"
+        },
+        "message": "Merge branch 'Aethersailor:main' into main",
+        "tree": {
+          "sha": "e79f7397ca7f16323bc4f0e94f073f3276176212",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/e79f7397ca7f16323bc4f0e94f073f3276176212"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/617e77d9b93305b7503d519e52d4d27f16418bfb",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoBI8TCRC1aQ7uu5UhlAAAG5oQACN1Fq5NvGTgsVgaCeZNCosv\nAyakrYQtSOxtokrttI9T4e+Z54XVr0S0MNFnNg6vYeqZXl3qhsTRDExEI9yGhZzW\nWKDPNh9iVilPXItHFBkPNkSOWtqLHLbVa8RvyFFXG9Scv1vsYWFaKc2zewyE/VUM\n5Zfb9aVFuDgsA8pP38S6YNBDATcVp/pD+56Orf7uQzAZcGSfJzxXsZ9dGrN3xSxy\nX+quSSY6iSZNWOB2jsaqj3mH7YaqmmJS/CFJGe2LAy+lyFj6r6HeJgWHcjK/hEb8\nR1trhNTZZVArpANWVlALM6e3VJI8pN3E2Q+NKPeQEOAs5XNwO1KpQpdh9b06K5Yk\n6axHLJcLBksID9+spxUGxRcWk/J9suHIVDaVfHAeZ2jioe+1Q7m8SYPU1kkPmPSB\nJaj0HsmxvZ3lA7eWZ1bVbOEno7iGgUhvq0tL9F+CzlKd623UWd5zcMqWYnTStsl4\nIdv8MS4DxErIfqBlNld4QETY/oqI+OUZtZtBygFNddnVI2Jlv9Q87JN9iRXqHUB/\nke4IQ+0UVDoOddTW8X4rnvu5d2CmLS5M7nqBxjboYTV0/UD6+zM5Tl9zEACaVJwM\ncECT546Hd5cQMNxGEt+TIY2ntMxxP73KPKNhkjGahMr8c2jQRWb2pEsD5PQtlSEP\nscCq2QWayR70Z9G6LZv1\n=Sp92\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree e79f7397ca7f16323bc4f0e94f073f3276176212\nparent 98a6e5ed134401dd91722d457990308b1c7d478b\nparent eb149dc80c5912d840aadddd22b489adc9d47ed2\nauthor ryxiang <52651563+ryxiang@users.noreply.github.com> 1745129235 +0800\ncommitter GitHub <noreply@github.com> 1745129235 +0800\n\nMerge branch 'Aethersailor:main' into main\n",
+          "verified_at": "2025-04-20T06:10:24Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/617e77d9b93305b7503d519e52d4d27f16418bfb",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/617e77d9b93305b7503d519e52d4d27f16418bfb",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/617e77d9b93305b7503d519e52d4d27f16418bfb/comments",
+      "author": {
+        "login": "ryxiang",
+        "id": 52651563,
+        "node_id": "MDQ6VXNlcjUyNjUxNTYz",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52651563?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/ryxiang",
+        "html_url": "https://github.com/ryxiang",
+        "followers_url": "https://api.github.com/users/ryxiang/followers",
+        "following_url": "https://api.github.com/users/ryxiang/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ryxiang/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/ryxiang/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ryxiang/subscriptions",
+        "organizations_url": "https://api.github.com/users/ryxiang/orgs",
+        "repos_url": "https://api.github.com/users/ryxiang/repos",
+        "events_url": "https://api.github.com/users/ryxiang/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/ryxiang/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "98a6e5ed134401dd91722d457990308b1c7d478b",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/98a6e5ed134401dd91722d457990308b1c7d478b",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/98a6e5ed134401dd91722d457990308b1c7d478b"
+        },
+        {
+          "sha": "eb149dc80c5912d840aadddd22b489adc9d47ed2",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/eb149dc80c5912d840aadddd22b489adc9d47ed2",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/eb149dc80c5912d840aadddd22b489adc9d47ed2"
+        }
+      ]
+    },
+    {
+      "sha": "24439f0fdf56896768637a3b42c55603edea5b38",
+      "node_id": "C_kwDOLAxyNtoAKDI0NDM5ZjBmZGY1Njg5Njc2ODYzN2EzYjQyYzU1NjAzZWRlYTViMzg",
+      "commit": {
+        "author": {
+          "name": "ryxiang",
+          "email": "52651563+ryxiang@users.noreply.github.com",
+          "date": "2025-04-20T06:14:11Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-20T06:14:11Z"
+        },
+        "message": "Update ryxiang_Clash.ini",
+        "tree": {
+          "sha": "2201dca30d9b6e8f921a091531b9f41a947bec14",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/2201dca30d9b6e8f921a091531b9f41a947bec14"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/24439f0fdf56896768637a3b42c55603edea5b38",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoBJCzCRC1aQ7uu5UhlAAA4x4QAEZD/9bYSoFDYvWzKyflDUvv\nON5Z49tGq8I+wWdV3hsFsLmhLMlhaAq9Ou78lBV/z7LcedmvqqBehvL4TbmbXbov\nfOdnM0BFu5bgqX/G12y9jeGIXJ+bZq5sbzaV2dELjVYsQlnIhPtsHGalETutDyc/\nujuLT2oZqOBe9Waa8w/R7lx/tMVY9P5Vbb8v+7oFaUrLTJnDpmaOaR6gr/BgntwH\nadIMtQhBcNS/0hDkrCO2FJ6qF2ot6sKMMdpqBrnLaBR3ysAezHaWP0JOJtQ/7yPX\nvHAb3ec5/ZFp8R15yyZiNjw30xsfq25Kn5GkzboT9vWxnMxw2hhoXaABRH6sQ0Gp\nqJhatJqVZwcRvCaf9Vx9b9ElunwykM5T9gFPDrtAUBnc0VjeUQCiuEyaGSZEM0Yv\nPjRYaoetbrEOBZmLgz/pa53VYvdQ0T27X7Czp7ax/FC3ATd+FV079D35x4jU1kok\nwwO6O3FsOx4PTl4R0/R2SGm9nRcN20AAqOxIxN1MjyVE7v+5aIpOrXfpQpdhYZqr\nrNGq8C3uYeSS0A/rOzhWoTJWxgiB/Ts7+GyFVC1V7A/rRCaUF4lgv2kscsUdx5+p\nkNk3rnB0NDKGaWCPcmnEXXnTyaoqC5vVXbI/rwuYK5yZks+w9xBP01T2H/m8yc67\nKoiFLPgkuiCwtvT/e+Te\n=bPyO\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree 2201dca30d9b6e8f921a091531b9f41a947bec14\nparent 617e77d9b93305b7503d519e52d4d27f16418bfb\nauthor ryxiang <52651563+ryxiang@users.noreply.github.com> 1745129651 +0800\ncommitter GitHub <noreply@github.com> 1745129651 +0800\n\nUpdate ryxiang_Clash.ini",
+          "verified_at": "2025-04-20T06:19:14Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/24439f0fdf56896768637a3b42c55603edea5b38",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/24439f0fdf56896768637a3b42c55603edea5b38",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/24439f0fdf56896768637a3b42c55603edea5b38/comments",
+      "author": {
+        "login": "ryxiang",
+        "id": 52651563,
+        "node_id": "MDQ6VXNlcjUyNjUxNTYz",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52651563?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/ryxiang",
+        "html_url": "https://github.com/ryxiang",
+        "followers_url": "https://api.github.com/users/ryxiang/followers",
+        "following_url": "https://api.github.com/users/ryxiang/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ryxiang/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/ryxiang/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ryxiang/subscriptions",
+        "organizations_url": "https://api.github.com/users/ryxiang/orgs",
+        "repos_url": "https://api.github.com/users/ryxiang/repos",
+        "events_url": "https://api.github.com/users/ryxiang/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/ryxiang/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "617e77d9b93305b7503d519e52d4d27f16418bfb",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/617e77d9b93305b7503d519e52d4d27f16418bfb",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/617e77d9b93305b7503d519e52d4d27f16418bfb"
+        }
+      ]
+    },
+    {
+      "sha": "48324d78cdd941a0e833c7d2427ad76c3a1ad923",
+      "node_id": "C_kwDOLAxyNtoAKDQ4MzI0ZDc4Y2RkOTQxYTBlODMzYzdkMjQyN2FkNzZjM2ExYWQ5MjM",
+      "commit": {
+        "author": {
+          "name": "ryxiang",
+          "email": "52651563+ryxiang@users.noreply.github.com",
+          "date": "2025-04-24T09:15:14Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-24T09:15:14Z"
+        },
+        "message": "Merge branch 'Aethersailor:main' into main",
+        "tree": {
+          "sha": "fd52cf9d2c24ab0b08aa3fae1abaf67bbd9de807",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/fd52cf9d2c24ab0b08aa3fae1abaf67bbd9de807"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/48324d78cdd941a0e833c7d2427ad76c3a1ad923",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoCgEiCRC1aQ7uu5UhlAAAmhEQAFxIEdMnDjWl1JXALN1In0M5\nMWOVpsVWMS3IeVrcKopQhdg4RifU9Z2qlo2LJhfPIGp/8fPy6b8EqwbSYDrbjeeR\nzzpvH+N1W58w3bzMQha5UMaqjRlBnaX/5vMmgKT9dkIVh2q0MR3d/gvZIIZsRrNT\nG1LRvHFvbZypPtcQZQv0qUlx9LwQET1g1bqOzZu7gvZGJwNTemCTyDtb+U/PQYVm\nzylgVanYGNJKVWfRJO86MxasXH2g30amybMA+unAWdymPnLFRGHAgpLXgHA/v9k+\n9qDah18drtDhWWTDWa3GSvLJrSS80WS+zyK4ElEVZsi2c3yLNkbtTRwXBxu6aT7P\nFIAVbYmd9kR8Gq42wGBQVzFiJGJcZdXjCMcessHNmyfDdjYlTNqGneLCKohtolgy\nf662PHjdg17ujcC67dOswxu1x5B9Hze+bFR/HHcbU5sdiPdDTF/N7xNoNWmSsmRH\n3eJPZ57qmDGZpe83S4Wpwk/5QvpPKTfTkfWz0zJdmd1ClhLWGn/2NgxbByc/KmRv\nY8vs2A3lcLEssclPs/FD/2tg7LpVzpGaJe9zGCvPsBwLqHNaCot5E/k6t6+a/77h\nC51RgW8kbxCWjlM6VtGUGhjkkLvANmtxI6rf0BQUeNX7voS5qkUK0Alka/jUIEoE\nUxUYkUa9iKgSFlBupux7\n=BI/R\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree fd52cf9d2c24ab0b08aa3fae1abaf67bbd9de807\nparent 24439f0fdf56896768637a3b42c55603edea5b38\nparent 26b6aa230c089b0bacae982a8364cd5968af1e2a\nauthor ryxiang <52651563+ryxiang@users.noreply.github.com> 1745486114 +0800\ncommitter GitHub <noreply@github.com> 1745486114 +0800\n\nMerge branch 'Aethersailor:main' into main\n",
+          "verified_at": "2025-04-24T09:20:16Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/48324d78cdd941a0e833c7d2427ad76c3a1ad923",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/48324d78cdd941a0e833c7d2427ad76c3a1ad923",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/48324d78cdd941a0e833c7d2427ad76c3a1ad923/comments",
+      "author": {
+        "login": "ryxiang",
+        "id": 52651563,
+        "node_id": "MDQ6VXNlcjUyNjUxNTYz",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52651563?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/ryxiang",
+        "html_url": "https://github.com/ryxiang",
+        "followers_url": "https://api.github.com/users/ryxiang/followers",
+        "following_url": "https://api.github.com/users/ryxiang/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ryxiang/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/ryxiang/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ryxiang/subscriptions",
+        "organizations_url": "https://api.github.com/users/ryxiang/orgs",
+        "repos_url": "https://api.github.com/users/ryxiang/repos",
+        "events_url": "https://api.github.com/users/ryxiang/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/ryxiang/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "24439f0fdf56896768637a3b42c55603edea5b38",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/24439f0fdf56896768637a3b42c55603edea5b38",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/24439f0fdf56896768637a3b42c55603edea5b38"
+        },
+        {
+          "sha": "26b6aa230c089b0bacae982a8364cd5968af1e2a",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/26b6aa230c089b0bacae982a8364cd5968af1e2a",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/26b6aa230c089b0bacae982a8364cd5968af1e2a"
+        }
+      ]
+    },
+    {
+      "sha": "e0612cde8021cee428f8141a15b1a272525a6ac5",
+      "node_id": "C_kwDOLAxyNtoAKGUwNjEyY2RlODAyMWNlZTQyOGY4MTQxYTE1YjFhMjcyNTI1YTZhYzU",
+      "commit": {
+        "author": {
+          "name": "ryxiang",
+          "email": "52651563+ryxiang@users.noreply.github.com",
+          "date": "2025-04-24T09:21:03Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-24T09:21:03Z"
+        },
+        "message": "Update ryxiang_Clash.ini",
+        "tree": {
+          "sha": "cf4d7ab3fd02c0970008ccefdfdc4f5ab075988b",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/cf4d7ab3fd02c0970008ccefdfdc4f5ab075988b"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/e0612cde8021cee428f8141a15b1a272525a6ac5",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoCgJ/CRC1aQ7uu5UhlAAAhA4QAJVD8qxLHtwSW2SBGykLPOvZ\n6fAnYKprkkNIxO4aXqpANlwPDGDIpw4SLNbw6ONr2tNO+R+ue36hjrc+Kjw+0x/a\nwfrgHQ5AumNuvTpQye5wLQU/auLRm0gO0afASXibFGvKMQ7Qi64TBGVXp+m4pfKh\n0/YCa3gbORsQk2eaaJJYryXzZFra3J6GSleRJYzRvc4KVXTgBP/JFPPQ0ZvfEbsv\nlrZaEPnP7uB6PqStFOBu/5awH2+LeLIXqC9Hb7OvXwxhFl7JcnM3Ex3ej/G93RlT\ny5EIfxX5wzbPcmDwEHXEqamXCNMgIVUSlJcb3U9Ch4guncAZi1Qgf8wgEx/kxque\nJXRiBEQJ6OAxwhhNsXmuAk+PSirBE9dFSDLhBwTLdV84Tldv/8zkItukcby3HMsS\nmb1R6qWiDAUl5Rbo08uLKXmEG9gq9c8fBCsb8gKDJvvWqUoIoR8EmXf/E6hvwj6n\nXGmCxH2fRCNvJfT5fdT4rzy+KFK8PPGyZjB7zQYrUFOz0DVpt1GOrwnEJFhXs3ui\nIvcRU0FTpvxQp5pmTb3NwaDeKPVCPg/i9E4VZA32MfExPMZ2dpLjDxWjYUJ7nmP3\nOfcJ4ggAmU1icZKKik4gaGHJwdXU+1WhjixbW5AUx4ZR6GoaMSd/MkApFKY1320s\nJtEfzOx9c2ZRuvXMVAnL\n=/ay9\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree cf4d7ab3fd02c0970008ccefdfdc4f5ab075988b\nparent 48324d78cdd941a0e833c7d2427ad76c3a1ad923\nauthor ryxiang <52651563+ryxiang@users.noreply.github.com> 1745486463 +0800\ncommitter GitHub <noreply@github.com> 1745486463 +0800\n\nUpdate ryxiang_Clash.ini",
+          "verified_at": "2025-04-24T09:26:05Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/e0612cde8021cee428f8141a15b1a272525a6ac5",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/e0612cde8021cee428f8141a15b1a272525a6ac5",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/e0612cde8021cee428f8141a15b1a272525a6ac5/comments",
+      "author": {
+        "login": "ryxiang",
+        "id": 52651563,
+        "node_id": "MDQ6VXNlcjUyNjUxNTYz",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52651563?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/ryxiang",
+        "html_url": "https://github.com/ryxiang",
+        "followers_url": "https://api.github.com/users/ryxiang/followers",
+        "following_url": "https://api.github.com/users/ryxiang/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ryxiang/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/ryxiang/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ryxiang/subscriptions",
+        "organizations_url": "https://api.github.com/users/ryxiang/orgs",
+        "repos_url": "https://api.github.com/users/ryxiang/repos",
+        "events_url": "https://api.github.com/users/ryxiang/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/ryxiang/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "48324d78cdd941a0e833c7d2427ad76c3a1ad923",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/48324d78cdd941a0e833c7d2427ad76c3a1ad923",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/48324d78cdd941a0e833c7d2427ad76c3a1ad923"
+        }
+      ]
+    },
+    {
+      "sha": "34383e8f338b40e8251f798a7d197b2d1b2948b9",
+      "node_id": "C_kwDOLAxyNtoAKDM0MzgzZThmMzM4YjQwZTgyNTFmNzk4YTdkMTk3YjJkMWIyOTQ4Yjk",
+      "commit": {
+        "author": {
+          "name": "ryxiang",
+          "email": "52651563+ryxiang@users.noreply.github.com",
+          "date": "2025-04-24T09:22:19Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-24T09:22:19Z"
+        },
+        "message": "Update ryxiang_Clash.ini",
+        "tree": {
+          "sha": "4bd6ffc1eb7360458747202f50243f178ba991d8",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/4bd6ffc1eb7360458747202f50243f178ba991d8"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/34383e8f338b40e8251f798a7d197b2d1b2948b9",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoCgLLCRC1aQ7uu5UhlAAAvs0QAGHfavlVFU5Q6EuJAmXEx+ij\nfoo8d16l8wEMoD89OWVHlfq1oyurRQp5MCl0IocjCd5yBLpqL8dzQv6izdvg0ILO\n8svsRgH76Y1YiXhdAi30akgRQtpgal9dOyr0OCJu8UK0EBJBRJcb2dg/zSgZ8pz1\nBg0pfO6n/TDT1VyEtXapGjZE904s1NKa7w5tAs1ivmnjw4/Nd0uSoEZAMPnIv1pW\nA2k1L9AK0uBzZH2c7c13DcofK7bL6Dob186LVe2Bm//sSTCV150H5qMePEwzyv0a\noxJ+KIyO3zwmLLsCIUF3cS8FnsAc2sU43r/3X6OunTEG1x65tB5Q7itfsaKdovse\nspc+l4ATC9a6V5nqWLkpdaJFoYep3sADV54pTKQ/TwP/hWknYhBQT18inF2iWI4c\n7xyfWz6JuE1YOsazjUCGGFU+gF4jF8eyfpl+7TGmSWAvQPDL+R3NYhVmNJls0q5X\n6l1bV0K6pm9q2lhReaj7lZ8wcCnnc0ECG+KjnzACLvXCIlIX9TJJYpQ2XWf/MHCa\nECux+sgJi3cH5QxsFEptUZ1khvxYsMBctZW1WNGI7Xd6JwohhBSHArWyNBx3vII0\ngaF75kJJ/anyKg45jAD2Lm0J/6ynUtaMxlvEqV7K1EDZqdwH3SFKxB6rVaTd4bSJ\nxJdolJOPbDDTCa+N9mOl\n=dKPr\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree 4bd6ffc1eb7360458747202f50243f178ba991d8\nparent e0612cde8021cee428f8141a15b1a272525a6ac5\nauthor ryxiang <52651563+ryxiang@users.noreply.github.com> 1745486539 +0800\ncommitter GitHub <noreply@github.com> 1745486539 +0800\n\nUpdate ryxiang_Clash.ini",
+          "verified_at": "2025-04-24T09:27:21Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/34383e8f338b40e8251f798a7d197b2d1b2948b9",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/34383e8f338b40e8251f798a7d197b2d1b2948b9",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/34383e8f338b40e8251f798a7d197b2d1b2948b9/comments",
+      "author": {
+        "login": "ryxiang",
+        "id": 52651563,
+        "node_id": "MDQ6VXNlcjUyNjUxNTYz",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52651563?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/ryxiang",
+        "html_url": "https://github.com/ryxiang",
+        "followers_url": "https://api.github.com/users/ryxiang/followers",
+        "following_url": "https://api.github.com/users/ryxiang/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ryxiang/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/ryxiang/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ryxiang/subscriptions",
+        "organizations_url": "https://api.github.com/users/ryxiang/orgs",
+        "repos_url": "https://api.github.com/users/ryxiang/repos",
+        "events_url": "https://api.github.com/users/ryxiang/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/ryxiang/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "e0612cde8021cee428f8141a15b1a272525a6ac5",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/e0612cde8021cee428f8141a15b1a272525a6ac5",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/e0612cde8021cee428f8141a15b1a272525a6ac5"
+        }
+      ]
+    },
+    {
+      "sha": "5c3d1501ea5f07bf498a50f9aa9074a2b406cba6",
+      "node_id": "C_kwDOLAxyNtoAKDVjM2QxNTAxZWE1ZjA3YmY0OThhNTBmOWFhOTA3NGEyYjQwNmNiYTY",
+      "commit": {
+        "author": {
+          "name": "ryxiang",
+          "email": "52651563+ryxiang@users.noreply.github.com",
+          "date": "2025-04-27T06:44:00Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-27T06:44:00Z"
+        },
+        "message": "Merge branch 'Aethersailor:main' into main",
+        "tree": {
+          "sha": "fb15d86e01ee272ff29e3b81d51d302bd9035615",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/fb15d86e01ee272ff29e3b81d51d302bd9035615"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/5c3d1501ea5f07bf498a50f9aa9074a2b406cba6",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoDdIwCRC1aQ7uu5UhlAAACaQQAGH8EJ7YpH3PFv6KsStcf0GK\neBQQ2IU1UssSPtaj7Q6TK8Y6nkRFj3noH94+gazFxbdGR0ZJ8AS1yMOjByJeor2w\nXzRKQeXg1HwLEFQG3Pu3LULhBtx7FyKIlqmH72W2pB+k9Lw35pbFUqHSkdJ8D9pP\nfO4itISPsPPE7pcJR467FwrCk0qWKgijunOAnnYCSrFlqVfuSWTOx/uvWvWWwKOT\nZfL1V1HlIKdpbvVw75OMRXYi94SkDa4TTl7dKreva6bXj1zpvrP4WXGzu1AQt236\nBF5F0yh/SmaDT3Gm0X1uUDRBE0OLfq91NH/nqC0MtpNKz+WL04FK0ptkCrD5ey6q\n682RwYJu7oBecqqLhwvmF5Y9rr0Y3PmX/SixtmaLBH8EXnUSk+nWUR5Si338wjy5\n4nvkizeYQEXTo3tFcSAcy9l+VvyN0Wkj1X/72RBQXA/F5Rj5RqUtCoTxyNDGMzpb\nXohYheO4foiJ96RtVNhRW4wLGAtv1N2FB+FiMMCAF14jfWeaGoSfyDYJew5385gb\ndJn1aG8OuYjoDa0/d8/RuOpIpLxBUZdda31AhNpmiMJyLY/g5P8HCxE32UdzifGF\ni0/KQFddvSCYClc5JJ1nBshRfm4IleFSnudCs7m7E8n/p9TJ52hMVhH4DuBizbLr\nkCyTRyYPGaa9cAzFIYc2\n=eNRh\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree fb15d86e01ee272ff29e3b81d51d302bd9035615\nparent 34383e8f338b40e8251f798a7d197b2d1b2948b9\nparent 47f5b2ceb1a5ad851dd6013ab4e95b2c976bb7bb\nauthor ryxiang <52651563+ryxiang@users.noreply.github.com> 1745736240 +0800\ncommitter GitHub <noreply@github.com> 1745736240 +0800\n\nMerge branch 'Aethersailor:main' into main\n",
+          "verified_at": "2025-04-27T06:49:02Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/5c3d1501ea5f07bf498a50f9aa9074a2b406cba6",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/5c3d1501ea5f07bf498a50f9aa9074a2b406cba6",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/5c3d1501ea5f07bf498a50f9aa9074a2b406cba6/comments",
+      "author": {
+        "login": "ryxiang",
+        "id": 52651563,
+        "node_id": "MDQ6VXNlcjUyNjUxNTYz",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52651563?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/ryxiang",
+        "html_url": "https://github.com/ryxiang",
+        "followers_url": "https://api.github.com/users/ryxiang/followers",
+        "following_url": "https://api.github.com/users/ryxiang/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ryxiang/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/ryxiang/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ryxiang/subscriptions",
+        "organizations_url": "https://api.github.com/users/ryxiang/orgs",
+        "repos_url": "https://api.github.com/users/ryxiang/repos",
+        "events_url": "https://api.github.com/users/ryxiang/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/ryxiang/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "34383e8f338b40e8251f798a7d197b2d1b2948b9",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/34383e8f338b40e8251f798a7d197b2d1b2948b9",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/34383e8f338b40e8251f798a7d197b2d1b2948b9"
+        },
+        {
+          "sha": "47f5b2ceb1a5ad851dd6013ab4e95b2c976bb7bb",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/47f5b2ceb1a5ad851dd6013ab4e95b2c976bb7bb",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/47f5b2ceb1a5ad851dd6013ab4e95b2c976bb7bb"
+        }
+      ]
+    },
+    {
+      "sha": "7c42ea6c99991138b5bb794cd80e248a9c80acf6",
+      "node_id": "C_kwDOLAxyNtoAKDdjNDJlYTZjOTk5OTExMzhiNWJiNzk0Y2Q4MGUyNDhhOWM4MGFjZjY",
+      "commit": {
+        "author": {
+          "name": "ryxiang",
+          "email": "52651563+ryxiang@users.noreply.github.com",
+          "date": "2025-04-28T02:03:25Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-28T02:03:25Z"
+        },
+        "message": "Merge branch 'Aethersailor:main' into main",
+        "tree": {
+          "sha": "8330a6ea187ed5954698a41442f4f7007bb3e5e3",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/8330a6ea187ed5954698a41442f4f7007bb3e5e3"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/7c42ea6c99991138b5bb794cd80e248a9c80acf6",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoDuHtCRC1aQ7uu5UhlAAApZUQAKQsYXS6lOCcCwqSxk8RuNc7\nj4cwcS3ye8nzeEZmi1p/0+wGL/S9kWSiq6RjaElJFTJ2FXJtOZHoar3OeZ/2rFUO\n+rfEUfop5tM4HBWj09eme6uTw3APCnmhfevfLlifVm9tlNf0Puf/DCogHgv8qa/s\n8JieI76JalheE3TPisOXlB+KNfauvTrASgWkVk1BzReJiajAMG5qIaGHR41qvrt1\nLwc9m0nHhcaKYmxaTTpci+aLEojgtCHZOT5t8x2hroP/PgVh2GQJvrXinoFjOT5B\npiLgjzGwl/fnsLUzaTANzzf4SPcqGyEivs95WC1pGEB+z8cbcHsQvc9f9CDG9IQV\noNOn+kW6Nqee5FN18Uj4s5E/VWo5VFPfoEF6tJRjfKKTWsZjRG+9ymnSXrmgTFua\nr6mWR8mpRy/hEAUtsbC76+8Jy5pSz/GEpLyrgcqSJfIUbUgxDi1XgTgV7bfeS8/Z\nr0UGDt3ZpjKQX/IUjH22YrVyn3Lozw5N+CZHQur3gp9R5OTJNTTdzE+uaRcFd2LQ\nNgDuDGcg/aa8Ffxl/sgQ9hOhcOhvUmJgZoiDguCrOg5awiX/8UkvXF1KPuTFrZQa\nKhVidtBDDvx3oFEcPP0jnOf9tgna1jnrKwBiYduOEtGjxwqNutj52SSyVGGH1Xpy\n00jMB+qid9IxncG3bE6t\n=xlDE\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree 8330a6ea187ed5954698a41442f4f7007bb3e5e3\nparent 5c3d1501ea5f07bf498a50f9aa9074a2b406cba6\nparent c5d04de2053e0fd6e6255aae973106381d3d54bf\nauthor ryxiang <52651563+ryxiang@users.noreply.github.com> 1745805805 +0800\ncommitter GitHub <noreply@github.com> 1745805805 +0800\n\nMerge branch 'Aethersailor:main' into main\n",
+          "verified_at": "2025-04-28T02:08:27Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/7c42ea6c99991138b5bb794cd80e248a9c80acf6",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/7c42ea6c99991138b5bb794cd80e248a9c80acf6",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/7c42ea6c99991138b5bb794cd80e248a9c80acf6/comments",
+      "author": {
+        "login": "ryxiang",
+        "id": 52651563,
+        "node_id": "MDQ6VXNlcjUyNjUxNTYz",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52651563?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/ryxiang",
+        "html_url": "https://github.com/ryxiang",
+        "followers_url": "https://api.github.com/users/ryxiang/followers",
+        "following_url": "https://api.github.com/users/ryxiang/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ryxiang/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/ryxiang/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ryxiang/subscriptions",
+        "organizations_url": "https://api.github.com/users/ryxiang/orgs",
+        "repos_url": "https://api.github.com/users/ryxiang/repos",
+        "events_url": "https://api.github.com/users/ryxiang/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/ryxiang/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "5c3d1501ea5f07bf498a50f9aa9074a2b406cba6",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/5c3d1501ea5f07bf498a50f9aa9074a2b406cba6",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/5c3d1501ea5f07bf498a50f9aa9074a2b406cba6"
+        },
+        {
+          "sha": "c5d04de2053e0fd6e6255aae973106381d3d54bf",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/c5d04de2053e0fd6e6255aae973106381d3d54bf",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/c5d04de2053e0fd6e6255aae973106381d3d54bf"
+        }
+      ]
+    },
+    {
+      "sha": "a1c361880c1c7fa208d60257f49f0af0ef4415c3",
+      "node_id": "C_kwDOLAxyNtoAKGExYzM2MTg4MGMxYzdmYTIwOGQ2MDI1N2Y0OWYwYWYwZWY0NDE1YzM",
+      "commit": {
+        "author": {
+          "name": "ryxiang",
+          "email": "52651563+ryxiang@users.noreply.github.com",
+          "date": "2025-04-28T02:24:08Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-28T02:24:08Z"
+        },
+        "message": "Update Custom_Direct.list",
+        "tree": {
+          "sha": "86101a9a7e0572ce9999946d115239db2247da38",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/86101a9a7e0572ce9999946d115239db2247da38"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/a1c361880c1c7fa208d60257f49f0af0ef4415c3",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoDubICRC1aQ7uu5UhlAAA5bAQADijCOS7DgYVrxT0byjkk61e\nqfjk/0But3w7lH0IXrrSlwp0jA8eTPcfvf/lLxWjfPzjZDnkRePzrUty7ir655zM\nRXCj+HgLxSpIRA6AAD90akIMJ9IER+Ax+7NogCj5MK1tpTVlIvh6Pbdu1S/JVs73\nfHFcNz+S/cjqUYJsjgLtdq5wXRwoMs/Qh0Nu4w6wdpZKZAz/en65aNEKbWvjFbxt\nqu67qrCqWklHP0LSUeWqU+PABBXqWjSspefX7dIAFKVzdYe6VpDDtl/LmwEuzqQa\nw50rfxEEu/hvLYyFbePzaRqW9hptRm0NimRdFReVQGVjDlBgytXZlOugMRu6Y2K1\nSfoov8I4RsLwUVs3PrxeWIdT6qs7oc0/hiu0GN3eB8yY3nYUZUvJ0V3eUjLiOTah\nLVu6S1v9hwYMUJQCIdUMw8ONk7Ufrq2ztFAMPx5HDAMkXGMX9yXYdjQWWblGqo3E\nlz7w4z2AuVfCj07pU20sbq/aBYLLZa8aSExOzsqx2csmvDPNaSv9RYchYcsp3KZK\nt3ugfbXhjyHwn1PQEalY6A34kEyEZpyhGRGyCbe+kMsMd89Rk9EqMOLm2LQ54yQK\nOWBPvMPycS3SZBFgccfrKzx0Ff6sGnlfvtzTMoAncylLOpcByeh1wun9irQi5wAD\nod1st24Om0cObWrbn9p5\n=QlVR\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree 86101a9a7e0572ce9999946d115239db2247da38\nparent 7c42ea6c99991138b5bb794cd80e248a9c80acf6\nauthor ryxiang <52651563+ryxiang@users.noreply.github.com> 1745807048 +0800\ncommitter GitHub <noreply@github.com> 1745807048 +0800\n\nUpdate Custom_Direct.list",
+          "verified_at": "2025-04-28T02:26:04Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/a1c361880c1c7fa208d60257f49f0af0ef4415c3",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/a1c361880c1c7fa208d60257f49f0af0ef4415c3",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/a1c361880c1c7fa208d60257f49f0af0ef4415c3/comments",
+      "author": {
+        "login": "ryxiang",
+        "id": 52651563,
+        "node_id": "MDQ6VXNlcjUyNjUxNTYz",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52651563?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/ryxiang",
+        "html_url": "https://github.com/ryxiang",
+        "followers_url": "https://api.github.com/users/ryxiang/followers",
+        "following_url": "https://api.github.com/users/ryxiang/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ryxiang/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/ryxiang/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ryxiang/subscriptions",
+        "organizations_url": "https://api.github.com/users/ryxiang/orgs",
+        "repos_url": "https://api.github.com/users/ryxiang/repos",
+        "events_url": "https://api.github.com/users/ryxiang/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/ryxiang/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "7c42ea6c99991138b5bb794cd80e248a9c80acf6",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/7c42ea6c99991138b5bb794cd80e248a9c80acf6",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/7c42ea6c99991138b5bb794cd80e248a9c80acf6"
+        }
+      ]
+    },
+    {
+      "sha": "d6ae95837fa2bb67a66d561530ce217bffd35dd8",
+      "node_id": "C_kwDOLAxyNtoAKGQ2YWU5NTgzN2ZhMmJiNjdhNjZkNTYxNTMwY2UyMTdiZmZkMzVkZDg",
+      "commit": {
+        "author": {
+          "name": "ryxiang",
+          "email": "52651563+ryxiang@users.noreply.github.com",
+          "date": "2025-04-28T02:36:34Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-28T02:36:34Z"
+        },
+        "message": "Delete cfg/ryxiang_Clash.ini",
+        "tree": {
+          "sha": "a1a3b00a6184abf6d0823cbf3a7de2d8cdd025bc",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/a1a3b00a6184abf6d0823cbf3a7de2d8cdd025bc"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/d6ae95837fa2bb67a66d561530ce217bffd35dd8",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoDumyCRC1aQ7uu5UhlAAAtekQAIQ4gWY+MnlHVxIwl/vYLof0\nIyG49ztDk11c+aTZN8EXCmM2mZ/ktWzcr2eRSF2K4Xnud+XNHb3+SVGBDtSQlPAM\n1HXB0VahVJly9eZQ2EdSAdoKPmhSg7/zc76mjm5xORgdvAt1dncttitdEefipz9b\nZBj3+VnrV35n+kpCRfiuJi2u77cmJMtU2SnQDTMFmaLRzHP9Y3m+7G4lmBBQeJ5s\nj3NeVv6dH64K9yx6NWtXQ8u8b6Q0UHQbl6p0r5QKMFGQmaECVfhcdrk9Ggg57MPK\nqhKEcbYLM++u/SGGjKtZMuJ3gMCWPrEzus/gfLNt+basOoNoIPjUuFx6OQJZon3d\nf+5xVsYW4iYoFVKpP+TYPQFC29MpMi55eiJlQQE8xyP/lk53Ez7Y6Dn+glc3E0Iu\nShlsCHuojDbzWmMKCXBgl6EqESvq5ZyZdKKN4yc+EcW1aoRgvVSKnq7xkm98xLEM\nOS/FejvRXa7fQftTVg6y9TODD9fgGSxikMs+qAsMY67Te8ETfNJ932P9WaahHBD7\nOMQ/F6SKCvBe9z/8sFSCC5tj0uQcWfgwGeYuiNVo06vQ6B3lXxnv837GLBx+BGQj\nBTp5/rShOFkNY5YcVywOCu1HKOTZbzsXj2Jlpx8pK36ff3cPBlNxrKpcDTltAQR4\ncEVHtoKOZFNdETNkGfPD\n=SGjM\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree a1a3b00a6184abf6d0823cbf3a7de2d8cdd025bc\nparent a1c361880c1c7fa208d60257f49f0af0ef4415c3\nauthor ryxiang <52651563+ryxiang@users.noreply.github.com> 1745807794 +0800\ncommitter GitHub <noreply@github.com> 1745807794 +0800\n\nDelete cfg/ryxiang_Clash.ini",
+          "verified_at": "2025-04-28T02:36:36Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/d6ae95837fa2bb67a66d561530ce217bffd35dd8",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/d6ae95837fa2bb67a66d561530ce217bffd35dd8",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/d6ae95837fa2bb67a66d561530ce217bffd35dd8/comments",
+      "author": {
+        "login": "ryxiang",
+        "id": 52651563,
+        "node_id": "MDQ6VXNlcjUyNjUxNTYz",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52651563?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/ryxiang",
+        "html_url": "https://github.com/ryxiang",
+        "followers_url": "https://api.github.com/users/ryxiang/followers",
+        "following_url": "https://api.github.com/users/ryxiang/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ryxiang/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/ryxiang/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ryxiang/subscriptions",
+        "organizations_url": "https://api.github.com/users/ryxiang/orgs",
+        "repos_url": "https://api.github.com/users/ryxiang/repos",
+        "events_url": "https://api.github.com/users/ryxiang/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/ryxiang/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "a1c361880c1c7fa208d60257f49f0af0ef4415c3",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/a1c361880c1c7fa208d60257f49f0af0ef4415c3",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/a1c361880c1c7fa208d60257f49f0af0ef4415c3"
+        }
+      ]
+    },
+    {
+      "sha": "b00525a188820590739356acad0178376f84ab05",
+      "node_id": "C_kwDOLAxyNtoAKGIwMDUyNWExODg4MjA1OTA3MzkzNTZhY2FkMDE3ODM3NmY4NGFiMDU",
+      "commit": {
+        "author": {
+          "name": "ryxiang",
+          "email": "52651563+ryxiang@users.noreply.github.com",
+          "date": "2025-04-28T03:31:07Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-04-28T03:31:07Z"
+        },
+        "message": "Update Custom_Direct.list",
+        "tree": {
+          "sha": "7411491d5bb628f41b8b8e9ef6908ac6c3819b84",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/7411491d5bb628f41b8b8e9ef6908ac6c3819b84"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/b00525a188820590739356acad0178376f84ab05",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoDvZ7CRC1aQ7uu5UhlAAA5qUQAF9Yq2WlC+XKFMgDyudFRAaR\ni0T4eNZBEslnefXZHCfBTG+EUEAGQg66fOQb757Y/AD3JfONJWBViuIAyoR9HMYd\nw1mJtha5lyFLJBZtwA0R8nz6ZhHgyN1C+1xpSlQoRwXoxydQFg20K8TJlBOELYaq\nlDcr+LJqGY/rSPo8FSn6+gMK2bh0M4ZA4qEb4X52kbW37HufUtkg9H5MlRMgKrWT\nsemdl4MLkfg/mTHqaHTgeZlsTj/crwcxq/ViRwKWPmfJ5zNqmyXoLpMCds/za/3k\n30f2gGS8byhVlFJB6L9d0uhPZJ7zHg6vQunB3IlbdP0Tz8SEnrCx+6GumU7ZjK2i\nlB2dXRgjMHyb6NkyN4Nri7Dom1DZQvDB5RbgQBBBDx9cQq/jIWPjoFyBw66GV58E\nIuT7hEfObrPk5QulXRlIPrbwujBrMnvf/hWYiYbH7Lx/0edqFayOaB9N9Ld560Wx\nvCiHzYd0VryluDYs/f11qSV0G8XqZ6v1o26Im83MkDOs5VI3lEsedgnGPru/FY4a\nZPcDIG4sk0VlAizPeCFgVdk2Rr1HFtyNFs4WqzaZKk7R1WhhsSfnyLQfwu3PEGoB\nsNrnspggB524nHMuGPGKDSOtTygeVFmcdMx0TQInxJGvr3LvVYxU/Hc+2VSOilKH\nrso/2qwgbMsQ5xS+CB0l\n=ii70\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree 7411491d5bb628f41b8b8e9ef6908ac6c3819b84\nparent d6ae95837fa2bb67a66d561530ce217bffd35dd8\nauthor ryxiang <52651563+ryxiang@users.noreply.github.com> 1745811067 +0800\ncommitter GitHub <noreply@github.com> 1745811067 +0800\n\nUpdate Custom_Direct.list",
+          "verified_at": "2025-04-28T03:31:25Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/b00525a188820590739356acad0178376f84ab05",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/b00525a188820590739356acad0178376f84ab05",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/b00525a188820590739356acad0178376f84ab05/comments",
+      "author": {
+        "login": "ryxiang",
+        "id": 52651563,
+        "node_id": "MDQ6VXNlcjUyNjUxNTYz",
+        "avatar_url": "https://avatars.githubusercontent.com/u/52651563?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/ryxiang",
+        "html_url": "https://github.com/ryxiang",
+        "followers_url": "https://api.github.com/users/ryxiang/followers",
+        "following_url": "https://api.github.com/users/ryxiang/following{/other_user}",
+        "gists_url": "https://api.github.com/users/ryxiang/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/ryxiang/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/ryxiang/subscriptions",
+        "organizations_url": "https://api.github.com/users/ryxiang/orgs",
+        "repos_url": "https://api.github.com/users/ryxiang/repos",
+        "events_url": "https://api.github.com/users/ryxiang/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/ryxiang/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "d6ae95837fa2bb67a66d561530ce217bffd35dd8",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/d6ae95837fa2bb67a66d561530ce217bffd35dd8",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/d6ae95837fa2bb67a66d561530ce217bffd35dd8"
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "sha": "1bdea1fb8a9fb62b32de62b1e14fff218296a34e",
+      "filename": "rule/Custom_Direct.list",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "changes": 2,
+      "blob_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/b00525a188820590739356acad0178376f84ab05/rule%2FCustom_Direct.list",
+      "raw_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/raw/b00525a188820590739356acad0178376f84ab05/rule%2FCustom_Direct.list",
+      "contents_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/contents/rule%2FCustom_Direct.list?ref=b00525a188820590739356acad0178376f84ab05",
+      "patch": "@@ -103,6 +103,8 @@ IP-CIDR,108.174.48.100/32,no-resolve\n \n # =======================================\n # 以下是应当直连的冷门国内域名规则\n+# 未泱阅读\n+DOMAIN-SUFFIX,winyoungreading.com\n # =======================================\n # 以下是准备向 GeoSite 上游仓库提交 PR 的国内冷门域名，收录后会删除对应内容\n # ---------------------------------------"
+    }
+  ]
+}

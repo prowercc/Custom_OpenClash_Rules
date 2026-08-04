@@ -1,0 +1,87 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4AfRD9",
+    "number": 208,
+    "title": "使用自定义规则仍访问不了网站",
+    "body": "pt玩家, 专门有个nas刷pt用, 但是使用wiki里的规则配置openclash后\r\n访问不了\r\n![QQ20250413-134013](https://github.com/user-attachments/assets/7c6ffb69-aa32-4e7f-ade4-28a3eb2943b2)\r\n不管是第二dns服务器还是Fake-IP-Filter都单独设置尝试过, 还是无法正常访问\r\n![QQ20250413-134127](https://github.com/user-attachments/assets/13ef3ff1-db9b-4324-903d-32fae720d404)\r\n启用自定义规则分流仍没有效果\r\n![微信图片_2025-04-13_134330_086](https://github.com/user-attachments/assets/73dff5dc-1e95-4da0-bb55-f0ff9c0d4651)\r\n实在没办法问一下有没有大佬解答一下",
+    "bodyHTML": "<p dir=\"auto\">pt玩家, 专门有个nas刷pt用, 但是使用wiki里的规则配置openclash后<br>\n访问不了<br>\n<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://private-user-images.githubusercontent.com/81468266/433105713-7c6ffb69-aa32-4e7f-ade4-28a3eb2943b2.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMjgsIm5iZiI6MTc4NTg0NzgyOCwicGF0aCI6Ii84MTQ2ODI2Ni80MzMxMDU3MTMtN2M2ZmZiNjktYWEzMi00ZTdmLWFkZTQtMjhhM2ViMjk0M2IyLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAyOFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWIyYjQzZmZlZmE2OWU1YWZlMDQxZWQ1YmMzMmJkZDY3Y2ViMmI0MmQ5ZDM1ZTFhMDQ2ZDc3NDQ0NjRjYTFlMzkmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.xLE7KBULzVY1xikZv649jWOJ-ggZqnTVeyUrQY3DM4Q\"><img src=\"https://private-user-images.githubusercontent.com/81468266/433105713-7c6ffb69-aa32-4e7f-ade4-28a3eb2943b2.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMjgsIm5iZiI6MTc4NTg0NzgyOCwicGF0aCI6Ii84MTQ2ODI2Ni80MzMxMDU3MTMtN2M2ZmZiNjktYWEzMi00ZTdmLWFkZTQtMjhhM2ViMjk0M2IyLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAyOFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWIyYjQzZmZlZmE2OWU1YWZlMDQxZWQ1YmMzMmJkZDY3Y2ViMmI0MmQ5ZDM1ZTFhMDQ2ZDc3NDQ0NjRjYTFlMzkmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.xLE7KBULzVY1xikZv649jWOJ-ggZqnTVeyUrQY3DM4Q\" alt=\"QQ20250413-134013\" style=\"max-width: 100%;\"></a><br>\n不管是第二dns服务器还是Fake-IP-Filter都单独设置尝试过, 还是无法正常访问<br>\n<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://private-user-images.githubusercontent.com/81468266/433105757-13ef3ff1-db9b-4324-903d-32fae720d404.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMjgsIm5iZiI6MTc4NTg0NzgyOCwicGF0aCI6Ii84MTQ2ODI2Ni80MzMxMDU3NTctMTNlZjNmZjEtZGI5Yi00MzI0LTkwM2QtMzJmYWU3MjBkNDA0LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAyOFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTRmYzBlNzI5NDYzYzA1Y2YzMDE5ZjRlYjQzYzU1N2FmZmE0Y2Y0YTUzZjcxNTVjOWJkM2ZmYzY1M2U4OTkxMzUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.-CWywHKHyWulFXUMH_SIwqalFthC101RT0zL4gvIjJo\"><img src=\"https://private-user-images.githubusercontent.com/81468266/433105757-13ef3ff1-db9b-4324-903d-32fae720d404.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMjgsIm5iZiI6MTc4NTg0NzgyOCwicGF0aCI6Ii84MTQ2ODI2Ni80MzMxMDU3NTctMTNlZjNmZjEtZGI5Yi00MzI0LTkwM2QtMzJmYWU3MjBkNDA0LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAyOFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTRmYzBlNzI5NDYzYzA1Y2YzMDE5ZjRlYjQzYzU1N2FmZmE0Y2Y0YTUzZjcxNTVjOWJkM2ZmYzY1M2U4OTkxMzUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.-CWywHKHyWulFXUMH_SIwqalFthC101RT0zL4gvIjJo\" alt=\"QQ20250413-134127\" style=\"max-width: 100%;\"></a><br>\n启用自定义规则分流仍没有效果<br>\n<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://private-user-images.githubusercontent.com/81468266/433106062-73dff5dc-1e95-4da0-bb55-f0ff9c0d4651.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMjgsIm5iZiI6MTc4NTg0NzgyOCwicGF0aCI6Ii84MTQ2ODI2Ni80MzMxMDYwNjItNzNkZmY1ZGMtMWU5NS00ZGEwLWJiNTUtZjBmZjljMGQ0NjUxLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAyOFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTgzNjRkNTU4YWYxMDJlOWE2MTYyYzJiYmM4YjNmNjlhM2QzMTE3ZDhjZDc1NGFlOGIwNzYxNDE1NzRjYjQyNjImWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.T_X8ACoFmn3_tSJeSGDYmkNx8VsbuPqkd7krrRaFIN0\"><img src=\"https://private-user-images.githubusercontent.com/81468266/433106062-73dff5dc-1e95-4da0-bb55-f0ff9c0d4651.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMjgsIm5iZiI6MTc4NTg0NzgyOCwicGF0aCI6Ii84MTQ2ODI2Ni80MzMxMDYwNjItNzNkZmY1ZGMtMWU5NS00ZGEwLWJiNTUtZjBmZjljMGQ0NjUxLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAyOFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTgzNjRkNTU4YWYxMDJlOWE2MTYyYzJiYmM4YjNmNjlhM2QzMTE3ZDhjZDc1NGFlOGIwNzYxNDE1NzRjYjQyNjImWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.T_X8ACoFmn3_tSJeSGDYmkNx8VsbuPqkd7krrRaFIN0\" alt=\"微信图片_2025-04-13_134330_086\" style=\"max-width: 100%;\"></a><br>\n实在没办法问一下有没有大佬解答一下</p>",
+    "createdAt": "2025-04-13T05:44:20Z",
+    "updatedAt": "2025-04-18T14:45:19Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/208",
+    "author": {
+      "login": "H357753"
+    },
+    "category": {
+      "name": "Q&A",
+      "slug": "q-a"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4Aw5KZ",
+      "body": "没看明白你要实现什么效果",
+      "bodyHTML": "<p dir=\"auto\">没看明白你要实现什么效果</p>",
+      "createdAt": "2025-04-13T05:57:06Z",
+      "updatedAt": "2025-04-13T05:57:07Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Aethersailor"
+      },
+      "replies": [
+        {
+          "id": "DC_kwDOLAxyNs4Aw5L4",
+          "body": "就是开了openclash，hdfans.org这个网站就根本进不去了，关了可以正常访问",
+          "bodyHTML": "<p dir=\"auto\">就是开了openclash，hdfans.org这个网站就根本进不去了，关了可以正常访问</p>",
+          "createdAt": "2025-04-13T06:27:49Z",
+          "updatedAt": "2025-04-13T06:27:50Z",
+          "author": {
+            "login": "H357753"
+          }
+        },
+        {
+          "id": "DC_kwDOLAxyNs4Aw5td",
+          "body": "> 就是开了openclash，hdfans.org这个网站就根本进不去了，关了可以正常访问\n\n这个网站正常是命中漏网之鱼，走你指定的节点的，能不能访问取决于你的节点",
+          "bodyHTML": "<blockquote>\n<p dir=\"auto\">就是开了openclash，hdfans.org这个网站就根本进不去了，关了可以正常访问</p>\n</blockquote>\n<p dir=\"auto\">这个网站正常是命中漏网之鱼，走你指定的节点的，能不能访问取决于你的节点</p>",
+          "createdAt": "2025-04-13T12:34:59Z",
+          "updatedAt": "2025-04-13T12:35:00Z",
+          "author": {
+            "login": "Aethersailor"
+          }
+        },
+        {
+          "id": "DC_kwDOLAxyNs4Aw5yC",
+          "body": "我漏网之鱼开direct也进不去为什么啊大佬QWQ",
+          "bodyHTML": "<p dir=\"auto\">我漏网之鱼开direct也进不去为什么啊大佬QWQ</p>",
+          "createdAt": "2025-04-13T13:38:17Z",
+          "updatedAt": "2025-04-13T13:38:18Z",
+          "author": {
+            "login": "H357753"
+          }
+        },
+        {
+          "id": "DC_kwDOLAxyNs4Aw549",
+          "body": "> 我漏网之鱼开direct也进不去为什么啊大佬QWQ\r\n\r\n不知道，我试了下我这边不管直连还是代理都可以正常访问这个网站",
+          "bodyHTML": "<blockquote>\n<p dir=\"auto\">我漏网之鱼开direct也进不去为什么啊大佬QWQ</p>\n</blockquote>\n<p dir=\"auto\">不知道，我试了下我这边不管直连还是代理都可以正常访问这个网站</p>",
+          "createdAt": "2025-04-13T14:40:45Z",
+          "updatedAt": "2025-04-13T14:40:46Z",
+          "author": {
+            "login": "Aethersailor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "DC_kwDOLAxyNs4AxIS9",
+      "body": "![1](https://github.com/user-attachments/assets/3b78cda2-3323-4189-8b38-be404e8b8228)\r\n发现运行一段时间, dns就会解析出现错误QWQ",
+      "bodyHTML": "<p dir=\"auto\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://private-user-images.githubusercontent.com/81468266/435222051-3b78cda2-3323-4189-8b38-be404e8b8228.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMzYsIm5iZiI6MTc4NTg0NzgzNiwicGF0aCI6Ii84MTQ2ODI2Ni80MzUyMjIwNTEtM2I3OGNkYTItMzMyMy00MTg5LThiMzgtYmU0MDRlOGI4MjI4LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAzNlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTAzNzE3NmMyNmNlNTc5MmJiZjhlOGIxNzlmMTllMjEyNjdhNDIwNDQ0NjFjNTc1YmM0NGQwYWNmZjZiMjVhYmEmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.IrwlK8sm360rIkvPSMnbgROp7dhOHeUt5X_7ChdeMck\"><img src=\"https://private-user-images.githubusercontent.com/81468266/435222051-3b78cda2-3323-4189-8b38-be404e8b8228.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMzYsIm5iZiI6MTc4NTg0NzgzNiwicGF0aCI6Ii84MTQ2ODI2Ni80MzUyMjIwNTEtM2I3OGNkYTItMzMyMy00MTg5LThiMzgtYmU0MDRlOGI4MjI4LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAzNlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTAzNzE3NmMyNmNlNTc5MmJiZjhlOGIxNzlmMTllMjEyNjdhNDIwNDQ0NjFjNTc1YmM0NGQwYWNmZjZiMjVhYmEmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.IrwlK8sm360rIkvPSMnbgROp7dhOHeUt5X_7ChdeMck\" alt=\"1\" style=\"max-width: 100%;\"></a><br>\n发现运行一段时间, dns就会解析出现错误QWQ</p>",
+      "createdAt": "2025-04-18T14:45:18Z",
+      "updatedAt": "2025-04-18T14:45:19Z",
+      "isAnswer": false,
+      "author": {
+        "login": "H357753"
+      },
+      "replies": []
+    }
+  ]
+}

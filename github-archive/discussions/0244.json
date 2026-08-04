@@ -1,0 +1,65 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4AgBoa",
+    "number": 244,
+    "title": "微软EDGE浏览器扩展商店服务网页无法打开。",
+    "body": "微软EDGE浏览器扩展商店服务网页无法打开。\r\n链接: https://microsoftedge.microsoft.com/addons?hl=zh-CN\r\nDNS1: 202.99.160.68\r\nDNS2: 202.99.166.4\r\n分流: 全球直连 （其他节点的分流都可以打开）\r\n疑点：全球直连分流问题？\r\n\r\n![image](https://github.com/user-attachments/assets/fd29fbab-d8a8-48eb-b466-3a8e27e7fd9b)\r\n![image](https://github.com/user-attachments/assets/1cfb7c3d-afa5-4696-91a8-c909778f7d02)\r\n![image](https://github.com/user-attachments/assets/1d0bcd2e-5541-47b9-99aa-25f138c957c2)\r\n",
+    "bodyHTML": "<p dir=\"auto\">微软EDGE浏览器扩展商店服务网页无法打开。<br>\n链接: <a href=\"https://microsoftedge.microsoft.com/addons?hl=zh-CN\" rel=\"nofollow\">https://microsoftedge.microsoft.com/addons?hl=zh-CN</a><br>\nDNS1: 202.99.160.68<br>\nDNS2: 202.99.166.4<br>\n分流: 全球直连 （其他节点的分流都可以打开）<br>\n疑点：全球直连分流问题？</p>\n<p dir=\"auto\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://private-user-images.githubusercontent.com/25455624/449446770-fd29fbab-d8a8-48eb-b466-3a8e27e7fd9b.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMjgsIm5iZiI6MTc4NTg0NzgyOCwicGF0aCI6Ii8yNTQ1NTYyNC80NDk0NDY3NzAtZmQyOWZiYWItZDhhOC00OGViLWI0NjYtM2E4ZTI3ZTdmZDliLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAyOFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTQxZGUyZjk0YmRhMTdlNjIzZWJiNDEzYzBkYjY3ODdiNDc1YzA4NzIxYzRhMDA4NzFiYjY2YmYyYWFmODg1ZjcmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.9BMtURSJiw4DJbeZ1axpzTf5RS83k_6Ekbn1WCTFs44\"><img src=\"https://private-user-images.githubusercontent.com/25455624/449446770-fd29fbab-d8a8-48eb-b466-3a8e27e7fd9b.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMjgsIm5iZiI6MTc4NTg0NzgyOCwicGF0aCI6Ii8yNTQ1NTYyNC80NDk0NDY3NzAtZmQyOWZiYWItZDhhOC00OGViLWI0NjYtM2E4ZTI3ZTdmZDliLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAyOFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTQxZGUyZjk0YmRhMTdlNjIzZWJiNDEzYzBkYjY3ODdiNDc1YzA4NzIxYzRhMDA4NzFiYjY2YmYyYWFmODg1ZjcmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.9BMtURSJiw4DJbeZ1axpzTf5RS83k_6Ekbn1WCTFs44\" alt=\"image\" style=\"max-width: 100%;\"></a><br>\n<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://private-user-images.githubusercontent.com/25455624/449446787-1cfb7c3d-afa5-4696-91a8-c909778f7d02.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMjgsIm5iZiI6MTc4NTg0NzgyOCwicGF0aCI6Ii8yNTQ1NTYyNC80NDk0NDY3ODctMWNmYjdjM2QtYWZhNS00Njk2LTkxYTgtYzkwOTc3OGY3ZDAyLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAyOFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTNiOWUxMDBmNWQ2YjcwM2NhNDA3YjYxMmZjM2VjOTlmMjc1YzM5MDBkOWFkODQ4MjhhNzM5MjhjNTRmMjQyZGMmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.vI-kPAtvIRl5Y7Z7mIG22bV97r4-z2bu6b_E-6XkpA4\"><img src=\"https://private-user-images.githubusercontent.com/25455624/449446787-1cfb7c3d-afa5-4696-91a8-c909778f7d02.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMjgsIm5iZiI6MTc4NTg0NzgyOCwicGF0aCI6Ii8yNTQ1NTYyNC80NDk0NDY3ODctMWNmYjdjM2QtYWZhNS00Njk2LTkxYTgtYzkwOTc3OGY3ZDAyLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAyOFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTNiOWUxMDBmNWQ2YjcwM2NhNDA3YjYxMmZjM2VjOTlmMjc1YzM5MDBkOWFkODQ4MjhhNzM5MjhjNTRmMjQyZGMmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.vI-kPAtvIRl5Y7Z7mIG22bV97r4-z2bu6b_E-6XkpA4\" alt=\"image\" style=\"max-width: 100%;\"></a><br>\n<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://private-user-images.githubusercontent.com/25455624/449446796-1d0bcd2e-5541-47b9-99aa-25f138c957c2.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMjgsIm5iZiI6MTc4NTg0NzgyOCwicGF0aCI6Ii8yNTQ1NTYyNC80NDk0NDY3OTYtMWQwYmNkMmUtNTU0MS00N2I5LTk5YWEtMjVmMTM4Yzk1N2MyLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAyOFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTQ0NTUwMDU4NWE4OTE3ODRmMDI2NTUzNWM2MjJhMTIwNjRmZjYzYzQ4MjI3NmYxMTY3ODQ5OTk0NTgyNWRjYzUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.XnDxEAqHa7Y1WdG4HSUeqXJ3o22M9RFKuwFvWq0FyBA\"><img src=\"https://private-user-images.githubusercontent.com/25455624/449446796-1d0bcd2e-5541-47b9-99aa-25f138c957c2.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMjgsIm5iZiI6MTc4NTg0NzgyOCwicGF0aCI6Ii8yNTQ1NTYyNC80NDk0NDY3OTYtMWQwYmNkMmUtNTU0MS00N2I5LTk5YWEtMjVmMTM4Yzk1N2MyLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAyOFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTQ0NTUwMDU4NWE4OTE3ODRmMDI2NTUzNWM2MjJhMTIwNjRmZjYzYzQ4MjI3NmYxMTY3ODQ5OTk0NTgyNWRjYzUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.XnDxEAqHa7Y1WdG4HSUeqXJ3o22M9RFKuwFvWq0FyBA\" alt=\"image\" style=\"max-width: 100%;\"></a></p>",
+    "createdAt": "2025-05-31T02:29:20Z",
+    "updatedAt": "2025-05-31T10:45:44Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/244",
+    "author": {
+      "login": "KEVINJ1E"
+    },
+    "category": {
+      "name": "Q&A",
+      "slug": "q-a"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4Ay1_q",
+      "body": "直连打不开，走节点能打开，显然是你当地网络的问题\r\n我这里测试秒开无任何问题",
+      "bodyHTML": "<p dir=\"auto\">直连打不开，走节点能打开，显然是你当地网络的问题<br>\n我这里测试秒开无任何问题</p>",
+      "createdAt": "2025-05-31T09:48:16Z",
+      "updatedAt": "2025-05-31T09:48:17Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Aethersailor"
+      },
+      "replies": [
+        {
+          "id": "DC_kwDOLAxyNs4Ay1_1",
+          "body": "但是关闭openclash后，是可以访问的这个网页的。就很怪！",
+          "bodyHTML": "<p dir=\"auto\">但是关闭openclash后，是可以访问的这个网页的。就很怪！</p>",
+          "createdAt": "2025-05-31T09:50:41Z",
+          "updatedAt": "2025-05-31T09:50:42Z",
+          "author": {
+            "login": "KEVINJ1E"
+          }
+        },
+        {
+          "id": "DC_kwDOLAxyNs4Ay1_6",
+          "body": "会不会是geosite或者geoip的问题？\r\n\r\n\r\n",
+          "bodyHTML": "<p dir=\"auto\">会不会是geosite或者geoip的问题？</p>",
+          "createdAt": "2025-05-31T09:52:05Z",
+          "updatedAt": "2025-05-31T09:52:05Z",
+          "author": {
+            "login": "KEVINJ1E"
+          }
+        },
+        {
+          "id": "DC_kwDOLAxyNs4Ay2Cl",
+          "body": "这个网站所有的访问连接都会命中微软服务策略组，分流没有问题，你应该去内核或者插件那边进行反馈",
+          "bodyHTML": "<p dir=\"auto\">这个网站所有的访问连接都会命中微软服务策略组，分流没有问题，你应该去内核或者插件那边进行反馈</p>",
+          "createdAt": "2025-05-31T10:45:43Z",
+          "updatedAt": "2025-05-31T12:39:27Z",
+          "author": {
+            "login": "Aethersailor"
+          }
+        }
+      ]
+    }
+  ]
+}

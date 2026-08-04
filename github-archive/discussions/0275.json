@@ -1,0 +1,92 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4Ag-9C",
+    "number": 275,
+    "title": "如何指定域名使用特定的节点组",
+    "body": "如何指定域名使用特定的节点组",
+    "bodyHTML": "<p dir=\"auto\">如何指定域名使用特定的节点组</p>",
+    "createdAt": "2025-07-28T12:59:10Z",
+    "updatedAt": "2025-08-22T02:15:34Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/275",
+    "author": {
+      "login": "xiaowuliao"
+    },
+    "category": {
+      "name": "Q&A",
+      "slug": "q-a"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4A1ENd",
+      "body": "自定义规则\r\n```\r\n- DOMAIN-SUFFIX,example.com,节点组名称 \r\n```\r\n\r\n例如\r\n```\r\n- DOMAIN-SUFFIX,google.com,🇭🇰 香港节点\r\n```",
+      "bodyHTML": "<p dir=\"auto\">自定义规则</p>\n<div class=\"snippet-clipboard-content notranslate position-relative overflow-auto\" data-snippet-clipboard-copy-content=\"- DOMAIN-SUFFIX,example.com,节点组名称 \"><pre class=\"notranslate\"><code class=\"notranslate\">- DOMAIN-SUFFIX,example.com,节点组名称 \n</code></pre></div>\n<p dir=\"auto\">例如</p>\n<div class=\"snippet-clipboard-content notranslate position-relative overflow-auto\" data-snippet-clipboard-copy-content=\"- DOMAIN-SUFFIX,google.com,🇭🇰 香港节点\"><pre class=\"notranslate\"><code class=\"notranslate\">- DOMAIN-SUFFIX,google.com,🇭🇰 香港节点\n</code></pre></div>",
+      "createdAt": "2025-07-28T13:54:29Z",
+      "updatedAt": "2025-07-28T13:54:29Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Aethersailor"
+      },
+      "replies": []
+    },
+    {
+      "id": "DC_kwDOLAxyNs4A1HZl",
+      "body": "感谢大佬，多问一下\r\nGEO数据库订阅可以设置成同一个时间更新吗？",
+      "bodyHTML": "<p dir=\"auto\">感谢大佬，多问一下<br>\nGEO数据库订阅可以设置成同一个时间更新吗？</p>",
+      "createdAt": "2025-07-29T15:20:39Z",
+      "updatedAt": "2025-07-29T15:20:39Z",
+      "isAnswer": false,
+      "author": {
+        "login": "xiaowuliao"
+      },
+      "replies": [
+        {
+          "id": "DC_kwDOLAxyNs4A1Hf2",
+          "body": "> 感谢大佬，多问一下 GEO数据库订阅可以设置成同一个时间更新吗？\r\n\r\n理论上可以，但我实际使用的过程中发现如果设置成同一个时间，有一定概率会出现前一个数据库更新成功导致openclash重启导致后续的数据库更新不成功的情况。\r\n这个不影响日常使用，只是会导致数据库可能会晚一两天更新，如果你不介意这个，可以设置同一个时间",
+          "bodyHTML": "<blockquote>\n<p dir=\"auto\">感谢大佬，多问一下 GEO数据库订阅可以设置成同一个时间更新吗？</p>\n</blockquote>\n<p dir=\"auto\">理论上可以，但我实际使用的过程中发现如果设置成同一个时间，有一定概率会出现前一个数据库更新成功导致openclash重启导致后续的数据库更新不成功的情况。<br>\n这个不影响日常使用，只是会导致数据库可能会晚一两天更新，如果你不介意这个，可以设置同一个时间</p>",
+          "createdAt": "2025-07-29T15:59:02Z",
+          "updatedAt": "2025-07-29T15:59:03Z",
+          "author": {
+            "login": "Aethersailor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "DC_kwDOLAxyNs4A1Lfd",
+      "body": "晚一两天更新会导致什么问题？🤔",
+      "bodyHTML": "<p dir=\"auto\">晚一两天更新会导致什么问题？🤔</p>",
+      "createdAt": "2025-07-31T02:25:13Z",
+      "updatedAt": "2025-07-31T02:25:16Z",
+      "isAnswer": false,
+      "author": {
+        "login": "xiaowuliao"
+      },
+      "replies": [
+        {
+          "id": "DC_kwDOLAxyNs4A1Lt9",
+          "body": "> 晚一两天更新会导致什么问题？🤔\r\n\r\n没有啥问题",
+          "bodyHTML": "<blockquote>\n<p dir=\"auto\">晚一两天更新会导致什么问题？🤔</p>\n</blockquote>\n<p dir=\"auto\">没有啥问题</p>",
+          "createdAt": "2025-07-31T04:04:27Z",
+          "updatedAt": "2025-07-31T04:04:28Z",
+          "author": {
+            "login": "Aethersailor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "DC_kwDOLAxyNs4A1Sqf",
+      "body": "打扰了大佬，关于加速器无法正常使用该怎么办？🥲",
+      "bodyHTML": "<p dir=\"auto\">打扰了大佬，关于加速器无法正常使用该怎么办？🥲</p>",
+      "createdAt": "2025-08-02T13:42:28Z",
+      "updatedAt": "2025-08-02T13:42:28Z",
+      "isAnswer": false,
+      "author": {
+        "login": "xiaowuliao"
+      },
+      "replies": []
+    }
+  ]
+}

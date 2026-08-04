@@ -1,0 +1,21 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4AgxQ2",
+    "number": 263,
+    "title": "二级路由咋设置dns？",
+    "body": "我这既不是主路由 也不说旁路由。是接在主路由下边的二级路由openwrt，主路由是192.168.1.1  二级路由是192.168.5.1，自动获取的dns 是上有网关192.168.1.1.\r\n![dns](https://github.com/user-attachments/assets/3835f5d3-b361-4d09-b353-57e6e8464216)\r\n\r\n那这种情况  覆写设置里dns 该如何设置？？\r\n我现在是按旁路由设置的。\r\n“旁路由”用户\r\n1. 禁用 “追加上游 DNS”\r\n2. 启用 NameServer 组中的服务器，并将地址修改为你的运营商 DNS 地址或其他你要使用的 DNS。\r\n3. 禁用 Fallback 组下的所有服务器。  \r\n\r\n我在nameserver里 用的是从光猫里找到的 运营商dns\r\n其他配置 都按照文章做的。泄露检测也是100%都通过。\r\n现在的问题是，浏览淘宝 京东 页面经常无响应，要不就是一直转圈， 微信看公众号内容 发图看图 都一直在转圈 转好久,\r\n我也更新了 ， GEOIP 数据库、GEOSITE 数据库和大陆白名单。国内热门 依旧转圈。\r\n在二级路由的openwrt系统日志里有2行奇怪的日志\r\n\r\nreading /tmp/resolv.conf.d/resolv.conf.auto\r\nusing nameserver 119.29.29.29#53\r\n\r\n唯一找到的线索就是系统日志里的这2行，是我的dns设置有问题吗？？\r\n",
+    "bodyHTML": "<p dir=\"auto\">我这既不是主路由 也不说旁路由。是接在主路由下边的二级路由openwrt，主路由是192.168.1.1  二级路由是192.168.5.1，自动获取的dns 是上有网关192.168.1.1.<br>\n<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://private-user-images.githubusercontent.com/36876485/466960024-3835f5d3-b361-4d09-b353-57e6e8464216.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMjksIm5iZiI6MTc4NTg0NzgyOSwicGF0aCI6Ii8zNjg3NjQ4NS80NjY5NjAwMjQtMzgzNWY1ZDMtYjM2MS00ZDA5LWIzNTMtNTdlNmU4NDY0MjE2LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAyOVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTBjYWI4YjBlMWMxMjNjN2U5MWNhOTQxOGE2MTk0NjY3YjMyYThmNTMwMzE5YmZkZGQxNjNhNWQ5YWQ0MDZlODQmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.XC5r8AJrCSEhfsvuzOd9K7ls1TxxlBmQd7P5Bb5CUNs\"><img src=\"https://private-user-images.githubusercontent.com/36876485/466960024-3835f5d3-b361-4d09-b353-57e6e8464216.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMjksIm5iZiI6MTc4NTg0NzgyOSwicGF0aCI6Ii8zNjg3NjQ4NS80NjY5NjAwMjQtMzgzNWY1ZDMtYjM2MS00ZDA5LWIzNTMtNTdlNmU4NDY0MjE2LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAyOVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTBjYWI4YjBlMWMxMjNjN2U5MWNhOTQxOGE2MTk0NjY3YjMyYThmNTMwMzE5YmZkZGQxNjNhNWQ5YWQ0MDZlODQmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.XC5r8AJrCSEhfsvuzOd9K7ls1TxxlBmQd7P5Bb5CUNs\" alt=\"dns\" style=\"max-width: 100%;\"></a></p>\n<p dir=\"auto\">那这种情况  覆写设置里dns 该如何设置？？<br>\n我现在是按旁路由设置的。<br>\n“旁路由”用户</p>\n<ol dir=\"auto\">\n<li>禁用 “追加上游 DNS”</li>\n<li>启用 NameServer 组中的服务器，并将地址修改为你的运营商 DNS 地址或其他你要使用的 DNS。</li>\n<li>禁用 Fallback 组下的所有服务器。</li>\n</ol>\n<p dir=\"auto\">我在nameserver里 用的是从光猫里找到的 运营商dns<br>\n其他配置 都按照文章做的。泄露检测也是100%都通过。<br>\n现在的问题是，浏览淘宝 京东 页面经常无响应，要不就是一直转圈， 微信看公众号内容 发图看图 都一直在转圈 转好久,<br>\n我也更新了 ， GEOIP 数据库、GEOSITE 数据库和大陆白名单。国内热门 依旧转圈。<br>\n在二级路由的openwrt系统日志里有2行奇怪的日志</p>\n<p dir=\"auto\">reading /tmp/resolv.conf.d/resolv.conf.auto<br>\nusing nameserver 119.29.29.29#53</p>\n<p dir=\"auto\">唯一找到的线索就是系统日志里的这2行，是我的dns设置有问题吗？？</p>",
+    "createdAt": "2025-07-16T10:59:03Z",
+    "updatedAt": "2025-07-16T10:59:04Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/263",
+    "author": {
+      "login": "qq253044370"
+    },
+    "category": {
+      "name": "Q&A",
+      "slug": "q-a"
+    }
+  },
+  "comments": []
+}

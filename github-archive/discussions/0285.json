@@ -1,0 +1,34 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4Ahhm_",
+    "number": 285,
+    "title": "WeChat聊天中的图片和表情包加载不出",
+    "body": "微信是海外号码，聊天中的图片和表情包加载不出。朋友圈中的图片能正常打开，视频也能正常开但加载速度较慢。看了日志里的连接，wechat走的是直连。关闭clash图片能正常加载且速度很快",
+    "bodyHTML": "<p dir=\"auto\">微信是海外号码，聊天中的图片和表情包加载不出。朋友圈中的图片能正常打开，视频也能正常开但加载速度较慢。看了日志里的连接，wechat走的是直连。关闭clash图片能正常加载且速度很快</p>",
+    "createdAt": "2025-08-24T09:03:21Z",
+    "updatedAt": "2025-08-25T11:01:39Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/285",
+    "author": {
+      "login": "Slowt3c-Lee"
+    },
+    "category": {
+      "name": "Q&A",
+      "slug": "q-a"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4A2NGC",
+      "body": "dns问题，先换用国内doh服务器试试",
+      "bodyHTML": "<p dir=\"auto\">dns问题，先换用国内doh服务器试试</p>",
+      "createdAt": "2025-08-25T11:01:39Z",
+      "updatedAt": "2025-08-25T11:01:40Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Aethersailor"
+      },
+      "replies": []
+    }
+  ]
+}

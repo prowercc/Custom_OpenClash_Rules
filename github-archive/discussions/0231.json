@@ -1,0 +1,34 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4AfyVO",
+    "number": 231,
+    "title": "dns泄露问题",
+    "body": "按照大佬的教程进行了设置，但是不管是nameserver中填不填dns或者打开追加上游dns，使用大佬的规则模板后，测dns泄露都会出现设置在nameserver中的那个本地dns是我设置哪里还有问题吗？我自己反而发现，打开dns遵循代理规则选项然后在fallback里填上dns，该dns会直接被代理发送到节点，此时测dns泄露就没有泄露了。不设置fallback必出现运营商dns。是个什么情况啊？",
+    "bodyHTML": "<p dir=\"auto\">按照大佬的教程进行了设置，但是不管是nameserver中填不填dns或者打开追加上游dns，使用大佬的规则模板后，测dns泄露都会出现设置在nameserver中的那个本地dns是我设置哪里还有问题吗？我自己反而发现，打开dns遵循代理规则选项然后在fallback里填上dns，该dns会直接被代理发送到节点，此时测dns泄露就没有泄露了。不设置fallback必出现运营商dns。是个什么情况啊？</p>",
+    "createdAt": "2025-05-12T15:08:36Z",
+    "updatedAt": "2025-12-23T02:24:09Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/231",
+    "author": {
+      "login": "s353533616"
+    },
+    "category": {
+      "name": "Q&A",
+      "slug": "q-a"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4A6c8n",
+      "body": "订阅配置那里，配置完，要点下更新按钮。",
+      "bodyHTML": "<p dir=\"auto\">订阅配置那里，配置完，要点下更新按钮。</p>",
+      "createdAt": "2025-12-23T02:24:08Z",
+      "updatedAt": "2025-12-23T02:24:08Z",
+      "isAnswer": false,
+      "author": {
+        "login": "rookis1"
+      },
+      "replies": []
+    }
+  ]
+}

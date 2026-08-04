@@ -1,0 +1,87 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4Ag8SC",
+    "number": 272,
+    "title": "Steam的细致分流",
+    "body": "## 找了好几个地方Steam都做不到***细致分流***, 咱这甚至直接识别Steam字符串, 有点难绷.\r\n\r\n虽然现在玩Steam一般都用加速器, 但因为我有一堆机场和自建游戏节点, 我感觉还是有必要提一个Discussion.\r\n\r\nSteam的**下载、聊天、商店**所用的地址不一, 下载有*国内*服务器.\r\n\r\n分流了也不能让**下载流量全跑你的机场节点**吧, 这样就白分流了.\r\n\r\n目前不知Epic是否有相同问题.\r\n\r\n### Steam下载的地址, 规则写到这里了 (自动Markdown列表识别了) :\r\n  - DOMAIN,steamcdn-a.akamaihd.net,DIRECT\r\n  - DOMAIN-SUFFIX,cm.steampowered.com,DIRECT\r\n  - DOMAIN-SUFFIX,steamserver.net,DIRECT\r\n  - IP-CIDR,45.121.184.0/24,DIRECT\r\n  - IP-CIDR,103.10.124.0/23,DIRECT\r\n  - IP-CIDR,103.28.54.0/24,DIRECT\r\n  - IP-CIDR,146.66.152.0/24,DIRECT\r\n  - IP-CIDR,146.66.155.0/24,DIRECT\r\n  - IP-CIDR,153.254.86.0/24,DIRECT\r\n  - IP-CIDR,155.133.224.0/22,DIRECT\r\n  - IP-CIDR,155.133.230.0/24,DIRECT\r\n  - IP-CIDR,155.133.232.0/23,DIRECT\r\n  - IP-CIDR,155.133.234.0/24,DIRECT\r\n  - IP-CIDR,155.133.236.0/22,DIRECT\r\n  - IP-CIDR,155.133.240.0/23,DIRECT\r\n  - IP-CIDR,155.133.244.0/23,DIRECT\r\n  - IP-CIDR,155.133.246.0/24,DIRECT\r\n  - IP-CIDR,155.133.248.0/21,DIRECT\r\n  - IP-CIDR,162.254.192.0/21,DIRECT\r\n  - IP-CIDR,185.25.182.0/23,DIRECT\r\n  - IP-CIDR,190.217.32.0/22,DIRECT\r\n  - IP-CIDR,192.69.96.0/22,DIRECT\r\n  - IP-CIDR,205.196.6.0/24,DIRECT\r\n  - IP-CIDR,208.64.200.0/22,DIRECT\r\n  - IP-CIDR,208.78.164.0/22,DIRECT\r\n  - IP-CIDR,205.185.194.0/24,DIRECT\r\n\r\n至于Steam的商店和聊天, 个人感觉可以再写一个单独的分流组.\r\n",
+    "bodyHTML": "<h2 dir=\"auto\">找了好几个地方Steam都做不到<em><strong>细致分流</strong></em>, 咱这甚至直接识别Steam字符串, 有点难绷.</h2>\n<p dir=\"auto\">虽然现在玩Steam一般都用加速器, 但因为我有一堆机场和自建游戏节点, 我感觉还是有必要提一个Discussion.</p>\n<p dir=\"auto\">Steam的<strong>下载、聊天、商店</strong>所用的地址不一, 下载有<em>国内</em>服务器.</p>\n<p dir=\"auto\">分流了也不能让<strong>下载流量全跑你的机场节点</strong>吧, 这样就白分流了.</p>\n<p dir=\"auto\">目前不知Epic是否有相同问题.</p>\n<h3 dir=\"auto\">Steam下载的地址, 规则写到这里了 (自动Markdown列表识别了) :</h3>\n<ul dir=\"auto\">\n<li>DOMAIN,steamcdn-a.akamaihd.net,DIRECT</li>\n<li>DOMAIN-SUFFIX,cm.steampowered.com,DIRECT</li>\n<li>DOMAIN-SUFFIX,steamserver.net,DIRECT</li>\n<li>IP-CIDR,45.121.184.0/24,DIRECT</li>\n<li>IP-CIDR,103.10.124.0/23,DIRECT</li>\n<li>IP-CIDR,103.28.54.0/24,DIRECT</li>\n<li>IP-CIDR,146.66.152.0/24,DIRECT</li>\n<li>IP-CIDR,146.66.155.0/24,DIRECT</li>\n<li>IP-CIDR,153.254.86.0/24,DIRECT</li>\n<li>IP-CIDR,155.133.224.0/22,DIRECT</li>\n<li>IP-CIDR,155.133.230.0/24,DIRECT</li>\n<li>IP-CIDR,155.133.232.0/23,DIRECT</li>\n<li>IP-CIDR,155.133.234.0/24,DIRECT</li>\n<li>IP-CIDR,155.133.236.0/22,DIRECT</li>\n<li>IP-CIDR,155.133.240.0/23,DIRECT</li>\n<li>IP-CIDR,155.133.244.0/23,DIRECT</li>\n<li>IP-CIDR,155.133.246.0/24,DIRECT</li>\n<li>IP-CIDR,155.133.248.0/21,DIRECT</li>\n<li>IP-CIDR,162.254.192.0/21,DIRECT</li>\n<li>IP-CIDR,185.25.182.0/23,DIRECT</li>\n<li>IP-CIDR,190.217.32.0/22,DIRECT</li>\n<li>IP-CIDR,192.69.96.0/22,DIRECT</li>\n<li>IP-CIDR,205.196.6.0/24,DIRECT</li>\n<li>IP-CIDR,208.64.200.0/22,DIRECT</li>\n<li>IP-CIDR,208.78.164.0/22,DIRECT</li>\n<li>IP-CIDR,205.185.194.0/24,DIRECT</li>\n</ul>\n<p dir=\"auto\">至于Steam的商店和聊天, 个人感觉可以再写一个单独的分流组.</p>",
+    "createdAt": "2025-07-26T14:38:57Z",
+    "updatedAt": "2025-07-29T12:43:01Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/272",
+    "author": {
+      "login": "SunistK332"
+    },
+    "category": {
+      "name": "Ideas",
+      "slug": "ideas"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4A1A_Q",
+      "body": "不太清楚你说的识别steam字符串是什么鬼，显然你并没有看本项目的规则模板，麻烦先去看规则模板，然后你就会发现：\r\n\r\n\r\n\r\n本项目所有模板早已内置了Steam下载直连规则\r\n\r\nhttps://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Steam_CDN.list\r\n\r\n内容和你复制的内容一样，都是来自 dogfight360 的 blog\r\n\r\n\r\n\r\n另外，所有的游戏平台下载流量，均会命中 GEOSITE,category-game-platforms-download \r\n\r\ncategory-game-platforms-download 是我向上游提交的，里面包含了 dogfight360 的 UsbEAm Hosts Editor 工具包含的所有游戏平台的下载地址\r\n\r\n\r\n而且，不管游戏平台是否走代理，以上所有下载流量都是强制走直连的，不存在你说的下载流量全跑机场节点的情况\r\n\r\nSteam策略组选择代理，也仅仅是下载以外的流量代理，目前按照本项目的分流是已经做到了 Steam 下载直连+其他流量代理，目前github上没有任何一套规则有我这个分流细致\r\n\r\n\r\n如果你遇到了游戏平台下载走节点的问题，建议建先查设置以及模板是否正常拉取，本项目所有用户包括我自己，都没遇到你说的问题\r\n\r\n我高度怀疑你没有正确填写模板链接，导致后端使用了不带 Steam 分流的默认模板而非本项目的分流模板，最终导致了你所说的情况，",
+      "bodyHTML": "<p dir=\"auto\">不太清楚你说的识别steam字符串是什么鬼，显然你并没有看本项目的规则模板，麻烦先去看规则模板，然后你就会发现：</p>\n<p dir=\"auto\">本项目所有模板早已内置了Steam下载直连规则</p>\n<p dir=\"auto\"><a href=\"https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Steam_CDN.list\">https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Steam_CDN.list</a></p>\n<p dir=\"auto\">内容和你复制的内容一样，都是来自 dogfight360 的 blog</p>\n<p dir=\"auto\">另外，所有的游戏平台下载流量，均会命中 GEOSITE,category-game-platforms-download</p>\n<p dir=\"auto\">category-game-platforms-download 是我向上游提交的，里面包含了 dogfight360 的 UsbEAm Hosts Editor 工具包含的所有游戏平台的下载地址</p>\n<p dir=\"auto\">而且，不管游戏平台是否走代理，以上所有下载流量都是强制走直连的，不存在你说的下载流量全跑机场节点的情况</p>\n<p dir=\"auto\">Steam策略组选择代理，也仅仅是下载以外的流量代理，目前按照本项目的分流是已经做到了 Steam 下载直连+其他流量代理，目前github上没有任何一套规则有我这个分流细致</p>\n<p dir=\"auto\">如果你遇到了游戏平台下载走节点的问题，建议建先查设置以及模板是否正常拉取，本项目所有用户包括我自己，都没遇到你说的问题</p>\n<p dir=\"auto\">我高度怀疑你没有正确填写模板链接，导致后端使用了不带 Steam 分流的默认模板而非本项目的分流模板，最终导致了你所说的情况，</p>",
+      "createdAt": "2025-07-26T17:22:19Z",
+      "updatedAt": "2025-07-26T17:45:46Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Aethersailor"
+      },
+      "replies": []
+    },
+    {
+      "id": "DC_kwDOLAxyNs4A1DAb",
+      "body": "<img width=\"977\" height=\"375\" alt=\"image\" src=\"https://github.com/user-attachments/assets/61367cc2-df28-48d9-9735-f1d18d7598d0\" />\r\n<img width=\"636\" height=\"118\" alt=\"image\" src=\"https://github.com/user-attachments/assets/379f30ee-3475-4e79-864f-14e3fa302ed0\" />\r\n\r\n目前感觉这个问题只能归咎于Steam那边：\r\n首次登录或者清除下载缓存之后，下载地址有时会到梯子对应的IP，不知道 Steam 的下载地址识别是不是和登录绑在一起了。\r\n\r\n不进行手动更改，我这里会出现第一张图的情况（下载节点同时走 category-game-platforms-download 和 Steam 分流组规则（自己在openclash选择直连或者代理的那个），这可能是跑机场流量的原因）。\r\n\r\n手动更改大陆下载之后，有时问题不会消失，还是会有cache-tyoxx.steamcontent.com这种国外下载节点（此处tyo可能在东京），而不是国内常见的域名，并且下载速度极慢。\r\n<img width=\"400\" height=\"64\" alt=\"image\" src=\"https://github.com/user-attachments/assets/95c9495b-ba76-469e-95d1-50199eb663f2\" />\r\n<img width=\"1071\" height=\"66\" alt=\"image\" src=\"https://github.com/user-attachments/assets/9dd574c3-f466-4904-a579-f6aacb71113c\" />\r\n而有时又可以成功分流，下载速度正常。\r\n整体来说很迷，我先重装 Steam 和 OpenWrt 再试",
+      "bodyHTML": "<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://private-user-images.githubusercontent.com/70850533/471329754-61367cc2-df28-48d9-9735-f1d18d7598d0.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxNDAsIm5iZiI6MTc4NTg0Nzg0MCwicGF0aCI6Ii83MDg1MDUzMy80NzEzMjk3NTQtNjEzNjdjYzItZGYyOC00OGQ5LTk3MzUtZjFkMThkNzU5OGQwLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTA0MFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWIwYTI4Y2YwNGM4Mjc5NDU4MjRiNzk2OWMzYjU2Y2RiYWM0ODE2MDk5Y2ZhYjYyMmVmYWY1YTIzNWZiZmY2OTImWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.yEnvHcgvFFfGnlL8E9uy2smfDko1thGyBsSBp5teR0k\"><img width=\"977\" height=\"375\" alt=\"image\" src=\"https://private-user-images.githubusercontent.com/70850533/471329754-61367cc2-df28-48d9-9735-f1d18d7598d0.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxNDAsIm5iZiI6MTc4NTg0Nzg0MCwicGF0aCI6Ii83MDg1MDUzMy80NzEzMjk3NTQtNjEzNjdjYzItZGYyOC00OGQ5LTk3MzUtZjFkMThkNzU5OGQwLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTA0MFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWIwYTI4Y2YwNGM4Mjc5NDU4MjRiNzk2OWMzYjU2Y2RiYWM0ODE2MDk5Y2ZhYjYyMmVmYWY1YTIzNWZiZmY2OTImWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.yEnvHcgvFFfGnlL8E9uy2smfDko1thGyBsSBp5teR0k\" style=\"max-width: 100%; height: auto; max-height: 375px;; aspect-ratio: 977 / 375; background-color: var(--bgColor-muted); border-radius: 6px\" class=\"js-gh-image-fallback\"></a>\n<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://private-user-images.githubusercontent.com/70850533/471329812-379f30ee-3475-4e79-864f-14e3fa302ed0.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxNDAsIm5iZiI6MTc4NTg0Nzg0MCwicGF0aCI6Ii83MDg1MDUzMy80NzEzMjk4MTItMzc5ZjMwZWUtMzQ3NS00ZTc5LTg2NGYtMTRlM2ZhMzAyZWQwLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTA0MFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTk2NTBlOTk2MGRjNGZmNWI0MzZiN2IzOThhMzc2OWUwOTU2MjRhYzljZGZkN2JmNzRjZTk5MDU5ZjU1N2RkNmMmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.X5mHPwI68oJj00yMdmC_jfZgIoJILAHPzZYQbhxWf9U\"><img width=\"636\" height=\"118\" alt=\"image\" src=\"https://private-user-images.githubusercontent.com/70850533/471329812-379f30ee-3475-4e79-864f-14e3fa302ed0.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxNDAsIm5iZiI6MTc4NTg0Nzg0MCwicGF0aCI6Ii83MDg1MDUzMy80NzEzMjk4MTItMzc5ZjMwZWUtMzQ3NS00ZTc5LTg2NGYtMTRlM2ZhMzAyZWQwLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTA0MFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTk2NTBlOTk2MGRjNGZmNWI0MzZiN2IzOThhMzc2OWUwOTU2MjRhYzljZGZkN2JmNzRjZTk5MDU5ZjU1N2RkNmMmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.X5mHPwI68oJj00yMdmC_jfZgIoJILAHPzZYQbhxWf9U\" style=\"max-width: 100%; height: auto; max-height: 118px;; aspect-ratio: 636 / 118; background-color: var(--bgColor-muted); border-radius: 6px\" class=\"js-gh-image-fallback\"></a>\n<p dir=\"auto\">目前感觉这个问题只能归咎于Steam那边：<br>\n首次登录或者清除下载缓存之后，下载地址有时会到梯子对应的IP，不知道 Steam 的下载地址识别是不是和登录绑在一起了。</p>\n<p dir=\"auto\">不进行手动更改，我这里会出现第一张图的情况（下载节点同时走 category-game-platforms-download 和 Steam 分流组规则（自己在openclash选择直连或者代理的那个），这可能是跑机场流量的原因）。</p>\n<p dir=\"auto\">手动更改大陆下载之后，有时问题不会消失，还是会有cache-tyoxx.steamcontent.com这种国外下载节点（此处tyo可能在东京），而不是国内常见的域名，并且下载速度极慢。<br>\n<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://private-user-images.githubusercontent.com/70850533/471332300-95c9495b-ba76-469e-95d1-50199eb663f2.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxNDAsIm5iZiI6MTc4NTg0Nzg0MCwicGF0aCI6Ii83MDg1MDUzMy80NzEzMzIzMDAtOTVjOTQ5NWItYmE3Ni00NjllLTk1ZDEtNTAxOTllYjY2M2YyLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTA0MFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTU3ZDkxYzcyZWU3ZWJmNmZjNDUwNDQzYzdkM2E1NzBiOGNjN2I2MjY4MDhkM2Q3NDc5ZDJkMWY4YmE0NTMwM2QmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.wPSJpegVV2K8e4wJKI64MP1X6xrt1IlCH6QmLWXiL-k\"><img width=\"400\" height=\"64\" alt=\"image\" src=\"https://private-user-images.githubusercontent.com/70850533/471332300-95c9495b-ba76-469e-95d1-50199eb663f2.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxNDAsIm5iZiI6MTc4NTg0Nzg0MCwicGF0aCI6Ii83MDg1MDUzMy80NzEzMzIzMDAtOTVjOTQ5NWItYmE3Ni00NjllLTk1ZDEtNTAxOTllYjY2M2YyLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTA0MFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTU3ZDkxYzcyZWU3ZWJmNmZjNDUwNDQzYzdkM2E1NzBiOGNjN2I2MjY4MDhkM2Q3NDc5ZDJkMWY4YmE0NTMwM2QmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.wPSJpegVV2K8e4wJKI64MP1X6xrt1IlCH6QmLWXiL-k\" style=\"max-width: 100%; height: auto; max-height: 64px;; aspect-ratio: 400 / 64; background-color: var(--bgColor-muted); border-radius: 6px\" class=\"js-gh-image-fallback\"></a><br>\n<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://private-user-images.githubusercontent.com/70850533/471332363-9dd574c3-f466-4904-a579-f6aacb71113c.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxNDAsIm5iZiI6MTc4NTg0Nzg0MCwicGF0aCI6Ii83MDg1MDUzMy80NzEzMzIzNjMtOWRkNTc0YzMtZjQ2Ni00OTA0LWE1NzktZjZhYWNiNzExMTNjLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTA0MFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWNmZDA2MTkwYjUzNzMzOWVkYjdmODNhNTg1YjdlYjUzNTc2N2I5MzczN2E2ZjQ5MWNkZjAxMzYzZGUzMTkyZTYmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.ODC7K2aSNYLrbtybyNiRjvpGHAcqbaGTwSwakIKyv-g\"><img width=\"1071\" height=\"66\" alt=\"image\" src=\"https://private-user-images.githubusercontent.com/70850533/471332363-9dd574c3-f466-4904-a579-f6aacb71113c.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxNDAsIm5iZiI6MTc4NTg0Nzg0MCwicGF0aCI6Ii83MDg1MDUzMy80NzEzMzIzNjMtOWRkNTc0YzMtZjQ2Ni00OTA0LWE1NzktZjZhYWNiNzExMTNjLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTA0MFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWNmZDA2MTkwYjUzNzMzOWVkYjdmODNhNTg1YjdlYjUzNTc2N2I5MzczN2E2ZjQ5MWNkZjAxMzYzZGUzMTkyZTYmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.ODC7K2aSNYLrbtybyNiRjvpGHAcqbaGTwSwakIKyv-g\" style=\"max-width: 100%; height: auto; max-height: 66px;; aspect-ratio: 1071 / 66; background-color: var(--bgColor-muted); border-radius: 6px\" class=\"js-gh-image-fallback\"></a><br>\n而有时又可以成功分流，下载速度正常。<br>\n整体来说很迷，我先重装 Steam 和 OpenWrt 再试</p>",
+      "createdAt": "2025-07-28T05:28:34Z",
+      "updatedAt": "2025-07-28T05:28:48Z",
+      "isAnswer": false,
+      "author": {
+        "login": "SunistK332"
+      },
+      "replies": [
+        {
+          "id": "DC_kwDOLAxyNs4A1Dmf",
+          "body": "category-game-platforms-download 在上，会优先命中，如果没命中，才会走 Geosite:steam\r\ncache11-hkg1.steamcontent.com 这个应该是这两个月新增的， UsbEAm Hosts Editor 中也没有收录，所以category-game-platforms-download 中没有，然后就会命中 Steam 规则，但这实际上不影响，因为这是非国区的下载 CDN，我想国内 Steam 用户没人会闲着蛋疼去用外服 CDN 下载吧？\r\nSteam 设置中的“下载地区”你是否选了中国城市？如果选了中国城市，不应该会出现外服的下载 CDN 连接\r\n正常情况下，Steam 下载应该走国内 CDN，不会去连接 hk 的 CDN，因为规则中已经强制 Steam 判断下载地区的域名是直连的，但你截图中有一堆外服 CDN，所以先检查一下 Steam 设置。",
+          "bodyHTML": "<p dir=\"auto\">category-game-platforms-download 在上，会优先命中，如果没命中，才会走 Geosite:steam<br>\ncache11-hkg1.steamcontent.com 这个应该是这两个月新增的， UsbEAm Hosts Editor 中也没有收录，所以category-game-platforms-download 中没有，然后就会命中 Steam 规则，但这实际上不影响，因为这是非国区的下载 CDN，我想国内 Steam 用户没人会闲着蛋疼去用外服 CDN 下载吧？<br>\nSteam 设置中的“下载地区”你是否选了中国城市？如果选了中国城市，不应该会出现外服的下载 CDN 连接<br>\n正常情况下，Steam 下载应该走国内 CDN，不会去连接 hk 的 CDN，因为规则中已经强制 Steam 判断下载地区的域名是直连的，但你截图中有一堆外服 CDN，所以先检查一下 Steam 设置。</p>",
+          "createdAt": "2025-07-28T09:54:01Z",
+          "updatedAt": "2025-07-28T09:54:50Z",
+          "author": {
+            "login": "Aethersailor"
+          }
+        },
+        {
+          "id": "DC_kwDOLAxyNs4A1Dtj",
+          "body": "已经重装Windows和OpenWrt，一切正常了\r\n\r\n不正常的时候选大陆城市也会有外国CDN，清空下载缓存也不行。\r\n现在也不知道为啥……",
+          "bodyHTML": "<p dir=\"auto\">已经重装Windows和OpenWrt，一切正常了</p>\n<p dir=\"auto\">不正常的时候选大陆城市也会有外国CDN，清空下载缓存也不行。<br>\n现在也不知道为啥……</p>",
+          "createdAt": "2025-07-28T10:34:28Z",
+          "updatedAt": "2025-07-28T10:34:29Z",
+          "author": {
+            "login": "SunistK332"
+          }
+        },
+        {
+          "id": "DC_kwDOLAxyNs4A1EM5",
+          "body": "> 已经重装Windows和OpenWrt，一切正常了\r\n> \r\n> 不正常的时候选大陆城市也会有外国CDN，清空下载缓存也不行。 现在也不知道为啥……\r\n\r\nUsbEAm Hosts Editor 修改过 Hosts？",
+          "bodyHTML": "<blockquote>\n<p dir=\"auto\">已经重装Windows和OpenWrt，一切正常了</p>\n<p dir=\"auto\">不正常的时候选大陆城市也会有外国CDN，清空下载缓存也不行。 现在也不知道为啥……</p>\n</blockquote>\n<p dir=\"auto\">UsbEAm Hosts Editor 修改过 Hosts？</p>",
+          "createdAt": "2025-07-28T13:51:46Z",
+          "updatedAt": "2025-07-28T13:51:47Z",
+          "author": {
+            "login": "Aethersailor"
+          }
+        },
+        {
+          "id": "DC_kwDOLAxyNs4A1G-e",
+          "body": "一直没动过Hosts文件\r\n现在重装完之后再也没出现过问题\r\n还是不知道原因",
+          "bodyHTML": "<p dir=\"auto\">一直没动过Hosts文件<br>\n现在重装完之后再也没出现过问题<br>\n还是不知道原因</p>",
+          "createdAt": "2025-07-29T12:43:01Z",
+          "updatedAt": "2025-07-29T12:43:02Z",
+          "author": {
+            "login": "SunistK332"
+          }
+        }
+      ]
+    }
+  ]
+}

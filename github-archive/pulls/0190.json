@@ -1,0 +1,1658 @@
+{
+  "issue": {
+    "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/190",
+    "repository_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules",
+    "labels_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/190/labels{/name}",
+    "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/190/comments",
+    "events_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/190/events",
+    "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/pull/190",
+    "id": 2952803987,
+    "node_id": "PR_kwDOLAxyNs6QYbo0",
+    "number": 190,
+    "title": "sync fork",
+    "user": {
+      "login": "taotaoping",
+      "id": 5567327,
+      "node_id": "MDQ6VXNlcjU1NjczMjc=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/5567327?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/taotaoping",
+      "html_url": "https://github.com/taotaoping",
+      "followers_url": "https://api.github.com/users/taotaoping/followers",
+      "following_url": "https://api.github.com/users/taotaoping/following{/other_user}",
+      "gists_url": "https://api.github.com/users/taotaoping/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/taotaoping/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/taotaoping/subscriptions",
+      "organizations_url": "https://api.github.com/users/taotaoping/orgs",
+      "repos_url": "https://api.github.com/users/taotaoping/repos",
+      "events_url": "https://api.github.com/users/taotaoping/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/taotaoping/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "labels": [],
+    "state": "closed",
+    "locked": false,
+    "assignees": [],
+    "milestone": null,
+    "comments": 0,
+    "created_at": "2025-03-27T12:23:53Z",
+    "updated_at": "2025-03-27T12:35:35Z",
+    "closed_at": "2025-03-27T12:35:35Z",
+    "assignee": null,
+    "author_association": "NONE",
+    "active_lock_reason": null,
+    "draft": false,
+    "pull_request": {
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/190",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/pull/190",
+      "diff_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/pull/190.diff",
+      "patch_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/pull/190.patch",
+      "merged_at": null
+    },
+    "body": null,
+    "closed_by": {
+      "login": "taotaoping",
+      "id": 5567327,
+      "node_id": "MDQ6VXNlcjU1NjczMjc=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/5567327?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/taotaoping",
+      "html_url": "https://github.com/taotaoping",
+      "followers_url": "https://api.github.com/users/taotaoping/followers",
+      "following_url": "https://api.github.com/users/taotaoping/following{/other_user}",
+      "gists_url": "https://api.github.com/users/taotaoping/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/taotaoping/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/taotaoping/subscriptions",
+      "organizations_url": "https://api.github.com/users/taotaoping/orgs",
+      "repos_url": "https://api.github.com/users/taotaoping/repos",
+      "events_url": "https://api.github.com/users/taotaoping/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/taotaoping/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "reactions": {
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/190/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "timeline_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/190/timeline",
+    "performed_via_github_app": null,
+    "state_reason": null
+  },
+  "comments": [],
+  "pull": {
+    "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/190",
+    "id": 2422323764,
+    "node_id": "PR_kwDOLAxyNs6QYbo0",
+    "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/pull/190",
+    "diff_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/pull/190.diff",
+    "patch_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/pull/190.patch",
+    "issue_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/190",
+    "number": 190,
+    "state": "closed",
+    "locked": false,
+    "title": "sync fork",
+    "user": {
+      "login": "taotaoping",
+      "id": 5567327,
+      "node_id": "MDQ6VXNlcjU1NjczMjc=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/5567327?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/taotaoping",
+      "html_url": "https://github.com/taotaoping",
+      "followers_url": "https://api.github.com/users/taotaoping/followers",
+      "following_url": "https://api.github.com/users/taotaoping/following{/other_user}",
+      "gists_url": "https://api.github.com/users/taotaoping/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/taotaoping/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/taotaoping/subscriptions",
+      "organizations_url": "https://api.github.com/users/taotaoping/orgs",
+      "repos_url": "https://api.github.com/users/taotaoping/repos",
+      "events_url": "https://api.github.com/users/taotaoping/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/taotaoping/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "body": null,
+    "created_at": "2025-03-27T12:23:53Z",
+    "updated_at": "2025-03-27T12:35:35Z",
+    "closed_at": "2025-03-27T12:35:35Z",
+    "merged_at": null,
+    "merge_commit_sha": "eb5db1ac183f560dce8824a9f22c299593ba25de",
+    "assignees": [],
+    "requested_reviewers": [],
+    "requested_teams": [],
+    "labels": [],
+    "milestone": null,
+    "draft": false,
+    "commits_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/190/commits",
+    "review_comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/190/comments",
+    "review_comment_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/comments{/number}",
+    "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/190/comments",
+    "statuses_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/statuses/2e2c1781374d599817da9128ad90c7d9c4dc239a",
+    "head": {
+      "label": "taotaoping:main",
+      "ref": "main",
+      "sha": "2e2c1781374d599817da9128ad90c7d9c4dc239a",
+      "user": {
+        "login": "taotaoping",
+        "id": 5567327,
+        "node_id": "MDQ6VXNlcjU1NjczMjc=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5567327?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/taotaoping",
+        "html_url": "https://github.com/taotaoping",
+        "followers_url": "https://api.github.com/users/taotaoping/followers",
+        "following_url": "https://api.github.com/users/taotaoping/following{/other_user}",
+        "gists_url": "https://api.github.com/users/taotaoping/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/taotaoping/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/taotaoping/subscriptions",
+        "organizations_url": "https://api.github.com/users/taotaoping/orgs",
+        "repos_url": "https://api.github.com/users/taotaoping/repos",
+        "events_url": "https://api.github.com/users/taotaoping/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/taotaoping/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "repo": null
+    },
+    "base": {
+      "label": "Aethersailor:main",
+      "ref": "main",
+      "sha": "52df600be078accdf09155a013665e7e8fba04c2",
+      "user": {
+        "login": "Aethersailor",
+        "id": 22260104,
+        "node_id": "MDQ6VXNlcjIyMjYwMTA0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/22260104?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aethersailor",
+        "html_url": "https://github.com/Aethersailor",
+        "followers_url": "https://api.github.com/users/Aethersailor/followers",
+        "following_url": "https://api.github.com/users/Aethersailor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Aethersailor/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/Aethersailor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Aethersailor/subscriptions",
+        "organizations_url": "https://api.github.com/users/Aethersailor/orgs",
+        "repos_url": "https://api.github.com/users/Aethersailor/repos",
+        "events_url": "https://api.github.com/users/Aethersailor/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/Aethersailor/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "repo": {
+        "id": 739013174,
+        "node_id": "R_kgDOLAxyNg",
+        "name": "Custom_OpenClash_Rules",
+        "full_name": "Aethersailor/Custom_OpenClash_Rules",
+        "private": false,
+        "owner": {
+          "login": "Aethersailor",
+          "id": 22260104,
+          "node_id": "MDQ6VXNlcjIyMjYwMTA0",
+          "avatar_url": "https://avatars.githubusercontent.com/u/22260104?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Aethersailor",
+          "html_url": "https://github.com/Aethersailor",
+          "followers_url": "https://api.github.com/users/Aethersailor/followers",
+          "following_url": "https://api.github.com/users/Aethersailor/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Aethersailor/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Aethersailor/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Aethersailor/subscriptions",
+          "organizations_url": "https://api.github.com/users/Aethersailor/orgs",
+          "repos_url": "https://api.github.com/users/Aethersailor/repos",
+          "events_url": "https://api.github.com/users/Aethersailor/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Aethersailor/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules",
+        "description": "面向 OpenClash 用户的综合配置与扩展资源库，提供图文设置方案、订阅转换模板、YAML 配置示例与远程 YAML 部署方式，收录直连、代理、Steam CDN、加密 DNS 及游戏等规则碎片，并配套 OpenClash 安装、更新与架构检测脚本、覆写模块资源，以及 IPv6 配置方案和故障排除文档。",
+        "fork": false,
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules",
+        "forks_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/forks",
+        "keys_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/teams",
+        "hooks_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/hooks",
+        "issue_events_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/events",
+        "assignees_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/tags",
+        "blobs_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/languages",
+        "stargazers_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/stargazers",
+        "contributors_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/contributors",
+        "subscribers_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/subscribers",
+        "subscription_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/subscription",
+        "commits_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/merges",
+        "archive_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/downloads",
+        "issues_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/labels{/name}",
+        "releases_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/deployments",
+        "created_at": "2024-01-04T15:15:35Z",
+        "updated_at": "2026-08-04T12:03:54Z",
+        "pushed_at": "2026-08-04T05:09:36Z",
+        "git_url": "git://github.com/Aethersailor/Custom_OpenClash_Rules.git",
+        "ssh_url": "git@github.com:Aethersailor/Custom_OpenClash_Rules.git",
+        "clone_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules.git",
+        "svn_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules",
+        "homepage": "",
+        "size": 11976,
+        "stargazers_count": 6252,
+        "watchers_count": 6252,
+        "language": "Shell",
+        "has_issues": true,
+        "has_projects": false,
+        "has_downloads": false,
+        "has_wiki": true,
+        "has_pages": true,
+        "has_discussions": true,
+        "forks_count": 1347,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": {
+          "key": "cc-by-sa-4.0",
+          "name": "Creative Commons Attribution Share Alike 4.0 International",
+          "spdx_id": "CC-BY-SA-4.0",
+          "url": "https://api.github.com/licenses/cc-by-sa-4.0",
+          "node_id": "MDc6TGljZW5zZTI2"
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "clash",
+          "clash-meta",
+          "gfwlist",
+          "openclash",
+          "openwrt",
+          "ruleset",
+          "vless"
+        ],
+        "visibility": "public",
+        "forks": 1347,
+        "open_issues": 0,
+        "watchers": 6252,
+        "default_branch": "main"
+      }
+    },
+    "_links": {
+      "self": {
+        "href": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/190"
+      },
+      "html": {
+        "href": "https://github.com/Aethersailor/Custom_OpenClash_Rules/pull/190"
+      },
+      "issue": {
+        "href": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/190"
+      },
+      "comments": {
+        "href": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/190/comments"
+      },
+      "review_comments": {
+        "href": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/190/comments"
+      },
+      "review_comment": {
+        "href": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/comments{/number}"
+      },
+      "commits": {
+        "href": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/190/commits"
+      },
+      "statuses": {
+        "href": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/statuses/2e2c1781374d599817da9128ad90c7d9c4dc239a"
+      }
+    },
+    "author_association": "NONE",
+    "auto_merge": null,
+    "assignee": null,
+    "active_lock_reason": null,
+    "merged": false,
+    "mergeable": true,
+    "rebaseable": false,
+    "mergeable_state": "clean",
+    "merged_by": null,
+    "comments": 0,
+    "review_comments": 0,
+    "maintainer_can_modify": false,
+    "commits": 15,
+    "additions": 25,
+    "deletions": 0,
+    "changed_files": 3
+  },
+  "reviews": [],
+  "review_comments": [],
+  "commits": [
+    {
+      "sha": "46fc9555d398f79184ccc3d3fd31c3522b89d40a",
+      "node_id": "C_kwDOLAxyNtoAKDQ2ZmM5NTU1ZDM5OGY3OTE4NGNjYzNkM2ZkMzFjMzUyMmI4OWQ0MGE",
+      "commit": {
+        "author": {
+          "name": "taotaoping",
+          "email": "taotaoping@gmail.com",
+          "date": "2025-03-09T18:06:07Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-03-09T18:06:07Z"
+        },
+        "message": "Update Custom_Clash.ini",
+        "tree": {
+          "sha": "56e3d3c4f7f104acdd11e74eab09981834b4bfb9",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/56e3d3c4f7f104acdd11e74eab09981834b4bfb9"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/46fc9555d398f79184ccc3d3fd31c3522b89d40a",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJnzdiPCRC1aQ7uu5UhlAAAsG0QAFSEbR+eq5xrLjV3RnrXEcI+\neu/STKxS8i4e/61PtStNPBDRzXQqLrqC70eDQZmnSZsHYF9tGvB61rseEb8lQ2gg\nZUclOTomXpMWQisZ74prAssFRY8pAwpcaVKyf0Bb0MkGNMQXX0OtO1YwRlCNJT+w\nOLuNfRCn/cT+CNqXA1/tYRoXx9x7sb49VZisZmiu6QbyiBi7ZwxGtKRD3ovUo7I7\nUzjrGQVr8jDWEVD1U++TLEHQVPQ0W5YHoqd86j8Rao9kQuMY+36F2ajHUj52zu4t\nE6j79foYExkT7sAYiEPk9qvP63lVl+xQtq+AN8nPuhhxxS3tGmqIeeDHDn9UCPJ8\nr+CUupzBy2zt4+QYBRk1/gYUsB7X+4JWA2YjgBq/edRi0MOC6XRY0F6/ZTnhUe+c\nc5xtOWv6t9MFeZVT1IlcRvXM5juNNSCJ2UFtEtMeBVUSPtd6dHKDnP+1QpXeJglW\nZbuOzY+L/Ene6wQMFEYVArVbmW6OGrO338O7Usc64LDjZUZ8Hz7gFKma3yaUVP58\nzcBatM3uHZztzi98VHQsDoLyURnmU7vKNMo0qQ+cblVqBSSLfk8REvZbp7xdZSK3\nW7OCge2xMwabr7RvqI8+Col7uYzoBx0FiOw7r1QtBZVQzfBGK3T41TqmRqMoBAbz\nrp5J+dzkSP6xXAhG77RD\n=rlIJ\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree 56e3d3c4f7f104acdd11e74eab09981834b4bfb9\nparent b284cd5c9c614b80973880c5f3056694b08d841a\nauthor taotaoping <taotaoping@gmail.com> 1741543567 +0800\ncommitter GitHub <noreply@github.com> 1741543567 +0800\n\nUpdate Custom_Clash.ini",
+          "verified_at": "2025-03-09T18:11:09Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/46fc9555d398f79184ccc3d3fd31c3522b89d40a",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/46fc9555d398f79184ccc3d3fd31c3522b89d40a",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/46fc9555d398f79184ccc3d3fd31c3522b89d40a/comments",
+      "author": {
+        "login": "taotaoping",
+        "id": 5567327,
+        "node_id": "MDQ6VXNlcjU1NjczMjc=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5567327?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/taotaoping",
+        "html_url": "https://github.com/taotaoping",
+        "followers_url": "https://api.github.com/users/taotaoping/followers",
+        "following_url": "https://api.github.com/users/taotaoping/following{/other_user}",
+        "gists_url": "https://api.github.com/users/taotaoping/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/taotaoping/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/taotaoping/subscriptions",
+        "organizations_url": "https://api.github.com/users/taotaoping/orgs",
+        "repos_url": "https://api.github.com/users/taotaoping/repos",
+        "events_url": "https://api.github.com/users/taotaoping/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/taotaoping/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "b284cd5c9c614b80973880c5f3056694b08d841a",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/b284cd5c9c614b80973880c5f3056694b08d841a",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/b284cd5c9c614b80973880c5f3056694b08d841a"
+        }
+      ]
+    },
+    {
+      "sha": "7a695fef5ad01fd4d26e8c8efdafafe890e4f0b4",
+      "node_id": "C_kwDOLAxyNtoAKDdhNjk1ZmVmNWFkMDFmZDRkMjZlOGM4ZWZkYWZhZmU4OTBlNGYwYjQ",
+      "commit": {
+        "author": {
+          "name": "github-actions[bot]",
+          "email": "github-actions[bot]@users.noreply.github.com",
+          "date": "2025-03-09T18:06:19Z"
+        },
+        "committer": {
+          "name": "github-actions[bot]",
+          "email": "github-actions[bot]@users.noreply.github.com",
+          "date": "2025-03-09T18:06:19Z"
+        },
+        "message": "Update Custom_Clash_Mainland.ini based on Custom_Clash.ini",
+        "tree": {
+          "sha": "040e1294f75f33b6befc73b8fd89c8606456e164",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/040e1294f75f33b6befc73b8fd89c8606456e164"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/7a695fef5ad01fd4d26e8c8efdafafe890e4f0b4",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/7a695fef5ad01fd4d26e8c8efdafafe890e4f0b4",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/7a695fef5ad01fd4d26e8c8efdafafe890e4f0b4",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/7a695fef5ad01fd4d26e8c8efdafafe890e4f0b4/comments",
+      "author": {
+        "login": "github-actions[bot]",
+        "id": 41898282,
+        "node_id": "MDM6Qm90NDE4OTgyODI=",
+        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+        "html_url": "https://github.com/apps/github-actions",
+        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+        "type": "Bot",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "github-actions[bot]",
+        "id": 41898282,
+        "node_id": "MDM6Qm90NDE4OTgyODI=",
+        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+        "html_url": "https://github.com/apps/github-actions",
+        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+        "type": "Bot",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "46fc9555d398f79184ccc3d3fd31c3522b89d40a",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/46fc9555d398f79184ccc3d3fd31c3522b89d40a",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/46fc9555d398f79184ccc3d3fd31c3522b89d40a"
+        }
+      ]
+    },
+    {
+      "sha": "6ad25f0237f185aa235a4f0f167377a8d058603a",
+      "node_id": "C_kwDOLAxyNtoAKDZhZDI1ZjAyMzdmMTg1YWEyMzVhNGYwZjE2NzM3N2E4ZDA1ODYwM2E",
+      "commit": {
+        "author": {
+          "name": "taotaoping",
+          "email": "taotaoping@gmail.com",
+          "date": "2025-03-09T18:14:53Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-03-09T18:14:53Z"
+        },
+        "message": "Create Ping_Custom_Direct.list",
+        "tree": {
+          "sha": "6f029fbfe6b4bca22615ac42326bbf8fdc970183",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/6f029fbfe6b4bca22615ac42326bbf8fdc970183"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/6ad25f0237f185aa235a4f0f167377a8d058603a",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJnzdqdCRC1aQ7uu5UhlAAAuOAQAK3hm34HcHvUnM4kYs2xIB9Z\nFYBK9nuPp4MfoPuNPbXTRO9DZx6vEJgq3du1isWjPIKKPWIFlKPzpD1gTktVdBYw\nXONFJ78xWpVgdqkh/20HKWjn4s9e1kAjkcvYvbuYfCEXROWMNBpK323Rd38QP+Hw\nmHHdOEmYCUYvK7PYErxDG2xKavXtbQPqZTqXjAF2fpyRv6WcU6G4txXOgXGchqwD\nknCaORnDjJzXU2V424kUw/m48QwWM/4svdXb/xiFWPDFzQEZBtvEFNdTSUfLhbJQ\n9ucTKY0A/vR529Kn85v7aA7J8QAMtvAlF8IwrsZkyMKDkqZYKlCJ3ECDP0dQuxVh\naWRZEmagSkp0G9Iv5Aa7CyxAJqiKDxvTmRk8sXKberW7EG8FaCoVhI8z0LdpOJkn\nbcSr/NB3pp9cKSIdGfxH4VbhdXI9jfB6Cobnn3h8ibkVMLEZaa1qRuf5PLaJ4zZI\ngBhJSj+riJmCG7n9HuV16Dy/H4YWFN/JNB1OVdtRlbns1NRfIAd3sXGgsZLgw7Oa\n4Ny66g0jBXzaNVn8zQZiR8ZmJY+hYkSRPrKyibM2ttX9hMxEE4UzeG6rPDQMNpRD\nd6qk8bgob6z6yBv4RSpNBKxaP4sn4CoqW/iVqX3N2Jv7sj7Or4CHycyf9ueIjXJ7\nweL2VkXM/Bn81+/ehy7S\n=Ncvt\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree 6f029fbfe6b4bca22615ac42326bbf8fdc970183\nparent 7a695fef5ad01fd4d26e8c8efdafafe890e4f0b4\nauthor taotaoping <taotaoping@gmail.com> 1741544093 +0800\ncommitter GitHub <noreply@github.com> 1741544093 +0800\n\nCreate Ping_Custom_Direct.list",
+          "verified_at": "2025-03-09T18:19:55Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/6ad25f0237f185aa235a4f0f167377a8d058603a",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/6ad25f0237f185aa235a4f0f167377a8d058603a",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/6ad25f0237f185aa235a4f0f167377a8d058603a/comments",
+      "author": {
+        "login": "taotaoping",
+        "id": 5567327,
+        "node_id": "MDQ6VXNlcjU1NjczMjc=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5567327?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/taotaoping",
+        "html_url": "https://github.com/taotaoping",
+        "followers_url": "https://api.github.com/users/taotaoping/followers",
+        "following_url": "https://api.github.com/users/taotaoping/following{/other_user}",
+        "gists_url": "https://api.github.com/users/taotaoping/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/taotaoping/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/taotaoping/subscriptions",
+        "organizations_url": "https://api.github.com/users/taotaoping/orgs",
+        "repos_url": "https://api.github.com/users/taotaoping/repos",
+        "events_url": "https://api.github.com/users/taotaoping/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/taotaoping/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "7a695fef5ad01fd4d26e8c8efdafafe890e4f0b4",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/7a695fef5ad01fd4d26e8c8efdafafe890e4f0b4",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/7a695fef5ad01fd4d26e8c8efdafafe890e4f0b4"
+        }
+      ]
+    },
+    {
+      "sha": "fd8b59f406c45d6580c7af71a1e5a7ad33b70835",
+      "node_id": "C_kwDOLAxyNtoAKGZkOGI1OWY0MDZjNDVkNjU4MGM3YWY3MWExZTVhN2FkMzNiNzA4MzU",
+      "commit": {
+        "author": {
+          "name": "taotaoping",
+          "email": "taotaoping@gmail.com",
+          "date": "2025-03-10T05:14:00Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-03-10T05:14:00Z"
+        },
+        "message": "Update Custom_Clash.ini",
+        "tree": {
+          "sha": "d816b9ed19bf6d0bc48fd3eeff75bba3858a2acf",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/d816b9ed19bf6d0bc48fd3eeff75bba3858a2acf"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/fd8b59f406c45d6580c7af71a1e5a7ad33b70835",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJnznUYCRC1aQ7uu5UhlAAAOiYQAKLwTDbVWnPRhmwKp2k4N6Sa\nukrSCNLCIsxjIu4ipry0Lkh6HqHej/Pi3NrDLpPnlrjmWvA28MLQWBgTYYNl8hHx\n3M2oZoLTOM6pbPN7liSmi0jqPdMIi2nHdaIFR6Kz8dwjaNN9t/FZRX93ZwnmnKwQ\n4oBHaXg7+mDKCccLn/nJDzIdw518AChTQwDLTIXuYY+MRT26ArcMdZFnVUEW7Ebd\nntote7odHzaIxkdequG32BUV6lIoWLqb3mXGS8Q6g+yHjr2SP+mw0gSHPtSzDOtT\nb7MS6YiB9M8mMqt88SZTvPZDXpigjfLMcpuVNsfgo6jh9kM97m2wsQr9w0hu9nA8\nPkqUz+8O2XWWf9ccWNVw8uydhucn38OGntFaVZK4Hw4A1lBPCLYPAqQMVBvEh3d/\nOpHvRodDTWRpJTDm+M+qMLLN3FHb07WWPlmg/DOzZi9YFXLT1EzT6b+5nG6DGbPx\nfr54k3s/BT3d68J7DRvdrUh6tEZit02gjy98iy/ewNYFMwRc01nO9+ilainkueUc\nANricsklE2M5i5LPTxgJqvWvIUbMKT3slgKEs9B1aAzgnLRzYmdZhiJTRzllfANP\n+0pYtsgCZDcYsDWBThCr3ftkzrY89gwg+NlS0BT/cHEoiEpIMeTys4XS99BZW5YQ\nu56WV7+v7shraPXn/l7A\n=mjB2\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree d816b9ed19bf6d0bc48fd3eeff75bba3858a2acf\nparent 6ad25f0237f185aa235a4f0f167377a8d058603a\nauthor taotaoping <taotaoping@gmail.com> 1741583640 +0800\ncommitter GitHub <noreply@github.com> 1741583640 +0800\n\nUpdate Custom_Clash.ini",
+          "verified_at": "2025-03-10T05:19:02Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/fd8b59f406c45d6580c7af71a1e5a7ad33b70835",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/fd8b59f406c45d6580c7af71a1e5a7ad33b70835",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/fd8b59f406c45d6580c7af71a1e5a7ad33b70835/comments",
+      "author": {
+        "login": "taotaoping",
+        "id": 5567327,
+        "node_id": "MDQ6VXNlcjU1NjczMjc=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5567327?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/taotaoping",
+        "html_url": "https://github.com/taotaoping",
+        "followers_url": "https://api.github.com/users/taotaoping/followers",
+        "following_url": "https://api.github.com/users/taotaoping/following{/other_user}",
+        "gists_url": "https://api.github.com/users/taotaoping/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/taotaoping/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/taotaoping/subscriptions",
+        "organizations_url": "https://api.github.com/users/taotaoping/orgs",
+        "repos_url": "https://api.github.com/users/taotaoping/repos",
+        "events_url": "https://api.github.com/users/taotaoping/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/taotaoping/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "6ad25f0237f185aa235a4f0f167377a8d058603a",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/6ad25f0237f185aa235a4f0f167377a8d058603a",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/6ad25f0237f185aa235a4f0f167377a8d058603a"
+        }
+      ]
+    },
+    {
+      "sha": "3edd14ce624016d0a8a82be867319bb2c657c4bd",
+      "node_id": "C_kwDOLAxyNtoAKDNlZGQxNGNlNjI0MDE2ZDBhOGE4MmJlODY3MzE5YmIyYzY1N2M0YmQ",
+      "commit": {
+        "author": {
+          "name": "taotaoping",
+          "email": "taotaoping@gmail.com",
+          "date": "2025-03-10T05:14:44Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-03-10T05:14:44Z"
+        },
+        "message": "Update Custom_Clash.ini",
+        "tree": {
+          "sha": "bca67599c175e39c924f8c35a4f1e204694cdf01",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/bca67599c175e39c924f8c35a4f1e204694cdf01"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/3edd14ce624016d0a8a82be867319bb2c657c4bd",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJnznVECRC1aQ7uu5UhlAAAs9wQAGtJsVmArzV49uUw281mxh3E\n53G6zAPIHNsJU609f1hnqKnXBqtwB33yrOtDp0wzMrYCjRZZnRxIx71YSmnpTGIr\nzyAstpeyo9QpYOC3+PqMVCdydaFoBcZ2RjzUpgh92Q7JX5dh32LopPn90F+UP5P/\nKMx9EXXcDEtz1e2M+mpHNw/4kv8gicrKekDh+gZcISRuZKGjjDZmERXAi1OHtX90\nDarBUWjF4+IRGRs1t8tFTBsZEWjbXI7hhExVESQlIE0r6xSV0HqYkExwlwqFJk+p\ngX53k6LL+xOgGwO3SsRNRwt3muwhQ2v1D9AcbF9AQc4kGAtt25Uze6D9/W54+XON\nABJoy06Bt8Rl9h5tAQrcZoa4DtCl4PUqKmm6R6+u+bod2MKqzlDSO2AI7QNlCD99\n88A8Fbr2FHZjs81ffPGLzIzqC4SMBaEJB1a89PvOPYGyI7hu3MyRM+1BqHxu/iWS\nfKlSWfBp4fMWVB8AhAYDZwVzVF3ZvI56AIlmOHUHR03ji/UxWU5YMo8zO4ol/xgN\nVw2THl+6cvXIhGWjO52rp0000l1Y7KJ+r5BmzuFjqNmkMVDEDlqsTYewioPPHWjo\nkbpmY80MQYR+fUVuZcy8zJB9V2eRrBYJlWxLr4lsD1EOyLBQF0sobzrwINw28XGy\n6dTbZZA6BDRB81zwSjnG\n=i2jd\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree bca67599c175e39c924f8c35a4f1e204694cdf01\nparent fd8b59f406c45d6580c7af71a1e5a7ad33b70835\nauthor taotaoping <taotaoping@gmail.com> 1741583684 +0800\ncommitter GitHub <noreply@github.com> 1741583684 +0800\n\nUpdate Custom_Clash.ini",
+          "verified_at": "2025-03-10T05:19:46Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/3edd14ce624016d0a8a82be867319bb2c657c4bd",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/3edd14ce624016d0a8a82be867319bb2c657c4bd",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/3edd14ce624016d0a8a82be867319bb2c657c4bd/comments",
+      "author": {
+        "login": "taotaoping",
+        "id": 5567327,
+        "node_id": "MDQ6VXNlcjU1NjczMjc=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5567327?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/taotaoping",
+        "html_url": "https://github.com/taotaoping",
+        "followers_url": "https://api.github.com/users/taotaoping/followers",
+        "following_url": "https://api.github.com/users/taotaoping/following{/other_user}",
+        "gists_url": "https://api.github.com/users/taotaoping/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/taotaoping/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/taotaoping/subscriptions",
+        "organizations_url": "https://api.github.com/users/taotaoping/orgs",
+        "repos_url": "https://api.github.com/users/taotaoping/repos",
+        "events_url": "https://api.github.com/users/taotaoping/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/taotaoping/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "fd8b59f406c45d6580c7af71a1e5a7ad33b70835",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/fd8b59f406c45d6580c7af71a1e5a7ad33b70835",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/fd8b59f406c45d6580c7af71a1e5a7ad33b70835"
+        }
+      ]
+    },
+    {
+      "sha": "55c8330d93ae8379f7cd82607210d225dd54c915",
+      "node_id": "C_kwDOLAxyNtoAKDU1YzgzMzBkOTNhZTgzNzlmN2NkODI2MDcyMTBkMjI1ZGQ1NGM5MTU",
+      "commit": {
+        "author": {
+          "name": "taotaoping",
+          "email": "taotaoping@gmail.com",
+          "date": "2025-03-10T05:15:27Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-03-10T05:15:27Z"
+        },
+        "message": "Rename Ping_Custom_Direct.list to A_Custom_Direct.list",
+        "tree": {
+          "sha": "595abf6f979e381d0dfa77e18f0e61e02b98d50e",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/595abf6f979e381d0dfa77e18f0e61e02b98d50e"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/55c8330d93ae8379f7cd82607210d225dd54c915",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJnznVvCRC1aQ7uu5UhlAAAI3IQAGFcRL0v7M2pYlaoY4qspKKX\ngWf2FthtkPNGSozSA2mVygKu4Ng/oWDg8tBy80iOr8ackhCycSM5ndVI8OvsDThO\nDgzf5Zyn16cMArbF6HjoEZAvQpcTLkMB0nPAkoAgqnjefpQyCwZy3dx4mSA4NXtR\nPLTVH1Y+lQFEwJN/ypVCKCrMCEGKmmzLjSJILc4Yjc9nF5YCCUjSUBe6wsKbbm0R\ntmNigs88WcSDOF5hQfRR2sgGTuoAByTjR1ZDxsUWXgsPsn8ZmPOAVr1ZaMuO9ety\nuzAN1IgeexxDa4uINuTEmKFtA6E/gJmVdhsenr3W9rpleiQvaf3V/NV1m1TNA5zL\ns2shWr/6alvFOovP5m4fSz78Z3NwU8M+eDVpddlytoBrRohjlqdNydh/U7j7Z7ng\no2Q2ZkmrwLX2ja0EFk8DpdEwT7FpRvT+wIgBNLEv61bB3itooBtqEPY7lNbCkG4u\nmUJezrfzJGWDtuL0+5mMw0MAWlq0EoIqSTbiTBVuXnFhWWA7W9Ihc2rgUajTR5gB\nuq3lZCvJyRRxI97Bg7DMV+XnixzYC+w4crEg+UDYt5AjobDESUYhdR5YtkTsYMxx\nKL3oDWaZIvfmiB2SUN5lBf2CvWL2E1sQG5sq5IuwyRshD0BNdWxvc0tsudbBZWmX\nhuxvszm/p7V5ugdYOzOL\n=ecFd\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree 595abf6f979e381d0dfa77e18f0e61e02b98d50e\nparent 3edd14ce624016d0a8a82be867319bb2c657c4bd\nauthor taotaoping <taotaoping@gmail.com> 1741583727 +0800\ncommitter GitHub <noreply@github.com> 1741583727 +0800\n\nRename Ping_Custom_Direct.list to A_Custom_Direct.list",
+          "verified_at": "2025-03-10T05:20:29Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/55c8330d93ae8379f7cd82607210d225dd54c915",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/55c8330d93ae8379f7cd82607210d225dd54c915",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/55c8330d93ae8379f7cd82607210d225dd54c915/comments",
+      "author": {
+        "login": "taotaoping",
+        "id": 5567327,
+        "node_id": "MDQ6VXNlcjU1NjczMjc=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5567327?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/taotaoping",
+        "html_url": "https://github.com/taotaoping",
+        "followers_url": "https://api.github.com/users/taotaoping/followers",
+        "following_url": "https://api.github.com/users/taotaoping/following{/other_user}",
+        "gists_url": "https://api.github.com/users/taotaoping/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/taotaoping/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/taotaoping/subscriptions",
+        "organizations_url": "https://api.github.com/users/taotaoping/orgs",
+        "repos_url": "https://api.github.com/users/taotaoping/repos",
+        "events_url": "https://api.github.com/users/taotaoping/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/taotaoping/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "3edd14ce624016d0a8a82be867319bb2c657c4bd",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/3edd14ce624016d0a8a82be867319bb2c657c4bd",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/3edd14ce624016d0a8a82be867319bb2c657c4bd"
+        }
+      ]
+    },
+    {
+      "sha": "576c612fc346e8cccf832a824e0736b5afd103ef",
+      "node_id": "C_kwDOLAxyNtoAKDU3NmM2MTJmYzM0NmU4Y2NjZjgzMmE4MjRlMDczNmI1YWZkMTAzZWY",
+      "commit": {
+        "author": {
+          "name": "taotaoping",
+          "email": "taotaoping@gmail.com",
+          "date": "2025-03-10T05:16:41Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-03-10T05:16:41Z"
+        },
+        "message": "Create A_Custom_Proxy.list",
+        "tree": {
+          "sha": "7843dba3f5b6f48db810ad2e315980a72ef64e95",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/7843dba3f5b6f48db810ad2e315980a72ef64e95"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/576c612fc346e8cccf832a824e0736b5afd103ef",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJnznW5CRC1aQ7uu5UhlAAA3ggQACyFfSLS6zl1ngkxmNPXD5Kz\naH4SrxdR401azxsuO9mavEG6IWnoBAbyhKi2qu4/tYYpQw69mmWw0Qm7v7mvilut\ns5lFibKo5r7w6PQ92XZEiC2EIWxpiKkwcwgk3ouLmNQCFNTLMNBgs6m6J2v3ecrh\ng45IGALPTCQ8IozwIHCDu9aq/RWTCPkHWveT1yA0olup6XF1zrxcNWLggGnzxne/\nui3yMFt0Jq/c0VL2OWJ0p7fkCSAbQaX6kB3t/HRxQiQ5XjzD0iI+0Z9yuKhvh8Jz\njz7/OJUfDPJC+i9Cwj2x2h1/i31LQkSg0Rxm7mAwdHYAEjIDhzYEpKVXrpULhJcA\nTqetSnHtf10PCVxSssKWgDU+pnAsgVh2QBD1opf42PsA5OybBkqdSLMmcbMDVDpA\n53xieu4C8PuAbTtLI5F0Vr7uufymyKkghrB3SJjGY3mQ1Qz+tbs0lWSCrZmK14L7\nIDsGC/UQUKCYFjp/m+pUPK1Rr/Ed+7DyqhQMw8J/pYWwvRiZJWnEQU+BUBWRP9mF\nUG62JJZ9RNu+PYVRo+uGcQyX26RGp0DYNYzm57fp23xZRowF4sdnrQtYVjjgj0Qo\n2lzeXZPbaCEZ7sowlqAhXAAcREQFZbOdGce1M+kNUaPkl+zexQgySUFWkVPHtDEH\nSO325QWwLjlzp/lfdAQT\n=EtGF\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree 7843dba3f5b6f48db810ad2e315980a72ef64e95\nparent 55c8330d93ae8379f7cd82607210d225dd54c915\nauthor taotaoping <taotaoping@gmail.com> 1741583801 +0800\ncommitter GitHub <noreply@github.com> 1741583801 +0800\n\nCreate A_Custom_Proxy.list",
+          "verified_at": "2025-03-10T05:21:43Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/576c612fc346e8cccf832a824e0736b5afd103ef",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/576c612fc346e8cccf832a824e0736b5afd103ef",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/576c612fc346e8cccf832a824e0736b5afd103ef/comments",
+      "author": {
+        "login": "taotaoping",
+        "id": 5567327,
+        "node_id": "MDQ6VXNlcjU1NjczMjc=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5567327?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/taotaoping",
+        "html_url": "https://github.com/taotaoping",
+        "followers_url": "https://api.github.com/users/taotaoping/followers",
+        "following_url": "https://api.github.com/users/taotaoping/following{/other_user}",
+        "gists_url": "https://api.github.com/users/taotaoping/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/taotaoping/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/taotaoping/subscriptions",
+        "organizations_url": "https://api.github.com/users/taotaoping/orgs",
+        "repos_url": "https://api.github.com/users/taotaoping/repos",
+        "events_url": "https://api.github.com/users/taotaoping/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/taotaoping/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "55c8330d93ae8379f7cd82607210d225dd54c915",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/55c8330d93ae8379f7cd82607210d225dd54c915",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/55c8330d93ae8379f7cd82607210d225dd54c915"
+        }
+      ]
+    },
+    {
+      "sha": "7045e72527255ba22900d3486abd9be608199ea6",
+      "node_id": "C_kwDOLAxyNtoAKDcwNDVlNzI1MjcyNTViYTIyOTAwZDM0ODZhYmQ5YmU2MDgxOTllYTY",
+      "commit": {
+        "author": {
+          "name": "taotaoping",
+          "email": "120471418@qq.com",
+          "date": "2025-03-14T12:55:06Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-03-14T12:55:06Z"
+        },
+        "message": "Merge branch 'Aethersailor:main' into main",
+        "tree": {
+          "sha": "bf5f226290f91516212211f78b4fc427f12944d0",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/bf5f226290f91516212211f78b4fc427f12944d0"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/7045e72527255ba22900d3486abd9be608199ea6",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJn1CcqCRC1aQ7uu5UhlAAAsWYQAFLQFwrtTwOcNT6ZTcyjgHFG\ntAwVZE+rtVXQbkdR1TNRpsYkqGJ2AUPd9mWuQcSb/4EPmjIkVOtid1T7PJexlZ3M\nM4lce3yikWmeeM81F3KJzD6giT8NBAQ3PIKgFrM20K21G0dwy8XxXaZMJcHPZnXc\nA+06HIoBQqAbt2/HUeK59I5efkMFy/wJnzuztVd4CD2ijX5qdjcXEqsMN1YQ2jcJ\nwhOgfWbHMFI984RNco6BzORxoBMf4Z5wjvKO8R0tInQUf7H/wMx/91kupN/qyCnb\n+5ayH+ywm2boWq3wv7+hguDmE/CyBS8FU6dekThsvJ11kvOC0M6+PNSKpK5SQcT+\nTuVptrdhk5ie+Z/4N9RGcGm0mUBIzRMAZfgrhxqJzeufSlQgGTQyEPJ5p1ODqPyR\noS07AYnRZExgKa+RSEWpw/ZtZ6BEeuu8laj81NlZjPexfuKyZezINudj20pXTL7+\nvqDABoyIVidT/L/D59j/jFlH66JwnKuF1vfnHr2pRPfXt8UoPMhGDN85pGQpeaLI\nmJ8rbwOjL62QQ+yv2GF5C9omKOJr0iMAoMugD4dpeMQSS9E4xLl0JcEvn/dBV0AO\nnEk3kvA4U82Z6e63vooAq91FYbVerRdR5GflhkWL3V3Y9P5vcD90y3CFqVpNlMdM\nbn0lbc1fhGQ8wwYKvVHv\n=fvT2\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree bf5f226290f91516212211f78b4fc427f12944d0\nparent 576c612fc346e8cccf832a824e0736b5afd103ef\nparent fb9b8daca05f3fb908f83686ccd2ac592270f38b\nauthor taotaoping <120471418@qq.com> 1741956906 +0800\ncommitter GitHub <noreply@github.com> 1741956906 +0800\n\nMerge branch 'Aethersailor:main' into main\n",
+          "verified_at": "2025-03-14T12:55:34Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/7045e72527255ba22900d3486abd9be608199ea6",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/7045e72527255ba22900d3486abd9be608199ea6",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/7045e72527255ba22900d3486abd9be608199ea6/comments",
+      "author": {
+        "login": "taotaoping",
+        "id": 5567327,
+        "node_id": "MDQ6VXNlcjU1NjczMjc=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5567327?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/taotaoping",
+        "html_url": "https://github.com/taotaoping",
+        "followers_url": "https://api.github.com/users/taotaoping/followers",
+        "following_url": "https://api.github.com/users/taotaoping/following{/other_user}",
+        "gists_url": "https://api.github.com/users/taotaoping/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/taotaoping/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/taotaoping/subscriptions",
+        "organizations_url": "https://api.github.com/users/taotaoping/orgs",
+        "repos_url": "https://api.github.com/users/taotaoping/repos",
+        "events_url": "https://api.github.com/users/taotaoping/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/taotaoping/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "576c612fc346e8cccf832a824e0736b5afd103ef",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/576c612fc346e8cccf832a824e0736b5afd103ef",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/576c612fc346e8cccf832a824e0736b5afd103ef"
+        },
+        {
+          "sha": "fb9b8daca05f3fb908f83686ccd2ac592270f38b",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/fb9b8daca05f3fb908f83686ccd2ac592270f38b",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/fb9b8daca05f3fb908f83686ccd2ac592270f38b"
+        }
+      ]
+    },
+    {
+      "sha": "92b7078edce426ac2c7e36651f1446fd08f6d484",
+      "node_id": "C_kwDOLAxyNtoAKDkyYjcwNzhlZGNlNDI2YWMyYzdlMzY2NTFmMTQ0NmZkMDhmNmQ0ODQ",
+      "commit": {
+        "author": {
+          "name": "taotaoping",
+          "email": "taotaoping@gmail.com",
+          "date": "2025-03-22T05:27:21Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-03-22T05:27:21Z"
+        },
+        "message": "Update A_Custom_Direct.list",
+        "tree": {
+          "sha": "e47bb4e6ea621c7b21a4ac4a008df28011f6167b",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/e47bb4e6ea621c7b21a4ac4a008df28011f6167b"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/92b7078edce426ac2c7e36651f1446fd08f6d484",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJn3ko5CRC1aQ7uu5UhlAAAoMoQAD2SsF2tkTfhvFcQMEMK8MeX\nDLi2IBaSSLNdaEkzj+1T94zaI39RtmjukZLU7a+JpHU63Q/Em2ndwPWfsVlVU7mu\nJLiuHzP3lmOXqqGg5gRTp0hSzDGAIsP2fGcICstylwC0uuNl8mrznVKI1FZswbqL\n8aE9jo48JamY9BqEfSEjzic1G2J2WEE0wMnjQ9Qos8boFbJ4TkuDxiCO3OyJnq6p\nV900M2M2kw8v67ke//GZ/hdsAxfkTBO6cO0JIDY6hLhfMkvjhf6eYY7+ShrZiHVs\nXNPVft53APnX0vp14Ut5RDJfZTqbYjwKBO4Erk6/pl2mkB0ZZktZjN361p6yq5al\ne/h+7GLfn1sBu3kK9Jh8QsxiN56VxH628byKywfwZ0q/Mcb5qGuCBjV4QZm7OG2o\nYSE3T7Wf9DbUZvoS9Xs+vUX6GAleCPqf4Gf2MIjIcU5ObBIRuvZnlXlV1F0q5SO5\nU0gI89ukq8vK88ohHFTk8+0Ln9ICFDhzx606k2gpGYlG2XYlkKe+rzvkfW7cuSE3\niAVFCHodJgbGV2bq7N/pe+maIlcKSuGcdHOG7xvyssLPZdgU/XJxZBaV3Ph6F1bo\nZwswvc69PGL7WkcW26LXNSJO6JQokdLaJNbc8kk4bxfl9z+vTDOV9v0dRfCAD8OA\nB2/lYDp9uTgiGPGxB4E+\n=oAO7\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree e47bb4e6ea621c7b21a4ac4a008df28011f6167b\nparent 7045e72527255ba22900d3486abd9be608199ea6\nauthor taotaoping <taotaoping@gmail.com> 1742621241 +0800\ncommitter GitHub <noreply@github.com> 1742621241 +0800\n\nUpdate A_Custom_Direct.list",
+          "verified_at": "2025-03-22T05:32:23Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/92b7078edce426ac2c7e36651f1446fd08f6d484",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/92b7078edce426ac2c7e36651f1446fd08f6d484",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/92b7078edce426ac2c7e36651f1446fd08f6d484/comments",
+      "author": {
+        "login": "taotaoping",
+        "id": 5567327,
+        "node_id": "MDQ6VXNlcjU1NjczMjc=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5567327?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/taotaoping",
+        "html_url": "https://github.com/taotaoping",
+        "followers_url": "https://api.github.com/users/taotaoping/followers",
+        "following_url": "https://api.github.com/users/taotaoping/following{/other_user}",
+        "gists_url": "https://api.github.com/users/taotaoping/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/taotaoping/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/taotaoping/subscriptions",
+        "organizations_url": "https://api.github.com/users/taotaoping/orgs",
+        "repos_url": "https://api.github.com/users/taotaoping/repos",
+        "events_url": "https://api.github.com/users/taotaoping/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/taotaoping/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "7045e72527255ba22900d3486abd9be608199ea6",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/7045e72527255ba22900d3486abd9be608199ea6",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/7045e72527255ba22900d3486abd9be608199ea6"
+        }
+      ]
+    },
+    {
+      "sha": "fc2fe1a3bdba2b889f43aa2bbdca1192d362e4d3",
+      "node_id": "C_kwDOLAxyNtoAKGZjMmZlMWEzYmRiYTJiODg5ZjQzYWEyYmJkY2ExMTkyZDM2MmU0ZDM",
+      "commit": {
+        "author": {
+          "name": "taotaoping",
+          "email": "120471418@qq.com",
+          "date": "2025-03-22T05:27:41Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-03-22T05:27:41Z"
+        },
+        "message": "Merge branch 'Aethersailor:main' into main",
+        "tree": {
+          "sha": "e4263e7bdc735b4590104ed50faab9596bfff008",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/e4263e7bdc735b4590104ed50faab9596bfff008"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/fc2fe1a3bdba2b889f43aa2bbdca1192d362e4d3",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJn3kpNCRC1aQ7uu5UhlAAA3uUQAASNZqQ0ulpEKm7L006sOrV4\nZsAr15xX4bBukZ0uGlG5hhDpAm3mBtcg2dvBZBDH8OFdWWI0AFFYnk5JYu8+s2yU\nhlyxzKIVrX6ctYNDOxfQsiYoLxBOIGl6BZyGK4RXsEsQHkUy7czsapACfYO9KVSN\nRmZ60XgsZmDkn+eVQM5MbfGjuHaE2boo3QBBqC9yZVJM5mezHG3qxBOVk1hVF8Ow\nHCJEiygqe87fzELDGJazPBIgLMlDLgI0VaUgZ5tVILUWkUftsGc2negZQLx/9e1n\nzJZRFX7vDWlYWH7sFV+pl99Mh3XV9iXOTyy0Bv7kk1/pFPNT/zHbEta17VpO6xtm\nAtklkLoDlRXVj+W8wOevZglliZzmRlFt9T2/ZWx7mQ/Kkqu/Ma1FGH9Tkjc9ui7A\ni1C+sMNsY1PRTCIaISpZ4ydu8VCK1rWCaCtgLMCC49wPC0TPB7e6TbfXEhy6VMhZ\n8RafGCDtq4qCgw/GFTiQXe5q4wrvEhibmtOly/pL61Ig0Q4UKY32p9J9rGf6ngmB\nkjU9q/J+pkfeo12rTDun/hnaymLW92XTy6TkKzXPWD1ySS0Hto3O5+SkrncbjInl\nvoCJSXFwzwzizk/mnzX+cProM3RVJNHIRNtTEIOniJRe2p7dEMS6v+wBFMxwnouD\nOJiQWXozqOn4NOXfBVOi\n=UCO+\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree e4263e7bdc735b4590104ed50faab9596bfff008\nparent 92b7078edce426ac2c7e36651f1446fd08f6d484\nparent 13718f39240bb3f288dd0de851080f4e9d9967d3\nauthor taotaoping <120471418@qq.com> 1742621261 +0800\ncommitter GitHub <noreply@github.com> 1742621261 +0800\n\nMerge branch 'Aethersailor:main' into main\n",
+          "verified_at": "2025-03-22T05:32:43Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/fc2fe1a3bdba2b889f43aa2bbdca1192d362e4d3",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/fc2fe1a3bdba2b889f43aa2bbdca1192d362e4d3",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/fc2fe1a3bdba2b889f43aa2bbdca1192d362e4d3/comments",
+      "author": {
+        "login": "taotaoping",
+        "id": 5567327,
+        "node_id": "MDQ6VXNlcjU1NjczMjc=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5567327?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/taotaoping",
+        "html_url": "https://github.com/taotaoping",
+        "followers_url": "https://api.github.com/users/taotaoping/followers",
+        "following_url": "https://api.github.com/users/taotaoping/following{/other_user}",
+        "gists_url": "https://api.github.com/users/taotaoping/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/taotaoping/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/taotaoping/subscriptions",
+        "organizations_url": "https://api.github.com/users/taotaoping/orgs",
+        "repos_url": "https://api.github.com/users/taotaoping/repos",
+        "events_url": "https://api.github.com/users/taotaoping/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/taotaoping/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "92b7078edce426ac2c7e36651f1446fd08f6d484",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/92b7078edce426ac2c7e36651f1446fd08f6d484",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/92b7078edce426ac2c7e36651f1446fd08f6d484"
+        },
+        {
+          "sha": "13718f39240bb3f288dd0de851080f4e9d9967d3",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/13718f39240bb3f288dd0de851080f4e9d9967d3",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/13718f39240bb3f288dd0de851080f4e9d9967d3"
+        }
+      ]
+    },
+    {
+      "sha": "c69f0017c804c95721f3d45289d0c998077d2412",
+      "node_id": "C_kwDOLAxyNtoAKGM2OWYwMDE3YzgwNGM5NTcyMWYzZDQ1Mjg5ZDBjOTk4MDc3ZDI0MTI",
+      "commit": {
+        "author": {
+          "name": "taotaoping",
+          "email": "120471418@qq.com",
+          "date": "2025-03-25T15:04:02Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-03-25T15:04:02Z"
+        },
+        "message": "Merge branch 'Aethersailor:main' into main",
+        "tree": {
+          "sha": "9e3c314cb52b89f10377ae577d2f10ed3c0f8f54",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/9e3c314cb52b89f10377ae577d2f10ed3c0f8f54"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/c69f0017c804c95721f3d45289d0c998077d2412",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJn4sXiCRC1aQ7uu5UhlAAA/zUQAEdQe2GzLAGjvObLdGwWOFYz\n3kTQcTdcFHuNlAecnNRdZVyRpXN5tYdLI6XtHdBKKtdxlC/DAy3keWOcynHnyeEW\nzVekBrngFlvRkJKaeDzEayP+rNMMj/1L3zXQRjFvO2TDilhRi+Zk1Qh07sgi8joD\nXdOvJNwX+BfYDnZBwIKhv+D+n+wxSpXie8veEaFIbMESitsT5XSFc3dPtetGjnv4\nIgqACeyzpdGA/fxTY6PB8GL4uNKTjyVX3ntVm8mEKOjqPppKL+CWLZsxvTc8mHPx\nQ2i51l5xyVBhdZvx1KRjTR4IiRJ8d+PriwCR6ie/peuMaP5rAdfYBdKDMFp+9hIL\nX7uQ7Ph0OqPoYn6vlAX5FlDj8NWfF3k4SJ/KHXUXG4SyO5j1e2KpxNOekMPBhRzn\nIr0aidfoLG0eDxxfysRwrPsC9F6W/bAhaYrAH16HJlzQbgYxJlne4EsU/WlHqBQo\n8GTwW4MlFJJUtauCpvhqoMz1BXMLUSef5dVHol9bP3XEMPkkw9GzZ9UfW+B9Y7tG\n3+UNX0Mnnbx7hAdBXHIgwBQk0n/D3TWFUbwdbeHgEq8deTLidAfi7VXfSKzwe92f\nLMeLixZgOQQ7II08yIvUUFb0hPWaciJEi4l6AgB1B829xqn0Dz56i1Yxn2P4IdOK\nqNDV+PK4EZXXxqx+qt4F\n=ehwj\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree 9e3c314cb52b89f10377ae577d2f10ed3c0f8f54\nparent fc2fe1a3bdba2b889f43aa2bbdca1192d362e4d3\nparent a20f41a9487f5443a9b0a8f1f960a3b2b93b9a7d\nauthor taotaoping <120471418@qq.com> 1742915042 +0800\ncommitter GitHub <noreply@github.com> 1742915042 +0800\n\nMerge branch 'Aethersailor:main' into main\n",
+          "verified_at": "2025-03-25T15:09:04Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/c69f0017c804c95721f3d45289d0c998077d2412",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/c69f0017c804c95721f3d45289d0c998077d2412",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/c69f0017c804c95721f3d45289d0c998077d2412/comments",
+      "author": {
+        "login": "taotaoping",
+        "id": 5567327,
+        "node_id": "MDQ6VXNlcjU1NjczMjc=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5567327?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/taotaoping",
+        "html_url": "https://github.com/taotaoping",
+        "followers_url": "https://api.github.com/users/taotaoping/followers",
+        "following_url": "https://api.github.com/users/taotaoping/following{/other_user}",
+        "gists_url": "https://api.github.com/users/taotaoping/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/taotaoping/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/taotaoping/subscriptions",
+        "organizations_url": "https://api.github.com/users/taotaoping/orgs",
+        "repos_url": "https://api.github.com/users/taotaoping/repos",
+        "events_url": "https://api.github.com/users/taotaoping/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/taotaoping/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "fc2fe1a3bdba2b889f43aa2bbdca1192d362e4d3",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/fc2fe1a3bdba2b889f43aa2bbdca1192d362e4d3",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/fc2fe1a3bdba2b889f43aa2bbdca1192d362e4d3"
+        },
+        {
+          "sha": "a20f41a9487f5443a9b0a8f1f960a3b2b93b9a7d",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/a20f41a9487f5443a9b0a8f1f960a3b2b93b9a7d",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/a20f41a9487f5443a9b0a8f1f960a3b2b93b9a7d"
+        }
+      ]
+    },
+    {
+      "sha": "7d7ebe0f4ec36712a2711fb6d914d684865a0b82",
+      "node_id": "C_kwDOLAxyNtoAKDdkN2ViZTBmNGVjMzY3MTJhMjcxMWZiNmQ5MTRkNjg0ODY1YTBiODI",
+      "commit": {
+        "author": {
+          "name": "taotaoping",
+          "email": "120471418@qq.com",
+          "date": "2025-03-26T13:39:54Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-03-26T13:39:54Z"
+        },
+        "message": "Merge branch 'Aethersailor:main' into main",
+        "tree": {
+          "sha": "cb175098501194eaa0e6db593f14d3afd74177cf",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/cb175098501194eaa0e6db593f14d3afd74177cf"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/7d7ebe0f4ec36712a2711fb6d914d684865a0b82",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJn5AOqCRC1aQ7uu5UhlAAAIWcQAKySdBpeFQkttT2tTV+if7JT\nSCnI1YFBF3cBRGHtamTKwF+t9xnjWW2o1rmAG53MGxdoYIoWNlAzyoyvbswwPQgZ\nBAfcLHjRvBIFSErD/HToRZSssjiGhN93BdD4nX7rk6rFfH62SuGcf5/+J8fCqFYC\nvSJYL/+Cur+JH/hEEvMFwJr0EugwCdzFmCUkJOr3xL62KgXtNIdF59G+tlzLWxLL\nsxZlGIQQ0u2MT7dTYgwHiPpmJcwyViD0uhNotvNJrv0x4FsYbrG0FmJch+dhmFJ1\nNhiu0NmChiZS7pD4Mj94Z0WJPzfzwurf9VNYLAyTGnNZsPKR7uShhdfyERx2bOK8\n8PZ/N7n414ufUeanN1Ul+IeinYG+gpWEwWzu/bEeaKHqEFo8hbdPMBmrSzJhUfr5\nsrlmQWZ/y3iVEt50YbrNFDM66N2khvyeDTcdqQ0rwUvjF+U5ie+9ubA3BYMpFqjv\n+v203GAICeAHW4lL2gucBKHvy+m+tLyd5BOMq56jbCarOxD+/e/qidJwL5KXDDum\nL7szE/wa8qjz3FbKb4ajlcN4URkYDIr9bpECkJN/QRTbH/eITY9IGXHXWij5clsb\nRiZiWdyIUl4uJABUa2ygcJsnk/N/PbyAxJRGokT5Z9wK4XvAHqCvRJUgBgvG2Rct\n+i3OK/dzSjZbwH/bh/zG\n=ntkE\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree cb175098501194eaa0e6db593f14d3afd74177cf\nparent c69f0017c804c95721f3d45289d0c998077d2412\nparent d8fb01280aa9ec9ae3b0266a176d65918c99beb0\nauthor taotaoping <120471418@qq.com> 1742996394 +0800\ncommitter GitHub <noreply@github.com> 1742996394 +0800\n\nMerge branch 'Aethersailor:main' into main\n",
+          "verified_at": "2025-03-26T13:44:56Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/7d7ebe0f4ec36712a2711fb6d914d684865a0b82",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/7d7ebe0f4ec36712a2711fb6d914d684865a0b82",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/7d7ebe0f4ec36712a2711fb6d914d684865a0b82/comments",
+      "author": {
+        "login": "taotaoping",
+        "id": 5567327,
+        "node_id": "MDQ6VXNlcjU1NjczMjc=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5567327?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/taotaoping",
+        "html_url": "https://github.com/taotaoping",
+        "followers_url": "https://api.github.com/users/taotaoping/followers",
+        "following_url": "https://api.github.com/users/taotaoping/following{/other_user}",
+        "gists_url": "https://api.github.com/users/taotaoping/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/taotaoping/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/taotaoping/subscriptions",
+        "organizations_url": "https://api.github.com/users/taotaoping/orgs",
+        "repos_url": "https://api.github.com/users/taotaoping/repos",
+        "events_url": "https://api.github.com/users/taotaoping/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/taotaoping/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "c69f0017c804c95721f3d45289d0c998077d2412",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/c69f0017c804c95721f3d45289d0c998077d2412",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/c69f0017c804c95721f3d45289d0c998077d2412"
+        },
+        {
+          "sha": "d8fb01280aa9ec9ae3b0266a176d65918c99beb0",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/d8fb01280aa9ec9ae3b0266a176d65918c99beb0",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/d8fb01280aa9ec9ae3b0266a176d65918c99beb0"
+        }
+      ]
+    },
+    {
+      "sha": "21442d39d4486c3d0f54e30227573d80a920e84c",
+      "node_id": "C_kwDOLAxyNtoAKDIxNDQyZDM5ZDQ0ODZjM2QwZjU0ZTMwMjI3NTczZDgwYTkyMGU4NGM",
+      "commit": {
+        "author": {
+          "name": "taotaoping",
+          "email": "120471418@qq.com",
+          "date": "2025-03-26T13:57:43Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-03-26T13:57:43Z"
+        },
+        "message": "Merge branch 'Aethersailor:main' into main",
+        "tree": {
+          "sha": "22e6a644408974968eb9109ef1b037f20d5c903b",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/22e6a644408974968eb9109ef1b037f20d5c903b"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/21442d39d4486c3d0f54e30227573d80a920e84c",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJn5AfXCRC1aQ7uu5UhlAAAzq4QACyBNpR95qRsjZKNdFkFYC9Q\nNEcdp5ieEBiucRnTi24JHaxegnYW30fGqNBzJTUVEUw5uih0cl1xs4qc499Ixexe\n9EYOESeMJlWtihZi5giAd9LOO7oyCDY3yCD4Tzhc/uXs7OxC6OnZ9AilyvEkJao7\nhJ9Uccfhh9ddIwZ6u/S1MDmj+RwDSezZR0TBrakTAgRcFe8Yt3weWfuYD33BGWoj\nuZbtGyepox6oKVuhElcQRGQelfUbNBxU1yHwEGNEOEH914nBjHZJmlXfzpVVcBDQ\nntvv7fNQaheT2Qiaw/PnkGCFwSWXxRtGJkxwzCl+6rNBHuKUen6iXqSdF4liCnBA\nbFYRbyBk4UAqE7hsU3RJ6h2fJipQomyjOBnnZkcvagFUmLf1Z3k1efZ85kFm1ReT\nkK0MkKvsmBMGw9tGpuD+xEpc+yTbPtZlTKGfOrYzkK5TNVr8rPfzO0w3+fJREOgj\nMQjaq6aI0PPcY9XHSfrvq6hf5fozIENzMy3jPXqzCrpD+cY2/sfHFUNYY+w8NzZS\n88LjGYAXbfPPFuzWL6/rppgR5WFUVpWdVcCuVF333pe9zWYR72+I4IdHf4lrdQGg\nbOm4O3FnCQmuJbIwTcpsQRvn+rfa7C6H5DlD32MidWjmYFEd/x1BNfQRgnXRJcrL\nW+qbGxgrqFDqeW7nkbrO\n=WBAO\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree 22e6a644408974968eb9109ef1b037f20d5c903b\nparent 7d7ebe0f4ec36712a2711fb6d914d684865a0b82\nparent dc326b7422c9ef33403e9c374aa4fe17c08ac2a3\nauthor taotaoping <120471418@qq.com> 1742997463 +0800\ncommitter GitHub <noreply@github.com> 1742997463 +0800\n\nMerge branch 'Aethersailor:main' into main\n",
+          "verified_at": "2025-03-26T14:02:45Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/21442d39d4486c3d0f54e30227573d80a920e84c",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/21442d39d4486c3d0f54e30227573d80a920e84c",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/21442d39d4486c3d0f54e30227573d80a920e84c/comments",
+      "author": {
+        "login": "taotaoping",
+        "id": 5567327,
+        "node_id": "MDQ6VXNlcjU1NjczMjc=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5567327?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/taotaoping",
+        "html_url": "https://github.com/taotaoping",
+        "followers_url": "https://api.github.com/users/taotaoping/followers",
+        "following_url": "https://api.github.com/users/taotaoping/following{/other_user}",
+        "gists_url": "https://api.github.com/users/taotaoping/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/taotaoping/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/taotaoping/subscriptions",
+        "organizations_url": "https://api.github.com/users/taotaoping/orgs",
+        "repos_url": "https://api.github.com/users/taotaoping/repos",
+        "events_url": "https://api.github.com/users/taotaoping/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/taotaoping/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "7d7ebe0f4ec36712a2711fb6d914d684865a0b82",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/7d7ebe0f4ec36712a2711fb6d914d684865a0b82",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/7d7ebe0f4ec36712a2711fb6d914d684865a0b82"
+        },
+        {
+          "sha": "dc326b7422c9ef33403e9c374aa4fe17c08ac2a3",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/dc326b7422c9ef33403e9c374aa4fe17c08ac2a3",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/dc326b7422c9ef33403e9c374aa4fe17c08ac2a3"
+        }
+      ]
+    },
+    {
+      "sha": "4686eb41a2b44209edb2e0e86473f5694fc2b116",
+      "node_id": "C_kwDOLAxyNtoAKDQ2ODZlYjQxYTJiNDQyMDllZGIyZTBlODY0NzNmNTY5NGZjMmIxMTY",
+      "commit": {
+        "author": {
+          "name": "taotaoping",
+          "email": "taotaoping@gmail.com",
+          "date": "2025-03-26T14:00:14Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-03-26T14:00:14Z"
+        },
+        "message": "Update Custom_Clash.ini",
+        "tree": {
+          "sha": "935f4194409f34542290a1abf1e762433ea5526b",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/935f4194409f34542290a1abf1e762433ea5526b"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/4686eb41a2b44209edb2e0e86473f5694fc2b116",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJn5AhuCRC1aQ7uu5UhlAAArZMQAIBQ3CoA+ZR/qSQjLdWUTPvL\nCND82lXBH7IlvMU6vMC/WBRWLjgm1jxZJPkdmTOg8zuGw/qO0Sp+d771ztJjsUVV\nO5JwxOv0hEIeWvqHXxC70Yu8zQTORY1Hm6JVS6CIzWGUraF+hhOmc7vZMFLr8G/T\nJoJuUtc83knzodXVyw7SZTLhe2LXGo9ndztszuRUZo29RSz5xFIWIwkcOFJ5y8ap\nemv77yleykxZ6zUYE1OoXBW86w/0CFQ97WbvipilPaB4BJTSh1A+XeVPDyqW9wmD\nFIYH7JQoVPmdDyWB42VVG+rUj4u8AKlYl5UY9TVRn4X2quZgSYqXEKmzySpaGzki\nNJNCs4xGww4LUN2VO2a+CyMWCoQpSAMFqlJA5mmDsent+zH9NBSMm1gn4ZosBbOL\nEMbLRwFaNnQbGPHvWdKq2ZQA7enzBdyKj2vaQx+zPmHj1U3fdGUgmlgV356PVw8p\nCTH471lBW6VZOZsVCByds/vX+qx6bRhMgC7dzvi0fFp6Hc3C1YrZ1IuGngg6ly0+\n6PMm+w5hKOrhzBM5ip/jRxARmG9jPgUlKAE61IjwuuuJKswHBz4/jckg9ZWCVKeS\nz7ZMrvqOWA0UZ1Py7AqeWI15hSrxO0BKEX0mcaeS5XDX5kmf+i8qUWPCwHq8TiHg\nImsL2UwAojaxAlsJeCtf\n=RjrA\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree 935f4194409f34542290a1abf1e762433ea5526b\nparent 21442d39d4486c3d0f54e30227573d80a920e84c\nauthor taotaoping <taotaoping@gmail.com> 1742997614 +0800\ncommitter GitHub <noreply@github.com> 1742997614 +0800\n\nUpdate Custom_Clash.ini",
+          "verified_at": "2025-03-26T14:05:17Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/4686eb41a2b44209edb2e0e86473f5694fc2b116",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/4686eb41a2b44209edb2e0e86473f5694fc2b116",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/4686eb41a2b44209edb2e0e86473f5694fc2b116/comments",
+      "author": {
+        "login": "taotaoping",
+        "id": 5567327,
+        "node_id": "MDQ6VXNlcjU1NjczMjc=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5567327?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/taotaoping",
+        "html_url": "https://github.com/taotaoping",
+        "followers_url": "https://api.github.com/users/taotaoping/followers",
+        "following_url": "https://api.github.com/users/taotaoping/following{/other_user}",
+        "gists_url": "https://api.github.com/users/taotaoping/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/taotaoping/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/taotaoping/subscriptions",
+        "organizations_url": "https://api.github.com/users/taotaoping/orgs",
+        "repos_url": "https://api.github.com/users/taotaoping/repos",
+        "events_url": "https://api.github.com/users/taotaoping/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/taotaoping/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "21442d39d4486c3d0f54e30227573d80a920e84c",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/21442d39d4486c3d0f54e30227573d80a920e84c",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/21442d39d4486c3d0f54e30227573d80a920e84c"
+        }
+      ]
+    },
+    {
+      "sha": "2e2c1781374d599817da9128ad90c7d9c4dc239a",
+      "node_id": "C_kwDOLAxyNtoAKDJlMmMxNzgxMzc0ZDU5OTgxN2RhOTEyOGFkOTBjN2Q5YzRkYzIzOWE",
+      "commit": {
+        "author": {
+          "name": "taotaoping",
+          "email": "120471418@qq.com",
+          "date": "2025-03-27T12:31:50Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-03-27T12:31:50Z"
+        },
+        "message": "Merge branch 'main' into main",
+        "tree": {
+          "sha": "9e60588975e0cda416b246ae353ff5061bb2dbb5",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/9e60588975e0cda416b246ae353ff5061bb2dbb5"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/2e2c1781374d599817da9128ad90c7d9c4dc239a",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJn5UU2CRC1aQ7uu5UhlAAAgX8QADbDEzKBVP+D7nDauUtMJE1o\nQmAoMLcLuQQ884da1OtcVmn/m/bSRb3nmc8dty7CXPKzAgZDxaY46KRDLa9UljXw\nZ1S+UiPOsZgaD/X/dHL4nkx3dnRg8F2LhdqSvvzTmrg9R7wpPNe8/nxNk4pHKuuf\npdIwfP9eLfo2+e3Ayrhq4kV9pIbsR8aJbQZvo68Hy/uMn1o4jiaeZ1zuGnwfeHBp\nhbvLoIJ7Qa99xfZJREWlSgNsTcgpgokBzxHcu9ssV78YEvc0qW5pT8uUxlULb4ef\ndAFlVP3O5Mf1ZWafBLQhjkhDsn1gnnTq1cENEIZqAP3TzbT08K1Z1LVTOpQMekGz\nseEcJGXtqkxVqwVPkj+B9vG7DHUCkXNMGxXAScf6g1X9UcJC7TaIa4CD1fD6AFbK\nJYuLzFgq5+gVBu0j6LDNpwDQEEDLzQNbg/n1YuLcNgGyt9yxdKMFSKO+JVBDMp3A\nQGaphbr51TqgIJe/WjHIDhXbsh9yRGpOroy0MB9oR/5J9elxDaI/UGST/CHLo352\nEDKzCpCPsFYI4FSe3X3ADhjH2/bq5IzZXySUpy9YL8HKhZSNl76ZGkJ+qVu7h6GN\nHNQpiODUJ0m/cWAEJk1o7RO1EglZkNkJZ64F9sArcRYPD9SbHeqjxZV14ODvPIkO\nqfrjDxBYpDFQ4ORO2QI2\n=iFZu\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree 9e60588975e0cda416b246ae353ff5061bb2dbb5\nparent 4686eb41a2b44209edb2e0e86473f5694fc2b116\nparent 52df600be078accdf09155a013665e7e8fba04c2\nauthor taotaoping <120471418@qq.com> 1743078710 +0800\ncommitter GitHub <noreply@github.com> 1743078710 +0800\n\nMerge branch 'main' into main",
+          "verified_at": "2025-03-27T12:31:53Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/2e2c1781374d599817da9128ad90c7d9c4dc239a",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/2e2c1781374d599817da9128ad90c7d9c4dc239a",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/2e2c1781374d599817da9128ad90c7d9c4dc239a/comments",
+      "author": {
+        "login": "taotaoping",
+        "id": 5567327,
+        "node_id": "MDQ6VXNlcjU1NjczMjc=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5567327?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/taotaoping",
+        "html_url": "https://github.com/taotaoping",
+        "followers_url": "https://api.github.com/users/taotaoping/followers",
+        "following_url": "https://api.github.com/users/taotaoping/following{/other_user}",
+        "gists_url": "https://api.github.com/users/taotaoping/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/taotaoping/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/taotaoping/subscriptions",
+        "organizations_url": "https://api.github.com/users/taotaoping/orgs",
+        "repos_url": "https://api.github.com/users/taotaoping/repos",
+        "events_url": "https://api.github.com/users/taotaoping/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/taotaoping/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "4686eb41a2b44209edb2e0e86473f5694fc2b116",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/4686eb41a2b44209edb2e0e86473f5694fc2b116",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/4686eb41a2b44209edb2e0e86473f5694fc2b116"
+        },
+        {
+          "sha": "52df600be078accdf09155a013665e7e8fba04c2",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/52df600be078accdf09155a013665e7e8fba04c2",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/52df600be078accdf09155a013665e7e8fba04c2"
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "sha": "0cdea3b22a13103608116f3d8c93d366082a7bc6",
+      "filename": "cfg/Custom_Clash.ini",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "changes": 2,
+      "blob_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/2e2c1781374d599817da9128ad90c7d9c4dc239a/cfg%2FCustom_Clash.ini",
+      "raw_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/raw/2e2c1781374d599817da9128ad90c7d9c4dc239a/cfg%2FCustom_Clash.ini",
+      "contents_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/contents/cfg%2FCustom_Clash.ini?ref=2e2c1781374d599817da9128ad90c7d9c4dc239a",
+      "patch": "@@ -14,6 +14,8 @@\n ;以下规则，按照从上往下的顺序遍历，优先命中上位规则，规则重复无影响\n ;修改顺序会影响分流效果\n \n+ruleset=🎯 全球直连,https://raw.githubusercontent.com/taotaoping/Custom_OpenClash_Rules/main/rule/A_Custom_Direct.list,28800\n+ruleset=🚀 手动选择,https://raw.githubusercontent.com/taotaoping/Custom_OpenClash_Rules/main/rule/A_Custom_Proxy.list,28800\n ruleset=🎯 全球直连,[]GEOSITE,private\n ruleset=🎯 全球直连,https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Custom_Direct.list,28800\n ruleset=🚀 手动选择,https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Custom_Proxy.list,28800"
+    },
+    {
+      "sha": "0c5284a1f27556ba6b9a7899a79b044e0f145330",
+      "filename": "rule/A_Custom_Direct.list",
+      "status": "added",
+      "additions": 16,
+      "deletions": 0,
+      "changes": 16,
+      "blob_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/2e2c1781374d599817da9128ad90c7d9c4dc239a/rule%2FA_Custom_Direct.list",
+      "raw_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/raw/2e2c1781374d599817da9128ad90c7d9c4dc239a/rule%2FA_Custom_Direct.list",
+      "contents_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/contents/rule%2FA_Custom_Direct.list?ref=2e2c1781374d599817da9128ad90c7d9c4dc239a",
+      "patch": "@@ -0,0 +1,16 @@\n+# NAME: Custom_Direct\n+# AUTHOR: Aethersailor\n+# REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules\n+# 强制直连域名列表，来自个人收集\n+# 此规则文件中的域名会定期 PR 至 Geosite 数据库，并删除已被 Geosite 收录的域名，因此请在支持 Geosite 的软件（如 OpenClash）中使用。\n+\n+\n+DOMAIN-SUFFIX,micu.hk\n+DOMAIN-SUFFIX,hxd.as174.de\n+DOMAIN-SUFFIX,emby.69yun69.com\n+DOMAIN-SUFFIX,entry.zox.show\n+DOMAIN-SUFFIX,meoof-pet.com\n+\n+\n+\n+# 更多已被收录的域名，此处未做保留"
+    },
+    {
+      "sha": "f68287bcc1795edfcec9e21b1d1cedaaf6b41f3e",
+      "filename": "rule/A_Custom_Proxy.list",
+      "status": "added",
+      "additions": 7,
+      "deletions": 0,
+      "changes": 7,
+      "blob_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/2e2c1781374d599817da9128ad90c7d9c4dc239a/rule%2FA_Custom_Proxy.list",
+      "raw_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/raw/2e2c1781374d599817da9128ad90c7d9c4dc239a/rule%2FA_Custom_Proxy.list",
+      "contents_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/contents/rule%2FA_Custom_Proxy.list?ref=2e2c1781374d599817da9128ad90c7d9c4dc239a",
+      "patch": "@@ -0,0 +1,7 @@\n+# NAME: Custom_Proxy\n+# AUTHOR: Aethersailor\n+# REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules\n+# 强制代理列表，来自个人收集\n+\n+\n+# DOMAIN-SUFFIX,services.googleapis.cn"
+    }
+  ]
+}

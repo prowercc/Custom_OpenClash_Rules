@@ -1,0 +1,21 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4AcjBX",
+    "number": 85,
+    "title": "关于 Google Play 更新问题",
+    "body": "目前规则对于涉及 Google Play 的相关CN域名，是根据前期 issue 反馈情况，设定为强制走节点进行代理。\n但似乎这样设置反而导致部分用户的 Google Play 更新出现问题（比如一直转圈）。\n这似乎和当地网络以及节点的网络有关。\n相关规则已经更新为，全部 Google Play 相关域名均强制走节点进行代理。\n如遇到 Google Play 更新问题，建议结合“绕过指定区域黑名单”功能（分别位于“流量控制”和“IPv6”两个设置页面下），自行对相关域名是否直连进行干预。\n\n域名添加进黑名单，即为进入内核并强制走节点，反之则为绕过内核并直连。",
+    "bodyHTML": "<p dir=\"auto\">目前规则对于涉及 Google Play 的相关CN域名，是根据前期 issue 反馈情况，设定为强制走节点进行代理。<br>\n但似乎这样设置反而导致部分用户的 Google Play 更新出现问题（比如一直转圈）。<br>\n这似乎和当地网络以及节点的网络有关。<br>\n相关规则已经更新为，全部 Google Play 相关域名均强制走节点进行代理。<br>\n如遇到 Google Play 更新问题，建议结合“绕过指定区域黑名单”功能（分别位于“流量控制”和“IPv6”两个设置页面下），自行对相关域名是否直连进行干预。</p>\n<p dir=\"auto\">域名添加进黑名单，即为进入内核并强制走节点，反之则为绕过内核并直连。</p>",
+    "createdAt": "2024-11-14T15:46:29Z",
+    "updatedAt": "2024-11-14T15:51:05Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/85",
+    "author": {
+      "login": "Aethersailor"
+    },
+    "category": {
+      "name": "Announcements",
+      "slug": "announcements"
+    }
+  },
+  "comments": []
+}

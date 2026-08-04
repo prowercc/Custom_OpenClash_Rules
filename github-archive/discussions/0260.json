@@ -1,0 +1,21 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4Agsi9",
+    "number": 260,
+    "title": "重要更新：模板与订阅转换服务",
+    "body": "### 1. 订阅转换后端更新\r\n\r\n本项目订阅转换后端服务已完整支持 Smart 策略组的转换功能，并支持在模板中自定义 Smart 策略组的全部参数。\r\n\r\n默认值如下：\r\n```\r\nuselightgbm=true // 默认启用 OpenClash 作者提供的 LightGBM 模型\r\n\r\ncollectdata=false // 默认禁用收集训练数据\r\n\r\nstrategy=sticky-sessions // 默认策略 sticky-sessions\r\n\r\npolicy-priority=\"\" // 默认自定义权重为空\r\n```\r\n\r\n由于我没有使用 Smart 功能，所以具体使用方法不做教学。 \r\n\r\n可以直接使用默认设置，也可以修改模板或配置文件，开启数据收集研究如何收集数据训练模型。\r\n\r\n还是那句话，优质机场可以不折腾这个功能\r\n\r\n### 2. 增加 Smart 模板\r\n\r\n所有 Smart 模板均从普通模板同步而来，唯一区别是 url-test 测速策略组全部替换为 Smart 策略组\r\n\r\n文件名如下：\r\n```\r\nCustom_Clash_Smart.ini\r\nCustom_Clash_Smart_Full.ini\r\nCustom_Clash_Smart_GFW.ini\r\nCustom_Clash_Smart_Lite.ini\r\n```\r\n\r\n非 Smart 内核用户，请勿使用 Smart 模板！\r\n",
+    "bodyHTML": "<h3 dir=\"auto\">1. 订阅转换后端更新</h3>\n<p dir=\"auto\">本项目订阅转换后端服务已完整支持 Smart 策略组的转换功能，并支持在模板中自定义 Smart 策略组的全部参数。</p>\n<p dir=\"auto\">默认值如下：</p>\n<div class=\"snippet-clipboard-content notranslate position-relative overflow-auto\" data-snippet-clipboard-copy-content=\"uselightgbm=true // 默认启用 OpenClash 作者提供的 LightGBM 模型\n\ncollectdata=false // 默认禁用收集训练数据\n\nstrategy=sticky-sessions // 默认策略 sticky-sessions\n\npolicy-priority=&quot;&quot; // 默认自定义权重为空\"><pre class=\"notranslate\"><code class=\"notranslate\">uselightgbm=true // 默认启用 OpenClash 作者提供的 LightGBM 模型\n\ncollectdata=false // 默认禁用收集训练数据\n\nstrategy=sticky-sessions // 默认策略 sticky-sessions\n\npolicy-priority=\"\" // 默认自定义权重为空\n</code></pre></div>\n<p dir=\"auto\">由于我没有使用 Smart 功能，所以具体使用方法不做教学。</p>\n<p dir=\"auto\">可以直接使用默认设置，也可以修改模板或配置文件，开启数据收集研究如何收集数据训练模型。</p>\n<p dir=\"auto\">还是那句话，优质机场可以不折腾这个功能</p>\n<h3 dir=\"auto\">2. 增加 Smart 模板</h3>\n<p dir=\"auto\">所有 Smart 模板均从普通模板同步而来，唯一区别是 url-test 测速策略组全部替换为 Smart 策略组</p>\n<p dir=\"auto\">文件名如下：</p>\n<div class=\"snippet-clipboard-content notranslate position-relative overflow-auto\" data-snippet-clipboard-copy-content=\"Custom_Clash_Smart.ini\nCustom_Clash_Smart_Full.ini\nCustom_Clash_Smart_GFW.ini\nCustom_Clash_Smart_Lite.ini\"><pre class=\"notranslate\"><code class=\"notranslate\">Custom_Clash_Smart.ini\nCustom_Clash_Smart_Full.ini\nCustom_Clash_Smart_GFW.ini\nCustom_Clash_Smart_Lite.ini\n</code></pre></div>\n<p dir=\"auto\">非 Smart 内核用户，请勿使用 Smart 模板！</p>",
+    "createdAt": "2025-07-12T13:39:58Z",
+    "updatedAt": "2025-07-12T14:19:48Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/260",
+    "author": {
+      "login": "Aethersailor"
+    },
+    "category": {
+      "name": "Announcements",
+      "slug": "announcements"
+    }
+  },
+  "comments": []
+}

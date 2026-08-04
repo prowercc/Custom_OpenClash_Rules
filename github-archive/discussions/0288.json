@@ -1,0 +1,58 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4AhmVq",
+    "number": 288,
+    "title": "这是咋了",
+    "body": "Parse config error: rules[1] [GEOIP,private,🎯 全球直连,no-resolve] error: can't download GeoIP.dat: Get \\\"https://testingcf.jsdelivr.net/gh/Loyalsoldier/v2ray-rules-dat@release/geoip.dat\\\": dns resolve failed: couldn't find ip\"\r\n2025-08-28 01:46:41 level=error msg=\"can't initial GeoIP: can't download GeoIP.dat: Get \\\"https://testingcf.jsdelivr.net/gh/Loyalsoldier/v2ray-rules-dat@release/geoip.dat\\\": dns resolve failed: couldn't find ip\"\r\n2025-08-28 01:46:36 level=info msg=\"Can't find GeoIP.dat, start download\"",
+    "bodyHTML": "<p dir=\"auto\">Parse config error: rules[1] [GEOIP,private,🎯 全球直连,no-resolve] error: can't download GeoIP.dat: Get \"<a href=\"https://testingcf.jsdelivr.net/gh/Loyalsoldier/v2ray-rules-dat@release/geoip.dat%5C\" rel=\"nofollow\">https://testingcf.jsdelivr.net/gh/Loyalsoldier/v2ray-rules-dat@release/geoip.dat\\</a>\": dns resolve failed: couldn't find ip\"<br>\n2025-08-28 01:46:41 level=error msg=\"can't initial GeoIP: can't download GeoIP.dat: Get \"<a href=\"https://testingcf.jsdelivr.net/gh/Loyalsoldier/v2ray-rules-dat@release/geoip.dat%5C\" rel=\"nofollow\">https://testingcf.jsdelivr.net/gh/Loyalsoldier/v2ray-rules-dat@release/geoip.dat\\</a>\": dns resolve failed: couldn't find ip\"<br>\n2025-08-28 01:46:36 level=info msg=\"Can't find GeoIP.dat, start download\"</p>",
+    "createdAt": "2025-08-27T17:47:24Z",
+    "updatedAt": "2025-08-31T05:05:24Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/288",
+    "author": {
+      "login": "kolioF"
+    },
+    "category": {
+      "name": "Q&A",
+      "slug": "q-a"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4A2Tmi",
+      "body": "启用 GeoIP Dat 版数据库把这个关闭就好啦",
+      "bodyHTML": "<p dir=\"auto\">启用 GeoIP Dat 版数据库把这个关闭就好啦</p>",
+      "createdAt": "2025-08-27T17:51:31Z",
+      "updatedAt": "2025-08-27T17:51:33Z",
+      "isAnswer": false,
+      "author": {
+        "login": "kolioF"
+      },
+      "replies": []
+    },
+    {
+      "id": "DC_kwDOLAxyNs4A2Tmm",
+      "body": "这是什么原因\r\n",
+      "bodyHTML": "<p dir=\"auto\">这是什么原因</p>",
+      "createdAt": "2025-08-27T17:51:49Z",
+      "updatedAt": "2025-08-27T17:51:50Z",
+      "isAnswer": false,
+      "author": {
+        "login": "kolioF"
+      },
+      "replies": []
+    },
+    {
+      "id": "DC_kwDOLAxyNs4A2a6Q",
+      "body": "路由本机网络访问github的jsdeliver加速地址不正常",
+      "bodyHTML": "<p dir=\"auto\">路由本机网络访问github的jsdeliver加速地址不正常</p>",
+      "createdAt": "2025-08-31T05:05:24Z",
+      "updatedAt": "2025-08-31T05:05:25Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Aethersailor"
+      },
+      "replies": []
+    }
+  ]
+}

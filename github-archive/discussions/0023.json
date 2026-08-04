@@ -1,0 +1,97 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4Aa4gt",
+    "number": 23,
+    "title": "电脑无法访问Youtube——非本教程问题，加PT ipv6相关问题",
+    "body": "已star，实在是想到头爆也不知道为什么了，Openclash处找了几个回答试过也没什么效果，想咨询下看看大佬知不知道什么情况\r\n网络环境：主软路由拨号，配置Openclash，旁路由仅处理WiFi\r\nOpenclash配置情况：按教程走，并配置了ipv6，旁路由默认配置\r\n问题情况：电脑端无论WiFi还是有线都无法正常打开Youtube\r\nEdge完全无法打开\r\n![微信截图_20240813023407](https://github.com/user-attachments/assets/c95fa90e-2f91-4811-b00d-5026b7dc3377)\r\nChrome处于可打开又不可打开的情况（指首页会出现我账号头像与关注列表），但显示没有联网，如果是点到一些博主主页里就完全不能打开\r\n![微信截图_20240813023653](https://github.com/user-attachments/assets/e2807c03-8056-4bf9-80cb-002ae91923a2)\r\nnslookup是这个情况\r\n![微信截图_20240813023734](https://github.com/user-attachments/assets/26486326-8efe-4f7e-bfc2-d011aaaa50c8)\r\n此前Openclash使用Redir-Host的时候也会出现这问题，偶尔有几次全关浏览器，重启电脑后就可以看了，但现在尝试过也不行\r\n用WiFi的设备除了电脑都是正常的，测试了两台手机和平板都可以打开流畅观看，而电脑连WiFi也是同样情况，所以应该是定位到电脑这边的问题，觉得是大家说的DNS问题，但也不知道如何下手，尝试过Chrome清缓存和winsock reset没作用\r\n\r\n另外还有个PT相关，发现v4与v6的流量会全部走漏网之鱼跑流量，现在暂时只能换成直连。\r\n我之前是用插件设置——黑白名单的LAN IP不让QB走代理，但现在没那个选项了，想知道这个规则目前有没有比较方便的PT与代理共存方法，如果没有的话我就自己另加配置吧（主要是这个用起来确实快）。",
+    "bodyHTML": "<p dir=\"auto\">已star，实在是想到头爆也不知道为什么了，Openclash处找了几个回答试过也没什么效果，想咨询下看看大佬知不知道什么情况<br>\n网络环境：主软路由拨号，配置Openclash，旁路由仅处理WiFi<br>\nOpenclash配置情况：按教程走，并配置了ipv6，旁路由默认配置<br>\n问题情况：电脑端无论WiFi还是有线都无法正常打开Youtube<br>\nEdge完全无法打开<br>\n<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://private-user-images.githubusercontent.com/93893655/357162398-c95fa90e-2f91-4811-b00d-5026b7dc3377.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMjgsIm5iZiI6MTc4NTg0NzgyOCwicGF0aCI6Ii85Mzg5MzY1NS8zNTcxNjIzOTgtYzk1ZmE5MGUtMmY5MS00ODExLWIwMGQtNTAyNmI3ZGMzMzc3LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAyOFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTU2OGQ2YmMxOGNjMmRmNzkwYmE1NmEwMzg2NTczN2EwODI1ZWIwYzEwM2QwMTBkNzRmMDQ4YTcxMDc0MDU3ZjUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.bKYinGBT1Bq7dLisulw3FzAb-KvzwjeqRzV5CiKjK2o\"><img src=\"https://private-user-images.githubusercontent.com/93893655/357162398-c95fa90e-2f91-4811-b00d-5026b7dc3377.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMjgsIm5iZiI6MTc4NTg0NzgyOCwicGF0aCI6Ii85Mzg5MzY1NS8zNTcxNjIzOTgtYzk1ZmE5MGUtMmY5MS00ODExLWIwMGQtNTAyNmI3ZGMzMzc3LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAyOFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTU2OGQ2YmMxOGNjMmRmNzkwYmE1NmEwMzg2NTczN2EwODI1ZWIwYzEwM2QwMTBkNzRmMDQ4YTcxMDc0MDU3ZjUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.bKYinGBT1Bq7dLisulw3FzAb-KvzwjeqRzV5CiKjK2o\" alt=\"微信截图_20240813023407\" style=\"max-width: 100%;\"></a><br>\nChrome处于可打开又不可打开的情况（指首页会出现我账号头像与关注列表），但显示没有联网，如果是点到一些博主主页里就完全不能打开<br>\n<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://private-user-images.githubusercontent.com/93893655/357163102-e2807c03-8056-4bf9-80cb-002ae91923a2.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMjgsIm5iZiI6MTc4NTg0NzgyOCwicGF0aCI6Ii85Mzg5MzY1NS8zNTcxNjMxMDItZTI4MDdjMDMtODA1Ni00YmY5LTgwY2ItMDAyYWU5MTkyM2EyLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAyOFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWU0ZWQzNmYyZWI1M2RhODY4NzYzMmQ4ZWQ1ZDM5ODFjMWQ2YzM5NTcxNjIxM2U0ZmI3ZTc2YmYxODkxM2Q3YWEmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.ziodDor3IqirZYvIH58XA9rOJg9kskwqtQY4pVvhPUw\"><img src=\"https://private-user-images.githubusercontent.com/93893655/357163102-e2807c03-8056-4bf9-80cb-002ae91923a2.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMjgsIm5iZiI6MTc4NTg0NzgyOCwicGF0aCI6Ii85Mzg5MzY1NS8zNTcxNjMxMDItZTI4MDdjMDMtODA1Ni00YmY5LTgwY2ItMDAyYWU5MTkyM2EyLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAyOFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWU0ZWQzNmYyZWI1M2RhODY4NzYzMmQ4ZWQ1ZDM5ODFjMWQ2YzM5NTcxNjIxM2U0ZmI3ZTc2YmYxODkxM2Q3YWEmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.ziodDor3IqirZYvIH58XA9rOJg9kskwqtQY4pVvhPUw\" alt=\"微信截图_20240813023653\" style=\"max-width: 100%;\"></a><br>\nnslookup是这个情况<br>\n<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://private-user-images.githubusercontent.com/93893655/357163306-26486326-8efe-4f7e-bfc2-d011aaaa50c8.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMjgsIm5iZiI6MTc4NTg0NzgyOCwicGF0aCI6Ii85Mzg5MzY1NS8zNTcxNjMzMDYtMjY0ODYzMjYtOGVmZS00ZjdlLWJmYzItZDAxMWFhYWE1MGM4LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAyOFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWJlZGRkNzIxMDU0Mzg1ZDIxNmZmOTI3YzY2MjczMDhlMDhmMGRjZWU0ZjNlZGFhYjRjNWVlNzRiZGJlMzc3NDcmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.kE1nc7_28QHz384nop__7fTTLeqv2wmlLxU7b6BfXLw\"><img src=\"https://private-user-images.githubusercontent.com/93893655/357163306-26486326-8efe-4f7e-bfc2-d011aaaa50c8.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMjgsIm5iZiI6MTc4NTg0NzgyOCwicGF0aCI6Ii85Mzg5MzY1NS8zNTcxNjMzMDYtMjY0ODYzMjYtOGVmZS00ZjdlLWJmYzItZDAxMWFhYWE1MGM4LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAyOFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWJlZGRkNzIxMDU0Mzg1ZDIxNmZmOTI3YzY2MjczMDhlMDhmMGRjZWU0ZjNlZGFhYjRjNWVlNzRiZGJlMzc3NDcmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.kE1nc7_28QHz384nop__7fTTLeqv2wmlLxU7b6BfXLw\" alt=\"微信截图_20240813023734\" style=\"max-width: 100%;\"></a><br>\n此前Openclash使用Redir-Host的时候也会出现这问题，偶尔有几次全关浏览器，重启电脑后就可以看了，但现在尝试过也不行<br>\n用WiFi的设备除了电脑都是正常的，测试了两台手机和平板都可以打开流畅观看，而电脑连WiFi也是同样情况，所以应该是定位到电脑这边的问题，觉得是大家说的DNS问题，但也不知道如何下手，尝试过Chrome清缓存和winsock reset没作用</p>\n<p dir=\"auto\">另外还有个PT相关，发现v4与v6的流量会全部走漏网之鱼跑流量，现在暂时只能换成直连。<br>\n我之前是用插件设置——黑白名单的LAN IP不让QB走代理，但现在没那个选项了，想知道这个规则目前有没有比较方便的PT与代理共存方法，如果没有的话我就自己另加配置吧（主要是这个用起来确实快）。</p>",
+    "createdAt": "2024-08-12T19:06:01Z",
+    "updatedAt": "2024-09-22T03:21:25Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/23",
+    "author": {
+      "login": "DogeCA"
+    },
+    "category": {
+      "name": "Q&A",
+      "slug": "q-a"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4AnXxt",
+      "body": "关闭浏览器的安全dns功能\n主路由ipv6中关闭和dns一切相关选项\n\n旁路由环境+openclash最好还是舍弃ipv6，问题太多",
+      "bodyHTML": "<p dir=\"auto\">关闭浏览器的安全dns功能<br>\n主路由ipv6中关闭和dns一切相关选项</p>\n<p dir=\"auto\">旁路由环境+openclash最好还是舍弃ipv6，问题太多</p>",
+      "createdAt": "2024-08-13T01:26:10Z",
+      "updatedAt": "2024-08-13T04:14:15Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Aethersailor"
+      },
+      "replies": []
+    },
+    {
+      "id": "DC_kwDOLAxyNs4Ao1gh",
+      "body": "主路由，按教程配置好后，检测没有IPV6，IPV4到是无泄露，但就是V6死活没有",
+      "bodyHTML": "<p dir=\"auto\">主路由，按教程配置好后，检测没有IPV6，IPV4到是无泄露，但就是V6死活没有</p>",
+      "createdAt": "2024-09-20T12:49:42Z",
+      "updatedAt": "2024-09-20T12:49:43Z",
+      "isAnswer": false,
+      "author": {
+        "login": "sscjjo"
+      },
+      "replies": [
+        {
+          "id": "DC_kwDOLAxyNs4Ao2s_",
+          "body": "先关闭openclash试试能否通过国内的ipv6检测网站",
+          "bodyHTML": "<p dir=\"auto\">先关闭openclash试试能否通过国内的ipv6检测网站</p>",
+          "createdAt": "2024-09-20T22:06:28Z",
+          "updatedAt": "2024-09-20T22:06:29Z",
+          "author": {
+            "login": "Aethersailor"
+          }
+        },
+        {
+          "id": "DC_kwDOLAxyNs4Ao2zh",
+          "body": "做OC设置之前，电脑是带IPV6的，按OC教程做完后，检测不到IPV6，但在代理中把漏网之鱼改为直通，IPV4无污染，IPV6为国内地址，\r\n",
+          "bodyHTML": "<p dir=\"auto\">做OC设置之前，电脑是带IPV6的，按OC教程做完后，检测不到IPV6，但在代理中把漏网之鱼改为直通，IPV4无污染，IPV6为国内地址，</p>",
+          "createdAt": "2024-09-21T00:01:52Z",
+          "updatedAt": "2024-09-21T00:01:54Z",
+          "author": {
+            "login": "sscjjo"
+          }
+        },
+        {
+          "id": "DC_kwDOLAxyNs4Ao3uf",
+          "body": "> 做OC设置之前，电脑是带IPV6的，按OC教程做完后，检测不到IPV6，但在代理中把漏网之鱼改为直通，IPV4无污染，IPV6为国内地址，\n> \n> \n\n你的节点应该是不支持ipv6出站吧，或者节点使用的 dns 不支持返回 AAAA 记录",
+          "bodyHTML": "<blockquote>\n<p dir=\"auto\">做OC设置之前，电脑是带IPV6的，按OC教程做完后，检测不到IPV6，但在代理中把漏网之鱼改为直通，IPV4无污染，IPV6为国内地址，</p>\n</blockquote>\n<p dir=\"auto\">你的节点应该是不支持ipv6出站吧，或者节点使用的 dns 不支持返回 AAAA 记录</p>",
+          "createdAt": "2024-09-21T16:58:36Z",
+          "updatedAt": "2024-09-21T16:58:36Z",
+          "author": {
+            "login": "Aethersailor"
+          }
+        },
+        {
+          "id": "DC_kwDOLAxyNs4Ao4Hz",
+          "body": "https://testipv6.cn/    现在用这个检测能看到IPV4和6是正确的，能上的，但用其它的检测有没有污染，网站是上不去的，另外OC检测下面的网站访问检查四个IP后面的都能上，现在有点迷茫 因为无法看那个https://ipleak.net/是否有泄露 。\r\n",
+          "bodyHTML": "<p dir=\"auto\"><a href=\"https://testipv6.cn/\" rel=\"nofollow\">https://testipv6.cn/</a>    现在用这个检测能看到IPV4和6是正确的，能上的，但用其它的检测有没有污染，网站是上不去的，另外OC检测下面的网站访问检查四个IP后面的都能上，现在有点迷茫 因为无法看那个<a href=\"https://ipleak.net/%E6%98%AF%E5%90%A6%E6%9C%89%E6%B3%84%E9%9C%B2\" rel=\"nofollow\">https://ipleak.net/是否有泄露</a> 。</p>",
+          "createdAt": "2024-09-22T01:25:38Z",
+          "updatedAt": "2024-09-22T01:25:38Z",
+          "author": {
+            "login": "sscjjo"
+          }
+        },
+        {
+          "id": "DC_kwDOLAxyNs4Ao4MD",
+          "body": "> https://testipv6.cn/ 现在用这个检测能看到IPV4和6是正确的，能上的，但用其它的检测有没有污染，网站是上不去的，另外OC检测下面的网站访问检查四个IP后面的都能上，现在有点迷茫 因为无法看那个[https://ipleak.net/是否有泄露](https://ipleak.net/%E6%98%AF%E5%90%A6%E6%9C%89%E6%B3%84%E9%9C%B2) 。\r\n\r\nhttps://testipv6.cn/这个是检测国内的ipv6的，你的节点支不支持ipv6？",
+          "bodyHTML": "<blockquote>\n<p dir=\"auto\"><a href=\"https://testipv6.cn/\" rel=\"nofollow\">https://testipv6.cn/</a> 现在用这个检测能看到IPV4和6是正确的，能上的，但用其它的检测有没有污染，网站是上不去的，另外OC检测下面的网站访问检查四个IP后面的都能上，现在有点迷茫 因为无法看那个<a href=\"https://ipleak.net/%E6%98%AF%E5%90%A6%E6%9C%89%E6%B3%84%E9%9C%B2\" rel=\"nofollow\">https://ipleak.net/是否有泄露</a> 。</p>\n</blockquote>\n<p dir=\"auto\"><a href=\"https://testipv6.cn/%E8%BF%99%E4%B8%AA%E6%98%AF%E6%A3%80%E6%B5%8B%E5%9B%BD%E5%86%85%E7%9A%84ipv6%E7%9A%84%EF%BC%8C%E4%BD%A0%E7%9A%84%E8%8A%82%E7%82%B9%E6%94%AF%E4%B8%8D%E6%94%AF%E6%8C%81ipv6%EF%BC%9F\" rel=\"nofollow\">https://testipv6.cn/这个是检测国内的ipv6的，你的节点支不支持ipv6？</a></p>",
+          "createdAt": "2024-09-22T03:21:25Z",
+          "updatedAt": "2024-09-22T03:21:25Z",
+          "author": {
+            "login": "Aethersailor"
+          }
+        }
+      ]
+    }
+  ]
+}

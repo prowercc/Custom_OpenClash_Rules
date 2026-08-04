@@ -1,0 +1,21 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4AhDJc",
+    "number": 277,
+    "title": "关于openclash影响uu加速器openwrt插件工作的求助",
+    "body": "不知是否有其他朋友也用了openwrt的uu加速器插件的。\r\nuu的防火墙配置，我已经设置完了，在关闭openclash的时候是能正常使用的。\r\n当我开启openclash（严格按照本wiki进行配置）后，uu的加速并不会提示什么失败，但在游戏中实际尝试，会出现诸如：\r\n- ip没变\r\n- nat 从不开uu的B变成了A ，但有时会变成F\r\n- 实际效果不如裸连\r\n- 但有些不开加速无法使用的功能又能在这种情况下使用（如ns2的上传截图功能）\r\n\r\n已在覆写设置-规则设置-自定义规则-优先匹配中写下：\r\n```\r\n## 把不需要翻墙的设备全部分流到DIRECT\r\n  - SRC-IP-CIDR,192.168.123.7/32,DIRECT\r\n  - SRC-IP-CIDR,192.168.123.8/29,DIRECT\r\n  - SRC-IP-CIDR,192.168.123.16/28,DIRECT\r\n  - SRC-IP-CIDR,192.168.123.32/27,DIRECT\r\n  - SRC-IP-CIDR,192.168.123.64/26,DIRECT\r\n  - SRC-IP-CIDR,192.168.123.128/25,DIRECT\r\n```\r\n这里已囊括了ns2的ip，但不知为何即使DIRECT也会影响加速的使用",
+    "bodyHTML": "<p dir=\"auto\">不知是否有其他朋友也用了openwrt的uu加速器插件的。<br>\nuu的防火墙配置，我已经设置完了，在关闭openclash的时候是能正常使用的。<br>\n当我开启openclash（严格按照本wiki进行配置）后，uu的加速并不会提示什么失败，但在游戏中实际尝试，会出现诸如：</p>\n<ul dir=\"auto\">\n<li>ip没变</li>\n<li>nat 从不开uu的B变成了A ，但有时会变成F</li>\n<li>实际效果不如裸连</li>\n<li>但有些不开加速无法使用的功能又能在这种情况下使用（如ns2的上传截图功能）</li>\n</ul>\n<p dir=\"auto\">已在覆写设置-规则设置-自定义规则-优先匹配中写下：</p>\n<div class=\"snippet-clipboard-content notranslate position-relative overflow-auto\" data-snippet-clipboard-copy-content=\"## 把不需要翻墙的设备全部分流到DIRECT\n  - SRC-IP-CIDR,192.168.123.7/32,DIRECT\n  - SRC-IP-CIDR,192.168.123.8/29,DIRECT\n  - SRC-IP-CIDR,192.168.123.16/28,DIRECT\n  - SRC-IP-CIDR,192.168.123.32/27,DIRECT\n  - SRC-IP-CIDR,192.168.123.64/26,DIRECT\n  - SRC-IP-CIDR,192.168.123.128/25,DIRECT\"><pre class=\"notranslate\"><code class=\"notranslate\">## 把不需要翻墙的设备全部分流到DIRECT\n  - SRC-IP-CIDR,192.168.123.7/32,DIRECT\n  - SRC-IP-CIDR,192.168.123.8/29,DIRECT\n  - SRC-IP-CIDR,192.168.123.16/28,DIRECT\n  - SRC-IP-CIDR,192.168.123.32/27,DIRECT\n  - SRC-IP-CIDR,192.168.123.64/26,DIRECT\n  - SRC-IP-CIDR,192.168.123.128/25,DIRECT\n</code></pre></div>\n<p dir=\"auto\">这里已囊括了ns2的ip，但不知为何即使DIRECT也会影响加速的使用</p>",
+    "createdAt": "2025-08-01T09:41:01Z",
+    "updatedAt": "2025-08-01T12:07:20Z",
+    "closedAt": "2025-08-01T12:07:20Z",
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/277",
+    "author": {
+      "login": "Giresharu"
+    },
+    "category": {
+      "name": "Q&A",
+      "slug": "q-a"
+    }
+  },
+  "comments": []
+}

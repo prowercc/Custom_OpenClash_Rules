@@ -1,0 +1,21 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4Aj53i",
+    "number": 361,
+    "title": "WebRTC泄露dns",
+    "body": "大佬们好，我用dns测试发现WebRTC链接泄露了\r\n![Screenshot_2026-01-31-22-48-22-896_com android chrome_1769872027569edit](https://github.com/user-attachments/assets/2a4bb1e6-5066-4838-bdfc-918853e2ecfc)\r\n\r\n询问ai说是浏览器本身导致的，和路由，open clash设置无关\r\n我是小白不太懂，是这样吗，如果不是的话要怎么设置",
+    "bodyHTML": "<p dir=\"auto\">大佬们好，我用dns测试发现WebRTC链接泄露了<br>\n<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://private-user-images.githubusercontent.com/99068464/543286157-2a4bb1e6-5066-4838-bdfc-918853e2ecfc.jpg?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMzEsIm5iZiI6MTc4NTg0NzgzMSwicGF0aCI6Ii85OTA2ODQ2NC81NDMyODYxNTctMmE0YmIxZTYtNTA2Ni00ODM4LWJkZmMtOTE4ODUzZTJlY2ZjLmpwZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAzMVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTViNmQ5MjcwYzhlYjYyZjgyMjIyMTI1NTFhYjVjN2Y0NmMxYjkwMTdjZWUwMDZkOTEyZWE5NTE5MjMxOTFiMDgmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRmpwZWcifQ.vcc49dt4AxdUVFeJ43in7PoYcbECJnMr44WDZuaBNJY\"><img src=\"https://private-user-images.githubusercontent.com/99068464/543286157-2a4bb1e6-5066-4838-bdfc-918853e2ecfc.jpg?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMzEsIm5iZiI6MTc4NTg0NzgzMSwicGF0aCI6Ii85OTA2ODQ2NC81NDMyODYxNTctMmE0YmIxZTYtNTA2Ni00ODM4LWJkZmMtOTE4ODUzZTJlY2ZjLmpwZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAzMVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTViNmQ5MjcwYzhlYjYyZjgyMjIyMTI1NTFhYjVjN2Y0NmMxYjkwMTdjZWUwMDZkOTEyZWE5NTE5MjMxOTFiMDgmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRmpwZWcifQ.vcc49dt4AxdUVFeJ43in7PoYcbECJnMr44WDZuaBNJY\" alt=\"Screenshot_2026-01-31-22-48-22-896_com android chrome_1769872027569edit\" style=\"max-width: 100%;\"></a></p>\n<p dir=\"auto\">询问ai说是浏览器本身导致的，和路由，open clash设置无关<br>\n我是小白不太懂，是这样吗，如果不是的话要怎么设置</p>",
+    "createdAt": "2026-01-31T15:08:01Z",
+    "updatedAt": "2026-01-31T15:08:25Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/361",
+    "author": {
+      "login": "YanSGod"
+    },
+    "category": {
+      "name": "General",
+      "slug": "general"
+    }
+  },
+  "comments": []
+}

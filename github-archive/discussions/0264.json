@@ -1,0 +1,34 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4AgyqW",
+    "number": 264,
+    "title": "openclash检测不通过",
+    "body": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/cfg/Custom_Clash_Lite.ini\r\n\r\n\r\n<img width=\"2036\" height=\"1678\" alt=\"1\" src=\"https://github.com/user-attachments/assets/d88e61c9-8c87-4628-90f4-b18b93fdf9c5\" />\r\n<img width=\"2004\" height=\"1470\" alt=\"2\" src=\"https://github.com/user-attachments/assets/84d5db8b-706e-4465-a187-e8143e99294a\" />\r\n",
+    "bodyHTML": "<p dir=\"auto\"><a href=\"https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/cfg/Custom_Clash_Lite.ini\" rel=\"nofollow\">https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/cfg/Custom_Clash_Lite.ini</a></p>\n<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://private-user-images.githubusercontent.com/22577418/467694236-d88e61c9-8c87-4628-90f4-b18b93fdf9c5.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMjgsIm5iZiI6MTc4NTg0NzgyOCwicGF0aCI6Ii8yMjU3NzQxOC80Njc2OTQyMzYtZDg4ZTYxYzktOGM4Ny00NjI4LTkwZjQtYjE4YjkzZmRmOWM1LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAyOFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTYwMWJkY2E3MzNmYjM2ZDU5MGY1ODY2NTFmOTFkNDUwZmU2OTkyZGViNGFkMGYyYjU0ZWI2OTkzYWZlNmQ1MzEmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.bMK7Ju7IRG2tSsd-rFHHnglZpg1U_-FzxbEFDz8Tu5w\"><img width=\"2000\" height=\"1648\" alt=\"1\" src=\"https://private-user-images.githubusercontent.com/22577418/467694236-d88e61c9-8c87-4628-90f4-b18b93fdf9c5.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMjgsIm5iZiI6MTc4NTg0NzgyOCwicGF0aCI6Ii8yMjU3NzQxOC80Njc2OTQyMzYtZDg4ZTYxYzktOGM4Ny00NjI4LTkwZjQtYjE4YjkzZmRmOWM1LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAyOFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTYwMWJkY2E3MzNmYjM2ZDU5MGY1ODY2NTFmOTFkNDUwZmU2OTkyZGViNGFkMGYyYjU0ZWI2OTkzYWZlNmQ1MzEmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.bMK7Ju7IRG2tSsd-rFHHnglZpg1U_-FzxbEFDz8Tu5w\" style=\"max-width: 100%; height: auto; max-height: 1648px;; aspect-ratio: 2000 / 1648; background-color: var(--bgColor-muted); border-radius: 6px\" class=\"js-gh-image-fallback\"></a>\n<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://private-user-images.githubusercontent.com/22577418/467694252-84d5db8b-706e-4465-a187-e8143e99294a.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMjgsIm5iZiI6MTc4NTg0NzgyOCwicGF0aCI6Ii8yMjU3NzQxOC80Njc2OTQyNTItODRkNWRiOGItNzA2ZS00NDY1LWExODctZTgxNDNlOTkyOTRhLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAyOFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTgwZDJhZTA1NWY2MTBhYWU3NzkzNjkzNjRkMWM0MzZiZmFmNTRlYTZlMDNmMjJlZjUwNzMzNjc2MGRmYzc5NTkmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.28D0n70NzQH15iceKRpxw9BuXYySr4C8xmef2ZnGDek\"><img width=\"2000\" height=\"1467\" alt=\"2\" src=\"https://private-user-images.githubusercontent.com/22577418/467694252-84d5db8b-706e-4465-a187-e8143e99294a.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMjgsIm5iZiI6MTc4NTg0NzgyOCwicGF0aCI6Ii8yMjU3NzQxOC80Njc2OTQyNTItODRkNWRiOGItNzA2ZS00NDY1LWExODctZTgxNDNlOTkyOTRhLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAyOFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTgwZDJhZTA1NWY2MTBhYWU3NzkzNjkzNjRkMWM0MzZiZmFmNTRlYTZlMDNmMjJlZjUwNzMzNjc2MGRmYzc5NTkmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.28D0n70NzQH15iceKRpxw9BuXYySr4C8xmef2ZnGDek\" style=\"max-width: 100%; height: auto; max-height: 1467px;; aspect-ratio: 2000 / 1467; background-color: var(--bgColor-muted); border-radius: 6px\" class=\"js-gh-image-fallback\"></a>",
+    "createdAt": "2025-07-17T18:34:45Z",
+    "updatedAt": "2025-08-02T18:16:52Z",
+    "closedAt": "2025-08-02T18:16:52Z",
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/264",
+    "author": {
+      "login": "mjyhj"
+    },
+    "category": {
+      "name": "Q&A",
+      "slug": "q-a"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4A0rU_",
+      "body": "修了",
+      "bodyHTML": "<p dir=\"auto\">修了</p>",
+      "createdAt": "2025-07-18T17:06:12Z",
+      "updatedAt": "2025-07-18T17:06:13Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Aethersailor"
+      },
+      "replies": []
+    }
+  ]
+}

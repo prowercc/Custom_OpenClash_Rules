@@ -1,0 +1,45 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4Agp5P",
+    "number": 257,
+    "title": "订阅转换服务相关疑问",
+    "body": "我在使用 [subconverter](https://github.com/tindy2013/subconverter) 本地部署转换的结果和作者的订阅转换服务的结果不一致。本地部署的转换后会丢失一部分节点，想问问作者的转换服务也是基于 [subconverter](https://github.com/tindy2013/subconverter) 部署的吗，是有修改什么配置吗",
+    "bodyHTML": "<p dir=\"auto\">我在使用 <a href=\"https://github.com/tindy2013/subconverter\">subconverter</a> 本地部署转换的结果和作者的订阅转换服务的结果不一致。本地部署的转换后会丢失一部分节点，想问问作者的转换服务也是基于 <a href=\"https://github.com/tindy2013/subconverter\">subconverter</a> 部署的吗，是有修改什么配置吗</p>",
+    "createdAt": "2025-07-09T16:30:52Z",
+    "updatedAt": "2025-07-09T16:46:13Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/257",
+    "author": {
+      "login": "DongShaoNB"
+    },
+    "category": {
+      "name": "Q&A",
+      "slug": "q-a"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4A0Te5",
+      "body": "使用了 [asdlokj1qpi23/subconverter](https://hub.docker.com/r/asdlokj1qpi23/subconverter)  搭建。\r\n\r\n配置文件修改了密码、远程规则地址，以及缓存相关的参数。",
+      "bodyHTML": "<p dir=\"auto\">使用了 <a href=\"https://hub.docker.com/r/asdlokj1qpi23/subconverter\" rel=\"nofollow\">asdlokj1qpi23/subconverter</a>  搭建。</p>\n<p dir=\"auto\">配置文件修改了密码、远程规则地址，以及缓存相关的参数。</p>",
+      "createdAt": "2025-07-09T16:44:50Z",
+      "updatedAt": "2025-07-09T16:44:50Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Aethersailor"
+      },
+      "replies": [
+        {
+          "id": "DC_kwDOLAxyNs4A0TfC",
+          "body": "感谢",
+          "bodyHTML": "<p dir=\"auto\">感谢</p>",
+          "createdAt": "2025-07-09T16:46:13Z",
+          "updatedAt": "2025-07-09T16:46:14Z",
+          "author": {
+            "login": "DongShaoNB"
+          }
+        }
+      ]
+    }
+  ]
+}

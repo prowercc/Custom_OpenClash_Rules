@@ -1,0 +1,45 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4AoKPA",
+    "number": 382,
+    "title": "tg群组为什么不让加",
+    "body": "换了两个号加进去，很快就显示chat 不存在，好像是被block了，加入有什么限制吗",
+    "bodyHTML": "<p dir=\"auto\">换了两个号加进去，很快就显示chat 不存在，好像是被block了，加入有什么限制吗</p>",
+    "createdAt": "2026-07-31T01:54:40Z",
+    "updatedAt": "2026-08-01T06:04:06Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/382",
+    "author": {
+      "login": "NamekMaster"
+    },
+    "category": {
+      "name": "General",
+      "slug": "general"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4BEFh9",
+      "body": "nmbot 自动管理，无任何人工干涉",
+      "bodyHTML": "<p dir=\"auto\">nmbot 自动管理，无任何人工干涉</p>",
+      "createdAt": "2026-07-31T03:56:40Z",
+      "updatedAt": "2026-07-31T03:56:40Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Aethersailor"
+      },
+      "replies": [
+        {
+          "id": "DC_kwDOLAxyNs4BEIkP",
+          "body": "那是咋回事，有什么判断条件吗，我进去也发不了东西，也就不到一分钟就变成不存在了",
+          "bodyHTML": "<p dir=\"auto\">那是咋回事，有什么判断条件吗，我进去也发不了东西，也就不到一分钟就变成不存在了</p>",
+          "createdAt": "2026-08-01T06:04:06Z",
+          "updatedAt": "2026-08-01T06:04:06Z",
+          "author": {
+            "login": "NamekMaster"
+          }
+        }
+      ]
+    }
+  ]
+}

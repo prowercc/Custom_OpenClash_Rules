@@ -1,0 +1,57 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4Afzus",
+    "number": 233,
+    "title": "老师您好，我初接触opclash 2个星期，请教一下如何编写您这样的INI文件",
+    "body": "![image](https://github.com/user-attachments/assets/83819a43-d8ed-4a6d-a4f7-02fa0bc1487d)\r\n我在网上搜了很多资料都是如何编写YMAL文件。\r\n您这样INI的文件是如何编写的 ，是通过工具，还是纯手搓啊\r\n（另外我的理解INI 是通过正则表达式匹配到机场的YAML文件的节点信息，生成出来的YAML整体订阅信息，不知道我这样的理解对不对）\r\n希望老师可以在空闲之余回复一下，小弟的问题，万分感谢",
+    "bodyHTML": "<p dir=\"auto\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://private-user-images.githubusercontent.com/119803221/444750048-83819a43-d8ed-4a6d-a4f7-02fa0bc1487d.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMjgsIm5iZiI6MTc4NTg0NzgyOCwicGF0aCI6Ii8xMTk4MDMyMjEvNDQ0NzUwMDQ4LTgzODE5YTQzLWQ4ZWQtNGE2ZC1hNGY3LTAyZmEwYmMxNDg3ZC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwODA0JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDgwNFQxMjUwMjhaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT05YjhkMjMxM2I5NWExMzJlYjhmNTUzNDM1OTU1M2VjNmRlZWI1MjFhZDUzMWYxMWQ4NTZlNTE2M2M2MDA4MTk3JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.H3QXMtPst2VkZPvQ-bWSrhcF9bqVDJyKYW0-NETegQE\"><img src=\"https://private-user-images.githubusercontent.com/119803221/444750048-83819a43-d8ed-4a6d-a4f7-02fa0bc1487d.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMjgsIm5iZiI6MTc4NTg0NzgyOCwicGF0aCI6Ii8xMTk4MDMyMjEvNDQ0NzUwMDQ4LTgzODE5YTQzLWQ4ZWQtNGE2ZC1hNGY3LTAyZmEwYmMxNDg3ZC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwODA0JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDgwNFQxMjUwMjhaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT05YjhkMjMxM2I5NWExMzJlYjhmNTUzNDM1OTU1M2VjNmRlZWI1MjFhZDUzMWYxMWQ4NTZlNTE2M2M2MDA4MTk3JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.H3QXMtPst2VkZPvQ-bWSrhcF9bqVDJyKYW0-NETegQE\" alt=\"image\" style=\"max-width: 100%;\"></a><br>\n我在网上搜了很多资料都是如何编写YMAL文件。<br>\n您这样INI的文件是如何编写的 ，是通过工具，还是纯手搓啊<br>\n（另外我的理解INI 是通过正则表达式匹配到机场的YAML文件的节点信息，生成出来的YAML整体订阅信息，不知道我这样的理解对不对）<br>\n希望老师可以在空闲之余回复一下，小弟的问题，万分感谢</p>",
+    "createdAt": "2025-05-17T06:04:49Z",
+    "updatedAt": "2025-05-17T07:09:28Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/233",
+    "author": {
+      "login": "wxc807"
+    },
+    "category": {
+      "name": "Q&A",
+      "slug": "q-a"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4AyRGD",
+      "body": "想加您电报群的，国内的手机号无法注册 ",
+      "bodyHTML": "<p dir=\"auto\">想加您电报群的，国内的手机号无法注册</p>",
+      "createdAt": "2025-05-17T06:06:43Z",
+      "updatedAt": "2025-05-17T06:06:44Z",
+      "isAnswer": false,
+      "author": {
+        "login": "wxc807"
+      },
+      "replies": []
+    },
+    {
+      "id": "DC_kwDOLAxyNs4AyRIp",
+      "body": "https://github.com/tindy2013/subconverter/blob/master/README-cn.md#%E5%A4%96%E9%83%A8%E9%85%8D%E7%BD%AE",
+      "bodyHTML": "<p dir=\"auto\"><a href=\"https://github.com/tindy2013/subconverter/blob/master/README-cn.md#%E5%A4%96%E9%83%A8%E9%85%8D%E7%BD%AE\">https://github.com/tindy2013/subconverter/blob/master/README-cn.md#%E5%A4%96%E9%83%A8%E9%85%8D%E7%BD%AE</a></p>",
+      "createdAt": "2025-05-17T07:03:53Z",
+      "updatedAt": "2025-05-17T07:03:54Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Aethersailor"
+      },
+      "replies": [
+        {
+          "id": "DC_kwDOLAxyNs4AyRJG",
+          "body": "谢谢老师。我研究一下",
+          "bodyHTML": "<p dir=\"auto\">谢谢老师。我研究一下</p>",
+          "createdAt": "2025-05-17T07:09:28Z",
+          "updatedAt": "2025-05-17T07:09:28Z",
+          "author": {
+            "login": "wxc807"
+          }
+        }
+      ]
+    }
+  ]
+}

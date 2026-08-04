@@ -1,0 +1,21 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4Ab5wA",
+    "number": 63,
+    "title": "更新模板",
+    "body": "1. 增加测速工具策略组，包含常见国外测速网站域名（Speedtest、Fast.com 等），默认直连可手动切换节点。",
+    "bodyHTML": "<ol dir=\"auto\">\n<li>增加测速工具策略组，包含常见国外测速网站域名（Speedtest、Fast.com 等），默认直连可手动切换节点。</li>\n</ol>",
+    "createdAt": "2024-10-14T01:42:14Z",
+    "updatedAt": "2024-10-14T01:42:15Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/63",
+    "author": {
+      "login": "Aethersailor"
+    },
+    "category": {
+      "name": "Announcements",
+      "slug": "announcements"
+    }
+  },
+  "comments": []
+}

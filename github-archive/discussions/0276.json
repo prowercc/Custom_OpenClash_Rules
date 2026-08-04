@@ -1,0 +1,92 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4AhDJZ",
+    "number": 276,
+    "title": "关于openclash影响uu加速器openwrt插件工作的求助",
+    "body": "不知是否有其他朋友也用了openwrt的uu加速器插件的。\r\nuu的防火墙配置，我已经设置完了，在关闭openclash的时候是能正常使用的。\r\n当我开启openclash（严格按照本wiki进行配置）后，uu的加速并不会提示什么失败，但在游戏中实际尝试，会出现诸如：\r\n- ip没变\r\n- ipv6消失\r\n- nat 从不开uu的B变成了A\r\n- 实际效果不如裸连\r\n- 但有些不开加速无法使用的功能又能在这种情况下使用（如ns2的上传截图功能）\r\n\r\n已在覆写设置-规则设置-自定义规则-优先匹配中写下：\r\n```\r\n## 把不需要翻墙的设备全部分流到DIRECT\r\n  - SRC-IP-CIDR,192.168.123.7/32,DIRECT\r\n  - SRC-IP-CIDR,192.168.123.8/29,DIRECT\r\n  - SRC-IP-CIDR,192.168.123.16/28,DIRECT\r\n  - SRC-IP-CIDR,192.168.123.32/27,DIRECT\r\n  - SRC-IP-CIDR,192.168.123.64/26,DIRECT\r\n  - SRC-IP-CIDR,192.168.123.128/25,DIRECT\r\n```\r\n这里已囊括了ns2的ip，但不知为何即使DIRECT也会影响加速的使用",
+    "bodyHTML": "<p dir=\"auto\">不知是否有其他朋友也用了openwrt的uu加速器插件的。<br>\nuu的防火墙配置，我已经设置完了，在关闭openclash的时候是能正常使用的。<br>\n当我开启openclash（严格按照本wiki进行配置）后，uu的加速并不会提示什么失败，但在游戏中实际尝试，会出现诸如：</p>\n<ul dir=\"auto\">\n<li>ip没变</li>\n<li>ipv6消失</li>\n<li>nat 从不开uu的B变成了A</li>\n<li>实际效果不如裸连</li>\n<li>但有些不开加速无法使用的功能又能在这种情况下使用（如ns2的上传截图功能）</li>\n</ul>\n<p dir=\"auto\">已在覆写设置-规则设置-自定义规则-优先匹配中写下：</p>\n<div class=\"snippet-clipboard-content notranslate position-relative overflow-auto\" data-snippet-clipboard-copy-content=\"## 把不需要翻墙的设备全部分流到DIRECT\n  - SRC-IP-CIDR,192.168.123.7/32,DIRECT\n  - SRC-IP-CIDR,192.168.123.8/29,DIRECT\n  - SRC-IP-CIDR,192.168.123.16/28,DIRECT\n  - SRC-IP-CIDR,192.168.123.32/27,DIRECT\n  - SRC-IP-CIDR,192.168.123.64/26,DIRECT\n  - SRC-IP-CIDR,192.168.123.128/25,DIRECT\"><pre class=\"notranslate\"><code class=\"notranslate\">## 把不需要翻墙的设备全部分流到DIRECT\n  - SRC-IP-CIDR,192.168.123.7/32,DIRECT\n  - SRC-IP-CIDR,192.168.123.8/29,DIRECT\n  - SRC-IP-CIDR,192.168.123.16/28,DIRECT\n  - SRC-IP-CIDR,192.168.123.32/27,DIRECT\n  - SRC-IP-CIDR,192.168.123.64/26,DIRECT\n  - SRC-IP-CIDR,192.168.123.128/25,DIRECT\n</code></pre></div>\n<p dir=\"auto\">这里已囊括了ns2的ip，但不知为何即使DIRECT也会影响加速的使用</p>",
+    "createdAt": "2025-08-01T09:40:23Z",
+    "updatedAt": "2025-08-10T06:26:10Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/276",
+    "author": {
+      "login": "Giresharu"
+    },
+    "category": {
+      "name": "Q&A",
+      "slug": "q-a"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4A1P8d",
+      "body": "目前我找到的解决方法是把dns转发改成防火墙，然后就可以使用黑白名单来过滤掉所有游戏机。这时就一切正常。\r\n看来黑白名单和分流到DIRECT还是有不一定的地方。",
+      "bodyHTML": "<p dir=\"auto\">目前我找到的解决方法是把dns转发改成防火墙，然后就可以使用黑白名单来过滤掉所有游戏机。这时就一切正常。<br>\n看来黑白名单和分流到DIRECT还是有不一定的地方。</p>",
+      "createdAt": "2025-08-01T13:13:55Z",
+      "updatedAt": "2025-08-01T13:13:56Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Giresharu"
+      },
+      "replies": []
+    },
+    {
+      "id": "DC_kwDOLAxyNs4A1QPV",
+      "body": "https://github.com/vernesong/OpenClash/issues/1751",
+      "bodyHTML": "<p dir=\"auto\"><a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"1050964861\" data-permission-text=\"Title is private\" data-url=\"https://github.com/vernesong/OpenClash/issues/1751\" data-hovercard-type=\"issue\" data-hovercard-url=\"/vernesong/OpenClash/issues/1751/hovercard\" href=\"https://github.com/vernesong/OpenClash/issues/1751\">vernesong/OpenClash#1751</a></p>",
+      "createdAt": "2025-08-01T15:10:15Z",
+      "updatedAt": "2025-08-01T15:10:16Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Aethersailor"
+      },
+      "replies": [
+        {
+          "id": "DC_kwDOLAxyNs4A1RiR",
+          "body": "这个网易的filter规则我看了，已经默认就内置在里面了\n我怀疑是有其他新的域名，不过我不会抓🥹",
+          "bodyHTML": "<p dir=\"auto\">这个网易的filter规则我看了，已经默认就内置在里面了<br>\n我怀疑是有其他新的域名，不过我不会抓🥹</p>",
+          "createdAt": "2025-08-01T22:48:05Z",
+          "updatedAt": "2025-08-01T22:48:06Z",
+          "author": {
+            "login": "Giresharu"
+          }
+        }
+      ]
+    },
+    {
+      "id": "DC_kwDOLAxyNs4A1ipl",
+      "body": "同样问题，加速之后nat类型变成失败，也是已经把游戏机全部加入direct了，还是没用。之前用pc玩流放之路，出现过类似问题，uu加速成功但是登录界面无法登录，把流放之路登录相关的域名加入Fake-IP-Filter可以解决。但是ps上面游戏太多了，不可能一个一个去加域名吧？还是加uu加速相关的域名能解决？ 期待有大佬能解决",
+      "bodyHTML": "<p dir=\"auto\">同样问题，加速之后nat类型变成失败，也是已经把游戏机全部加入direct了，还是没用。之前用pc玩流放之路，出现过类似问题，uu加速成功但是登录界面无法登录，把流放之路登录相关的域名加入Fake-IP-Filter可以解决。但是ps上面游戏太多了，不可能一个一个去加域名吧？还是加uu加速相关的域名能解决？ 期待有大佬能解决</p>",
+      "createdAt": "2025-08-07T14:12:40Z",
+      "updatedAt": "2025-08-07T14:12:41Z",
+      "isAnswer": false,
+      "author": {
+        "login": "seven11sys"
+      },
+      "replies": [
+        {
+          "id": "DC_kwDOLAxyNs4A1i9-",
+          "body": "补充一下，同一个游戏用pc版+uu加速器玩就没问题，用ps版+uu插件主机加速就不行。",
+          "bodyHTML": "<p dir=\"auto\">补充一下，同一个游戏用pc版+uu加速器玩就没问题，用ps版+uu插件主机加速就不行。</p>",
+          "createdAt": "2025-08-07T16:13:48Z",
+          "updatedAt": "2025-08-07T16:13:49Z",
+          "author": {
+            "login": "seven11sys"
+          }
+        }
+      ]
+    },
+    {
+      "id": "DC_kwDOLAxyNs4A1o_S",
+      "body": "老哥，不要用增强模式，用混合模式，我的问题就解决了。",
+      "bodyHTML": "<p dir=\"auto\">老哥，不要用增强模式，用混合模式，我的问题就解决了。</p>",
+      "createdAt": "2025-08-10T06:26:10Z",
+      "updatedAt": "2025-08-10T06:26:11Z",
+      "isAnswer": false,
+      "author": {
+        "login": "seven11sys"
+      },
+      "replies": []
+    }
+  ]
+}

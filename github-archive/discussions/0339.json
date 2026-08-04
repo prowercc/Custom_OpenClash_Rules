@@ -1,0 +1,34 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4Ajdnw",
+    "number": 339,
+    "title": "ipv6源路由是做什么的，我看有的教程说不建议开启",
+    "body": "ipv6源路由是做什么的，我看有的教程说不建议开启，开启看直播源可能有问题，问了AI也说不建议开启，所以不太懂想请问下作者这个教程里面开启和不开启有什么区别吗",
+    "bodyHTML": "<p dir=\"auto\">ipv6源路由是做什么的，我看有的教程说不建议开启，开启看直播源可能有问题，问了AI也说不建议开启，所以不太懂想请问下作者这个教程里面开启和不开启有什么区别吗</p>",
+    "createdAt": "2025-12-31T04:44:24Z",
+    "updatedAt": "2025-12-31T13:09:21Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/339",
+    "author": {
+      "login": "raythalis"
+    },
+    "category": {
+      "name": "General",
+      "slug": "general"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4A6rKs",
+      "body": "确保你的IPv6流量从对应前缀的接口出去\n运营商普遍只分配1个IPV6地址前缀给你，开启这个选项没有副作用，或者说其实没作用\n如果运营商分配多个地址前缀给你，这个会有正向作用，没有副作用",
+      "bodyHTML": "<p dir=\"auto\">确保你的IPv6流量从对应前缀的接口出去<br>\n运营商普遍只分配1个IPV6地址前缀给你，开启这个选项没有副作用，或者说其实没作用<br>\n如果运营商分配多个地址前缀给你，这个会有正向作用，没有副作用</p>",
+      "createdAt": "2025-12-31T13:09:21Z",
+      "updatedAt": "2025-12-31T13:09:21Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Aethersailor"
+      },
+      "replies": []
+    }
+  ]
+}

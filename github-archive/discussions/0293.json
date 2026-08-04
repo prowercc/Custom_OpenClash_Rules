@@ -1,0 +1,34 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4Aho3B",
+    "number": 293,
+    "title": "Wiki 规则设置部分的图片没有引用",
+    "body": "Wiki 里 ![规则设置](https://github.com/Aethersailor/Custom_OpenClash_Rules/wiki/OpenClash-%E8%AE%BE%E7%BD%AE%E6%96%B9%E6%A1%88#34-%E8%A7%84%E5%88%99%E8%AE%BE%E7%BD%AE) 部分没有放图片，但是仓库里有相关图片 https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/doc/openclash/pics/custom_rules.png",
+    "bodyHTML": "<p dir=\"auto\">Wiki 里 <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/Aethersailor/Custom_OpenClash_Rules/wiki/OpenClash-%E8%AE%BE%E7%BD%AE%E6%96%B9%E6%A1%88#34-%E8%A7%84%E5%88%99%E8%AE%BE%E7%BD%AE\"><img src=\"https://github.com/Aethersailor/Custom_OpenClash_Rules/wiki/OpenClash-%E8%AE%BE%E7%BD%AE%E6%96%B9%E6%A1%88#34-%E8%A7%84%E5%88%99%E8%AE%BE%E7%BD%AE\" alt=\"规则设置\" style=\"max-width: 100%;\"></a> 部分没有放图片，但是仓库里有相关图片 <a href=\"https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/doc/openclash/pics/custom_rules.png\">https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/doc/openclash/pics/custom_rules.png</a></p>",
+    "createdAt": "2025-08-30T16:26:57Z",
+    "updatedAt": "2025-08-31T05:04:54Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/293",
+    "author": {
+      "login": "DongShaoNB"
+    },
+    "category": {
+      "name": "General",
+      "slug": "general"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4A2a6N",
+      "body": "规则设置里指向了其他页面，图片是在那里用的",
+      "bodyHTML": "<p dir=\"auto\">规则设置里指向了其他页面，图片是在那里用的</p>",
+      "createdAt": "2025-08-31T05:04:54Z",
+      "updatedAt": "2025-08-31T05:04:54Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Aethersailor"
+      },
+      "replies": []
+    }
+  ]
+}

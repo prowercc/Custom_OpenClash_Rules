@@ -1,0 +1,21 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4AcV1m",
+    "number": 81,
+    "title": "更新规则",
+    "body": "1. 部分冷门国内域名已经合并至 [GeoSite](https://github.com/v2fly/domain-list-community/pull/2381) 中；\r\n2. 完善 Google Play 分流([issue](https://github.com/Aethersailor/Custom_OpenClash_Rules/issues/79))；",
+    "bodyHTML": "<ol dir=\"auto\">\n<li>部分冷门国内域名已经合并至 <a href=\"https://github.com/v2fly/domain-list-community/pull/2381\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/v2fly/domain-list-community/pull/2381/hovercard\">GeoSite</a> 中；</li>\n<li>完善 Google Play 分流(<a href=\"https://github.com/Aethersailor/Custom_OpenClash_Rules/issues/79\" data-hovercard-type=\"issue\" data-hovercard-url=\"/Aethersailor/Custom_OpenClash_Rules/issues/79/hovercard\">issue</a>)；</li>\n</ol>",
+    "createdAt": "2024-11-05T14:29:39Z",
+    "updatedAt": "2024-11-05T14:29:40Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/81",
+    "author": {
+      "login": "Aethersailor"
+    },
+    "category": {
+      "name": "Announcements",
+      "slug": "announcements"
+    }
+  },
+  "comments": []
+}

@@ -1,0 +1,46 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4Aifgl",
+    "number": 315,
+    "title": "[OpenClash 设置方案错误]",
+    "body": "### Verify Steps\n\n- [x] 我已经在 [Issue Tracker](……/) 中找过我要提出的问题\n- [x] 我已经尝试通过观察日志、观察面板、检查 dns 解析流程等方式自行排查故障\n- [x] 我使用的是 OpenWrt/ImmortalWrt 官方发布固件或官方 ImageBuilder 生成的固件，非第三方编译版本\n- [x] 我部署的是主路由网络架构，而非旁路由\n- [x] 我使用的是最新的 dev 版本 OpenClash 和内核\n- [x] 我确定自己完全按照 Wiki 中的设置方案进行了设置\n- [x] 我知晓开发者已经完全检查过设置的可用性。\n- [x] 我确认我遇到的现象，确实是设置方案的 BUG 导致的\n- [x] 我有能力协助开发并解决此问题\n- [ ] 我提交的是无意义的质疑或提问\n\n### OpenClash Version\n\nv0.47.015\n\n### 描述设置方案存在的问题\n\n在bahamut网站看动漫的时会连接到buhamut.akamized.net，会触发 Custom_Direct_Classical里akamized.net的规则直连\n\n### 描述设置方案问题导致的故障现象\n\n看动漫时会直连akamized的cdn，速度上不去，一般只有几十kb/s，看视频很卡。\n\n<img width=\"1002\" height=\"92\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/3d3b6f82-4bee-4203-8a40-8bd4eb546abb\" />\n\n### 我提供的解决方案\n\n不懂技术，但是我试着临时注释掉akamized的直连规则，可以看到速度大幅提升。\n也许可以修改bahamut的代理规则，增加域名关键字匹配？ 不知道这个和 Custom_Direct_Classical的优先级哪个高",
+    "bodyHTML": "<h3 dir=\"auto\">Verify Steps</h3>\n<ul class=\"contains-task-list\">\n<li class=\"task-list-item\"><input type=\"checkbox\" id=\"\" disabled=\"\" class=\"task-list-item-checkbox\" aria-label=\"Completed task\" checked=\"\"> 我已经在 <a href=\"%E2%80%A6%E2%80%A6/\">Issue Tracker</a> 中找过我要提出的问题</li>\n<li class=\"task-list-item\"><input type=\"checkbox\" id=\"\" disabled=\"\" class=\"task-list-item-checkbox\" aria-label=\"Completed task\" checked=\"\"> 我已经尝试通过观察日志、观察面板、检查 dns 解析流程等方式自行排查故障</li>\n<li class=\"task-list-item\"><input type=\"checkbox\" id=\"\" disabled=\"\" class=\"task-list-item-checkbox\" aria-label=\"Completed task\" checked=\"\"> 我使用的是 OpenWrt/ImmortalWrt 官方发布固件或官方 ImageBuilder 生成的固件，非第三方编译版本</li>\n<li class=\"task-list-item\"><input type=\"checkbox\" id=\"\" disabled=\"\" class=\"task-list-item-checkbox\" aria-label=\"Completed task\" checked=\"\"> 我部署的是主路由网络架构，而非旁路由</li>\n<li class=\"task-list-item\"><input type=\"checkbox\" id=\"\" disabled=\"\" class=\"task-list-item-checkbox\" aria-label=\"Completed task\" checked=\"\"> 我使用的是最新的 dev 版本 OpenClash 和内核</li>\n<li class=\"task-list-item\"><input type=\"checkbox\" id=\"\" disabled=\"\" class=\"task-list-item-checkbox\" aria-label=\"Completed task\" checked=\"\"> 我确定自己完全按照 Wiki 中的设置方案进行了设置</li>\n<li class=\"task-list-item\"><input type=\"checkbox\" id=\"\" disabled=\"\" class=\"task-list-item-checkbox\" aria-label=\"Completed task\" checked=\"\"> 我知晓开发者已经完全检查过设置的可用性。</li>\n<li class=\"task-list-item\"><input type=\"checkbox\" id=\"\" disabled=\"\" class=\"task-list-item-checkbox\" aria-label=\"Completed task\" checked=\"\"> 我确认我遇到的现象，确实是设置方案的 BUG 导致的</li>\n<li class=\"task-list-item\"><input type=\"checkbox\" id=\"\" disabled=\"\" class=\"task-list-item-checkbox\" aria-label=\"Completed task\" checked=\"\"> 我有能力协助开发并解决此问题</li>\n<li class=\"task-list-item\"><input type=\"checkbox\" id=\"\" disabled=\"\" class=\"task-list-item-checkbox\" aria-label=\"Incomplete task\"> 我提交的是无意义的质疑或提问</li>\n</ul>\n<h3 dir=\"auto\">OpenClash Version</h3>\n<p dir=\"auto\">v0.47.015</p>\n<h3 dir=\"auto\">描述设置方案存在的问题</h3>\n<p dir=\"auto\">在bahamut网站看动漫的时会连接到buhamut.akamized.net，会触发 Custom_Direct_Classical里akamized.net的规则直连</p>\n<h3 dir=\"auto\">描述设置方案问题导致的故障现象</h3>\n<p dir=\"auto\">看动漫时会直连akamized的cdn，速度上不去，一般只有几十kb/s，看视频很卡。</p>\n<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://private-user-images.githubusercontent.com/216271514/502838615-3d3b6f82-4bee-4203-8a40-8bd4eb546abb.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMzEsIm5iZiI6MTc4NTg0NzgzMSwicGF0aCI6Ii8yMTYyNzE1MTQvNTAyODM4NjE1LTNkM2I2ZjgyLTRiZWUtNDIwMy04YTQwLThiZDRlYjU0NmFiYi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwODA0JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDgwNFQxMjUwMzFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT03OGZjYWI0Y2NhYmIwMDI0Yzk1N2ZlZTU1MmViY2I2NGIwZjQzMTQ3MjA5MDg3Nzk2MTkyMzBiNzYwMWQ4M2NiJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.w65pUx6AH8xbihnG8LQjryJMAFfBFXCVPrZsGjggGaU\"><img width=\"1002\" height=\"92\" alt=\"Image\" src=\"https://private-user-images.githubusercontent.com/216271514/502838615-3d3b6f82-4bee-4203-8a40-8bd4eb546abb.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMzEsIm5iZiI6MTc4NTg0NzgzMSwicGF0aCI6Ii8yMTYyNzE1MTQvNTAyODM4NjE1LTNkM2I2ZjgyLTRiZWUtNDIwMy04YTQwLThiZDRlYjU0NmFiYi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwODA0JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDgwNFQxMjUwMzFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT03OGZjYWI0Y2NhYmIwMDI0Yzk1N2ZlZTU1MmViY2I2NGIwZjQzMTQ3MjA5MDg3Nzk2MTkyMzBiNzYwMWQ4M2NiJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.w65pUx6AH8xbihnG8LQjryJMAFfBFXCVPrZsGjggGaU\" style=\"max-width: 100%; height: auto; max-height: 92px;; aspect-ratio: 1002 / 92; background-color: var(--bgColor-muted); border-radius: 6px\" class=\"js-gh-image-fallback\"></a>\n<h3 dir=\"auto\">我提供的解决方案</h3>\n<p dir=\"auto\">不懂技术，但是我试着临时注释掉akamized的直连规则，可以看到速度大幅提升。<br>\n也许可以修改bahamut的代理规则，增加域名关键字匹配？ 不知道这个和 Custom_Direct_Classical的优先级哪个高</p>",
+    "createdAt": "2025-10-18T07:31:08Z",
+    "updatedAt": "2025-10-19T04:38:51Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/315",
+    "author": {
+      "login": "seven11sys"
+    },
+    "category": {
+      "name": "Q&A",
+      "slug": "q-a"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4A4Jw2",
+      "body": "akamized.net 涉及大量的下载 CDN 地址，所以设置了直连，如果你有需要，可以通过自定义规则自己添加这个域名的代理规则，自定义规则的优先级高于所有规则",
+      "bodyHTML": "<p dir=\"auto\">akamized.net 涉及大量的下载 CDN 地址，所以设置了直连，如果你有需要，可以通过自定义规则自己添加这个域名的代理规则，自定义规则的优先级高于所有规则</p>",
+      "createdAt": "2025-10-18T09:18:05Z",
+      "updatedAt": "2025-10-19T04:38:52Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Aethersailor"
+      },
+      "replies": []
+    },
+    {
+      "id": "DC_kwDOLAxyNs4A4Jw3",
+      "body": "好的，谢谢大佬，自定义规则里面添加了bahamut的关键字匹配，解决了",
+      "bodyHTML": "<p dir=\"auto\">好的，谢谢大佬，自定义规则里面添加了bahamut的关键字匹配，解决了</p>",
+      "createdAt": "2025-10-18T09:27:19Z",
+      "updatedAt": "2025-10-19T04:38:52Z",
+      "isAnswer": false,
+      "author": {
+        "login": "seven11sys"
+      },
+      "replies": []
+    }
+  ]
+}

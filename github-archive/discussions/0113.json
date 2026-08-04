@@ -1,0 +1,21 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4AdD0r",
+    "number": 113,
+    "title": "喜欢研究的小伙伴可以试试mihomo内核神奇的代理合集与规则合集功能",
+    "body": "mihomo内核的功能其实非常完善，合理利用可以实现一份配置文件长期稳定运行：\r\n1. 利用代理合集功能：收录多个机场订阅并且自动更新\r\n2. 利用规则合集功能：收录多个规则来源自动更新\r\n以上功能均由内核实现，过程无需重启内核，服务稳定不中断",
+    "bodyHTML": "<p dir=\"auto\">mihomo内核的功能其实非常完善，合理利用可以实现一份配置文件长期稳定运行：</p>\n<ol dir=\"auto\">\n<li>利用代理合集功能：收录多个机场订阅并且自动更新</li>\n<li>利用规则合集功能：收录多个规则来源自动更新<br>\n以上功能均由内核实现，过程无需重启内核，服务稳定不中断</li>\n</ol>",
+    "createdAt": "2024-12-05T15:40:11Z",
+    "updatedAt": "2024-12-05T15:40:13Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/113",
+    "author": {
+      "login": "refined-fish"
+    },
+    "category": {
+      "name": "Show and tell",
+      "slug": "show-and-tell"
+    }
+  },
+  "comments": []
+}

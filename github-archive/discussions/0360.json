@@ -1,0 +1,34 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4Aj33I",
+    "number": 360,
+    "title": "无法打开clsah控制面板",
+    "body": "电脑浏览器无法打开clsah控制面板，手机可以\r\n<img width=\"2559\" height=\"1302\" alt=\"image\" src=\"https://github.com/user-attachments/assets/98307d6f-321b-4be4-9143-a9d8511f920c\" />\r\n",
+    "bodyHTML": "<p dir=\"auto\">电脑浏览器无法打开clsah控制面板，手机可以<br>\n<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://private-user-images.githubusercontent.com/99068464/542129350-98307d6f-321b-4be4-9143-a9d8511f920c.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMzEsIm5iZiI6MTc4NTg0NzgzMSwicGF0aCI6Ii85OTA2ODQ2NC81NDIxMjkzNTAtOTgzMDdkNmYtMzIxYi00YmU0LTkxNDMtYTlkODUxMWY5MjBjLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAzMVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTg3NjcyYmM3YzI2ODIxYzJjZWIzMmUxN2EwYTMxYjM5OTJmZTUzN2QzMWU4ZDgyMTM0NmU4NWQ5MjFlY2NhMmYmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.6ljBilxo5bVm9-j4t2aNyIGNxRIGK9qgpNXjrp3Qb9o\"><img width=\"2000\" height=\"1018\" alt=\"image\" src=\"https://private-user-images.githubusercontent.com/99068464/542129350-98307d6f-321b-4be4-9143-a9d8511f920c.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMzEsIm5iZiI6MTc4NTg0NzgzMSwicGF0aCI6Ii85OTA2ODQ2NC81NDIxMjkzNTAtOTgzMDdkNmYtMzIxYi00YmU0LTkxNDMtYTlkODUxMWY5MjBjLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAzMVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTg3NjcyYmM3YzI2ODIxYzJjZWIzMmUxN2EwYTMxYjM5OTJmZTUzN2QzMWU4ZDgyMTM0NmU4NWQ5MjFlY2NhMmYmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.6ljBilxo5bVm9-j4t2aNyIGNxRIGK9qgpNXjrp3Qb9o\" style=\"max-width: 100%; height: auto; max-height: 1018px;; aspect-ratio: 2000 / 1018; background-color: var(--bgColor-muted); border-radius: 6px\" class=\"js-gh-image-fallback\"></a></p>",
+    "createdAt": "2026-01-29T10:07:58Z",
+    "updatedAt": "2026-01-29T11:09:33Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/360",
+    "author": {
+      "login": "YanSGod"
+    },
+    "category": {
+      "name": "Q&A",
+      "slug": "q-a"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4A7qJi",
+      "body": "已经卸载重装解决，似乎是clash更新时，丢掉了nft_tproxy依赖",
+      "bodyHTML": "<p dir=\"auto\">已经卸载重装解决，似乎是clash更新时，丢掉了nft_tproxy依赖</p>",
+      "createdAt": "2026-01-29T11:09:28Z",
+      "updatedAt": "2026-01-29T11:09:28Z",
+      "isAnswer": false,
+      "author": {
+        "login": "YanSGod"
+      },
+      "replies": []
+    }
+  ]
+}

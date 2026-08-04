@@ -1,0 +1,21 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4Acl8G",
+    "number": 88,
+    "title": "更新",
+    "body": "2024年11月17日更新：\r\n1. 增加 Amazon (亚马逊)购物网站相关规则。",
+    "bodyHTML": "<p dir=\"auto\">2024年11月17日更新：</p>\n<ol dir=\"auto\">\n<li>增加 Amazon (亚马逊)购物网站相关规则。</li>\n</ol>",
+    "createdAt": "2024-11-17T03:20:11Z",
+    "updatedAt": "2024-11-17T03:20:12Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/88",
+    "author": {
+      "login": "Aethersailor"
+    },
+    "category": {
+      "name": "Announcements",
+      "slug": "announcements"
+    }
+  },
+  "comments": []
+}

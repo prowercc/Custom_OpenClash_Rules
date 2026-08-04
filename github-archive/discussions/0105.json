@@ -1,0 +1,21 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4AcxEN",
+    "number": 105,
+    "title": "更新模板",
+    "body": "1. “国外电商”分组增加 Ozon 规则；\r\nOzon 不需要梯子也能访问，增加该规则是以备不时之需，如果日常使用该网站发现问题请及时反馈。",
+    "bodyHTML": "<ol dir=\"auto\">\n<li>“国外电商”分组增加 Ozon 规则；<br>\nOzon 不需要梯子也能访问，增加该规则是以备不时之需，如果日常使用该网站发现问题请及时反馈。</li>\n</ol>",
+    "createdAt": "2024-11-24T05:05:58Z",
+    "updatedAt": "2024-11-24T05:05:58Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/105",
+    "author": {
+      "login": "Aethersailor"
+    },
+    "category": {
+      "name": "Announcements",
+      "slug": "announcements"
+    }
+  },
+  "comments": []
+}

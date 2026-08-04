@@ -1,0 +1,21 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4AiAQG",
+    "number": 304,
+    "title": "你好，如果觉得软路由的小包转发不如硬路由，家里的网络应该怎样配置？谢谢",
+    "body": "你好，看了你的wiki，建议不要配置旁路网管。我现在是光猫下面直接一个软路由负责拨号和路由，但是以后想把主路由换成硬路由，这样的话应该怎样配置呢，谢谢",
+    "bodyHTML": "<p dir=\"auto\">你好，看了你的wiki，建议不要配置旁路网管。我现在是光猫下面直接一个软路由负责拨号和路由，但是以后想把主路由换成硬路由，这样的话应该怎样配置呢，谢谢</p>",
+    "createdAt": "2025-09-18T05:15:09Z",
+    "updatedAt": "2025-09-18T05:15:10Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/304",
+    "author": {
+      "login": "xyfsmile"
+    },
+    "category": {
+      "name": "General",
+      "slug": "general"
+    }
+  },
+  "comments": []
+}

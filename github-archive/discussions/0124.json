@@ -1,0 +1,34 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4AdWDH",
+    "number": 124,
+    "title": "github缓存问题",
+    "body": "大佬们，github更新raw文件会有5min缓存这个问题怎么解决的呀",
+    "bodyHTML": "<p dir=\"auto\">大佬们，github更新raw文件会有5min缓存这个问题怎么解决的呀</p>",
+    "createdAt": "2024-12-16T09:06:07Z",
+    "updatedAt": "2024-12-16T10:40:57Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/124",
+    "author": {
+      "login": "squarelimber"
+    },
+    "category": {
+      "name": "Q&A",
+      "slug": "q-a"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4AsLDK",
+      "body": "没遇到过",
+      "bodyHTML": "<p dir=\"auto\">没遇到过</p>",
+      "createdAt": "2024-12-16T10:40:57Z",
+      "updatedAt": "2024-12-16T10:40:58Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Aethersailor"
+      },
+      "replies": []
+    }
+  ]
+}

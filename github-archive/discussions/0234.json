@@ -1,0 +1,45 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4Af6wk",
+    "number": 234,
+    "title": "搭建一个直连端口可行吗",
+    "body": "比如在软路由docker里面加一个socks5容器，设置其ip地址直连，然后把所有需要直连的软件都设成走这个代理。",
+    "bodyHTML": "<p dir=\"auto\">比如在软路由docker里面加一个socks5容器，设置其ip地址直连，然后把所有需要直连的软件都设成走这个代理。</p>",
+    "createdAt": "2025-05-24T04:28:23Z",
+    "updatedAt": "2025-05-24T09:19:48Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/234",
+    "author": {
+      "login": "changhe3"
+    },
+    "category": {
+      "name": "General",
+      "slug": "general"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4AykAR",
+      "body": "理论上可以，但着实没必要",
+      "bodyHTML": "<p dir=\"auto\">理论上可以，但着实没必要</p>",
+      "createdAt": "2025-05-24T07:37:22Z",
+      "updatedAt": "2025-05-24T07:37:23Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Aethersailor"
+      },
+      "replies": [
+        {
+          "id": "DC_kwDOLAxyNs4AykLy",
+          "body": "我试了一下 亲测有效 但是不到5分钟就把系统搞崩了:)",
+          "bodyHTML": "<p dir=\"auto\">我试了一下 亲测有效 但是不到5分钟就把系统搞崩了:)</p>",
+          "createdAt": "2025-05-24T09:19:48Z",
+          "updatedAt": "2025-05-24T09:19:49Z",
+          "author": {
+            "login": "changhe3"
+          }
+        }
+      ]
+    }
+  ]
+}

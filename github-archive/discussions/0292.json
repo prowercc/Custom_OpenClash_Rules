@@ -1,0 +1,45 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4Aho1F",
+    "number": 292,
+    "title": "ChatGPT 相关的连接，不出现在控制面板中，分流规则无法生效",
+    "body": "我按 Wiki 配置了 OpenClash 和 IPv6, 但是一直没办法正常访问 ChatGPT （访问 https://chatgpt.com/ 一直显示不知道哪里的一个香港的 IPv4)。想问下大佬，下一步有啥方案\r\n\r\n做了以下尝试：\r\n\r\n1. 配置分流 ChatGPT 使用台湾节点（之前使用 ssrplus 时用过这个节点，可以访问 ChatGPT）\r\n2. 关闭 Chrome QUIC （v2ex 看到的方案）\r\n3. 尝试访问 ChatGPT，但是在控制面板中一直没有 ChatGPT 相关的连接\r\n\r\n<img width=\"1738\" height=\"1494\" alt=\"image\" src=\"https://github.com/user-attachments/assets/dc372972-98f3-4905-8b2f-330cb4ed43d6\" />\r\n\r\n4. 后面尝试使用全局模式，GLOBAL 选择了台湾节点，但是访问 https://chatgpt.com/ 还是那个谜一样的香港 IP\r\n\r\n",
+    "bodyHTML": "<p dir=\"auto\">我按 Wiki 配置了 OpenClash 和 IPv6, 但是一直没办法正常访问 ChatGPT （访问 <a href=\"https://chatgpt.com/\" rel=\"nofollow\">https://chatgpt.com/</a> 一直显示不知道哪里的一个香港的 IPv4)。想问下大佬，下一步有啥方案</p>\n<p dir=\"auto\">做了以下尝试：</p>\n<ol dir=\"auto\">\n<li>配置分流 ChatGPT 使用台湾节点（之前使用 ssrplus 时用过这个节点，可以访问 ChatGPT）</li>\n<li>关闭 Chrome QUIC （v2ex 看到的方案）</li>\n<li>尝试访问 ChatGPT，但是在控制面板中一直没有 ChatGPT 相关的连接</li>\n</ol>\n<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://private-user-images.githubusercontent.com/18503844/483888523-dc372972-98f3-4905-8b2f-330cb4ed43d6.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMzEsIm5iZiI6MTc4NTg0NzgzMSwicGF0aCI6Ii8xODUwMzg0NC80ODM4ODg1MjMtZGMzNzI5NzItOThmMy00OTA1LThiMmYtMzMwY2I0ZWQ0M2Q2LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAzMVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWZlNjVlOTdjYmFjOWE5ZjEyZmM5Nzc1NTAyOWFjYWViYWIzOTA3ZmE0ZDlkMjgxZDJhY2M2ZWU1NTM2ODFhZTEmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.P3wq29uoQbQRTQ59dnnXhKkXAEI2MbPUSYvGc2IqWZg\"><img width=\"1738\" height=\"1494\" alt=\"image\" src=\"https://private-user-images.githubusercontent.com/18503844/483888523-dc372972-98f3-4905-8b2f-330cb4ed43d6.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMzEsIm5iZiI6MTc4NTg0NzgzMSwicGF0aCI6Ii8xODUwMzg0NC80ODM4ODg1MjMtZGMzNzI5NzItOThmMy00OTA1LThiMmYtMzMwY2I0ZWQ0M2Q2LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAzMVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWZlNjVlOTdjYmFjOWE5ZjEyZmM5Nzc1NTAyOWFjYWViYWIzOTA3ZmE0ZDlkMjgxZDJhY2M2ZWU1NTM2ODFhZTEmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.P3wq29uoQbQRTQ59dnnXhKkXAEI2MbPUSYvGc2IqWZg\" style=\"max-width: 100%; height: auto; max-height: 1494px;; aspect-ratio: 1738 / 1494; background-color: var(--bgColor-muted); border-radius: 6px\" class=\"js-gh-image-fallback\"></a>\n<ol start=\"4\" dir=\"auto\">\n<li>后面尝试使用全局模式，GLOBAL 选择了台湾节点，但是访问 <a href=\"https://chatgpt.com/\" rel=\"nofollow\">https://chatgpt.com/</a> 还是那个谜一样的香港 IP</li>\n</ol>",
+    "createdAt": "2025-08-30T15:24:52Z",
+    "updatedAt": "2025-08-31T03:47:02Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/292",
+    "author": {
+      "login": "Rainsho"
+    },
+    "category": {
+      "name": "Q&A",
+      "slug": "q-a"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4A2a0r",
+      "body": "机场节点问题，落地出口在香港，但是落地IP解锁失效",
+      "bodyHTML": "<p dir=\"auto\">机场节点问题，落地出口在香港，但是落地IP解锁失效</p>",
+      "createdAt": "2025-08-31T02:39:55Z",
+      "updatedAt": "2025-08-31T02:39:55Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Aethersailor"
+      },
+      "replies": [
+        {
+          "id": "DC_kwDOLAxyNs4A2a2_",
+          "body": "我刚做了个大胆的尝试，把 OpenClash 关掉了。发现所有外网依然可访问，而且 IP 还是那个香港的 IP。瞬间明了了，估计是之前倒腾的时候有个服务（不确定是 OpenClash 还是 Passwall 新固件只装了它俩）关闭的时候没能正常退出进程。\r\n\r\n**重启路由器**，现在它就正常了！\r\n\r\n建议后面把**重启**加入问题排查的 SOP 😂\r\n\r\n还是感谢大佬，Wiki 学到不少东西。\r\n",
+          "bodyHTML": "<p dir=\"auto\">我刚做了个大胆的尝试，把 OpenClash 关掉了。发现所有外网依然可访问，而且 IP 还是那个香港的 IP。瞬间明了了，估计是之前倒腾的时候有个服务（不确定是 OpenClash 还是 Passwall 新固件只装了它俩）关闭的时候没能正常退出进程。</p>\n<p dir=\"auto\"><strong>重启路由器</strong>，现在它就正常了！</p>\n<p dir=\"auto\">建议后面把<strong>重启</strong>加入问题排查的 SOP 😂</p>\n<p dir=\"auto\">还是感谢大佬，Wiki 学到不少东西。</p>",
+          "createdAt": "2025-08-31T03:46:43Z",
+          "updatedAt": "2025-08-31T03:46:44Z",
+          "author": {
+            "login": "Rainsho"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4Af7np",
+    "number": 237,
+    "title": "请教各位，按照教程设置了，还是存在DNS泄露",
+    "body": "\r\n![image](https://github.com/user-attachments/assets/640a38d9-8e69-41e2-8902-002515f76125)\r\n![image](https://github.com/user-attachments/assets/9bfb39b2-80d4-479d-af53-c1af2bcef76d)\r\n",
+    "bodyHTML": "<p dir=\"auto\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://private-user-images.githubusercontent.com/50684067/447329094-640a38d9-8e69-41e2-8902-002515f76125.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMjgsIm5iZiI6MTc4NTg0NzgyOCwicGF0aCI6Ii81MDY4NDA2Ny80NDczMjkwOTQtNjQwYTM4ZDktOGU2OS00MWUyLTg5MDItMDAyNTE1Zjc2MTI1LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAyOFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTU4ZGQyYzEzNTg3ZTFkZTAzODhmZTEyMmY4ZWM0NWQxMjVkNzQxNzRjYjFkMDI1NWFiNTZmOWM4YzAyZWU2ZjImWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.BhXGRNQK5Gm2zR1AL-0ehPHzgApQXOalmuvyLms-zVY\"><img src=\"https://private-user-images.githubusercontent.com/50684067/447329094-640a38d9-8e69-41e2-8902-002515f76125.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMjgsIm5iZiI6MTc4NTg0NzgyOCwicGF0aCI6Ii81MDY4NDA2Ny80NDczMjkwOTQtNjQwYTM4ZDktOGU2OS00MWUyLTg5MDItMDAyNTE1Zjc2MTI1LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAyOFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTU4ZGQyYzEzNTg3ZTFkZTAzODhmZTEyMmY4ZWM0NWQxMjVkNzQxNzRjYjFkMDI1NWFiNTZmOWM4YzAyZWU2ZjImWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.BhXGRNQK5Gm2zR1AL-0ehPHzgApQXOalmuvyLms-zVY\" alt=\"image\" style=\"max-width: 100%;\"></a><br>\n<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://private-user-images.githubusercontent.com/50684067/447328705-9bfb39b2-80d4-479d-af53-c1af2bcef76d.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMjgsIm5iZiI6MTc4NTg0NzgyOCwicGF0aCI6Ii81MDY4NDA2Ny80NDczMjg3MDUtOWJmYjM5YjItODBkNC00NzlkLWFmNTMtYzFhZjJiY2VmNzZkLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAyOFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTdjYzA0ODgxYjdiMmNkOTc4NGI1ZjIzYzkyMjBjNjBjNDhlZTY2YTA4NTVlMTA2NGUzYjYwNmQ3OTBjNzMyYWUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.-OHs-EOcUDm5U419qF_CxyhGquP4zmd_ZfjB9Z3R-aw\"><img src=\"https://private-user-images.githubusercontent.com/50684067/447328705-9bfb39b2-80d4-479d-af53-c1af2bcef76d.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMjgsIm5iZiI6MTc4NTg0NzgyOCwicGF0aCI6Ii81MDY4NDA2Ny80NDczMjg3MDUtOWJmYjM5YjItODBkNC00NzlkLWFmNTMtYzFhZjJiY2VmNzZkLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAyOFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTdjYzA0ODgxYjdiMmNkOTc4NGI1ZjIzYzkyMjBjNjBjNDhlZTY2YTA4NTVlMTA2NGUzYjYwNmQ3OTBjNzMyYWUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.-OHs-EOcUDm5U419qF_CxyhGquP4zmd_ZfjB9Z3R-aw\" alt=\"image\" style=\"max-width: 100%;\"></a></p>",
+    "createdAt": "2025-05-25T11:50:41Z",
+    "updatedAt": "2025-05-25T11:56:03Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/237",
+    "author": {
+      "login": "dfgsdgsag73426"
+    },
+    "category": {
+      "name": "General",
+      "slug": "general"
+    }
+  },
+  "comments": []
+}

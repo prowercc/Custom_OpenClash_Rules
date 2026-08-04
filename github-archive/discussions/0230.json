@@ -1,0 +1,34 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4AfyVK",
+    "number": 230,
+    "title": "配置完后，为何某些Github地址还是打不开",
+    "body": "raw.githubusercontent.com 注意要是这个地址，是因为DNS没解析到还是具体什么原因导致的",
+    "bodyHTML": "<p dir=\"auto\">raw.githubusercontent.com 注意要是这个地址，是因为DNS没解析到还是具体什么原因导致的</p>",
+    "createdAt": "2025-05-15T14:58:11Z",
+    "updatedAt": "2025-05-16T02:45:59Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/230",
+    "author": {
+      "login": "shenyichen"
+    },
+    "category": {
+      "name": "Q&A",
+      "slug": "q-a"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4AyORk",
+      "body": "只描述症状的一概无法解决\n自行检查dns解析结果以及在面板中检查github分流情况",
+      "bodyHTML": "<p dir=\"auto\">只描述症状的一概无法解决<br>\n自行检查dns解析结果以及在面板中检查github分流情况</p>",
+      "createdAt": "2025-05-15T15:19:25Z",
+      "updatedAt": "2025-05-16T02:46:00Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Aethersailor"
+      },
+      "replies": []
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4AhuJE",
+    "number": 300,
+    "title": "国内代理节点 是不是不能用这个规则",
+    "body": "开启了绕过大陆之后 国内的代理不行     用的这个规则   - SRC-IP-CIDR,10.0.10.0/24,GLOBAL  有其他办法吗。",
+    "bodyHTML": "<p dir=\"auto\">开启了绕过大陆之后 国内的代理不行     用的这个规则   - SRC-IP-CIDR,10.0.10.0/24,GLOBAL  有其他办法吗。</p>",
+    "createdAt": "2025-09-04T10:32:24Z",
+    "updatedAt": "2025-09-05T12:21:50Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/300",
+    "author": {
+      "login": "abxian"
+    },
+    "category": {
+      "name": "Q&A",
+      "slug": "q-a"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4A2ni2",
+      "body": "关闭绕过大陆，然后用自定义规则自己补充",
+      "bodyHTML": "<p dir=\"auto\">关闭绕过大陆，然后用自定义规则自己补充</p>",
+      "createdAt": "2025-09-05T12:21:50Z",
+      "updatedAt": "2025-09-05T19:42:11Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Aethersailor"
+      },
+      "replies": []
+    }
+  ]
+}

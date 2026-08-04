@@ -1,0 +1,70 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4AiHzZ",
+    "number": 307,
+    "title": "dnsmasq提供的dns服务异常",
+    "body": "1、现象：\r\ncentos7.9使用dnsmasq提供的dns服务，nslookup cip.cc可以和119.29.29.29返回同样ip解析，但是curl cip.cc时，提示无法解析：\r\n[root@esxi-centos7-1 ~]# curl cip.cc\r\ncurl: (6) Could not resolve host: cip.cc; Unknown error\r\n2、dnsmasq的问题依据：\r\n关闭dnsmasq的dns重定向（dns劫持）后，使用119.29.29.29后正常返回",
+    "bodyHTML": "<p dir=\"auto\">1、现象：<br>\ncentos7.9使用dnsmasq提供的dns服务，nslookup cip.cc可以和119.29.29.29返回同样ip解析，但是curl cip.cc时，提示无法解析：<br>\n[root@esxi-centos7-1 ~]# curl cip.cc<br>\ncurl: (6) Could not resolve host: cip.cc; Unknown error<br>\n2、dnsmasq的问题依据：<br>\n关闭dnsmasq的dns重定向（dns劫持）后，使用119.29.29.29后正常返回</p>",
+    "createdAt": "2025-09-25T11:24:00Z",
+    "updatedAt": "2025-09-28T09:39:30Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/307",
+    "author": {
+      "login": "lysics"
+    },
+    "category": {
+      "name": "Q&A",
+      "slug": "q-a"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4A3WgJ",
+      "body": "<img width=\"621\" height=\"1002\" alt=\"1\" src=\"https://github.com/user-attachments/assets/c61a71c3-4b1e-4a9e-96d2-d92147549bb7\" />\r\n",
+      "bodyHTML": "<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://private-user-images.githubusercontent.com/81244438/493883079-c61a71c3-4b1e-4a9e-96d2-d92147549bb7.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxNDMsIm5iZiI6MTc4NTg0Nzg0MywicGF0aCI6Ii84MTI0NDQzOC80OTM4ODMwNzktYzYxYTcxYzMtNGIxZS00YTllLTk2ZDItZDkyMTQ3NTQ5YmI3LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTA0M1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTk0MDc0OWIwZTA2YmJmMDRjYTYwYTM3YzViN2ZlMWE0M2ZhM2UyOWEyZDI4YjJkY2RhNWZlOTk3NzAxNjg0YTQmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.xLR6LFz0EMCAw5CW_zmXvyhEyTuUH6Z632aI1oEcE0M\"><img width=\"621\" height=\"1002\" alt=\"1\" src=\"https://private-user-images.githubusercontent.com/81244438/493883079-c61a71c3-4b1e-4a9e-96d2-d92147549bb7.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxNDMsIm5iZiI6MTc4NTg0Nzg0MywicGF0aCI6Ii84MTI0NDQzOC80OTM4ODMwNzktYzYxYTcxYzMtNGIxZS00YTllLTk2ZDItZDkyMTQ3NTQ5YmI3LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTA0M1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTk0MDc0OWIwZTA2YmJmMDRjYTYwYTM3YzViN2ZlMWE0M2ZhM2UyOWEyZDI4YjJkY2RhNWZlOTk3NzAxNjg0YTQmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.xLR6LFz0EMCAw5CW_zmXvyhEyTuUH6Z632aI1oEcE0M\" style=\"max-width: 100%; height: auto; max-height: 1002px;; aspect-ratio: 621 / 1002; background-color: var(--bgColor-muted); border-radius: 6px\" class=\"js-gh-image-fallback\"></a>",
+      "createdAt": "2025-09-25T11:43:06Z",
+      "updatedAt": "2025-09-25T11:43:08Z",
+      "isAnswer": false,
+      "author": {
+        "login": "lysics"
+      },
+      "replies": []
+    },
+    {
+      "id": "DC_kwDOLAxyNs4A3ZK2",
+      "body": "@Aethersailor 希望大佬帮解答下，万分感谢，无法使用dnsmasq的dns服务配置内网域名解析",
+      "bodyHTML": "<p dir=\"auto\"><a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/Aethersailor/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/Aethersailor\">@Aethersailor</a> 希望大佬帮解答下，万分感谢，无法使用dnsmasq的dns服务配置内网域名解析</p>",
+      "createdAt": "2025-09-26T11:08:59Z",
+      "updatedAt": "2025-09-26T11:09:01Z",
+      "isAnswer": false,
+      "author": {
+        "login": "lysics"
+      },
+      "replies": []
+    },
+    {
+      "id": "DC_kwDOLAxyNs4A3aqK",
+      "body": "又折腾了几天，发现curl -4 cip.cc可以，curl 访问ipv6网站可以，然后我配置dns v6服务器优先，暂时可以用了，但是不知道为啥",
+      "bodyHTML": "<p dir=\"auto\">又折腾了几天，发现curl -4 cip.cc可以，curl 访问ipv6网站可以，然后我配置dns v6服务器优先，暂时可以用了，但是不知道为啥</p>",
+      "createdAt": "2025-09-27T01:53:31Z",
+      "updatedAt": "2025-09-27T01:53:34Z",
+      "isAnswer": false,
+      "author": {
+        "login": "lysics"
+      },
+      "replies": []
+    },
+    {
+      "id": "DC_kwDOLAxyNs4A3cJ4",
+      "body": "这个不太了解",
+      "bodyHTML": "<p dir=\"auto\">这个不太了解</p>",
+      "createdAt": "2025-09-28T09:39:29Z",
+      "updatedAt": "2025-09-28T09:39:31Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Aethersailor"
+      },
+      "replies": []
+    }
+  ]
+}

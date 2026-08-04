@@ -1,0 +1,55 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4AhEFW",
+    "number": 278,
+    "title": "可否增加直接使用yaml的配置方案",
+    "body": "发现部分机场转换不了订阅，别的直接使用yaml方案就正常",
+    "bodyHTML": "<p dir=\"auto\">发现部分机场转换不了订阅，别的直接使用yaml方案就正常</p>",
+    "createdAt": "2025-08-02T17:46:12Z",
+    "updatedAt": "2025-08-02T18:16:27Z",
+    "closedAt": "2025-08-02T18:16:27Z",
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/278",
+    "author": {
+      "login": "mjyhj"
+    },
+    "category": {
+      "name": "Ideas",
+      "slug": "ideas"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4A1S_e",
+      "body": "这个不考虑",
+      "bodyHTML": "<p dir=\"auto\">这个不考虑</p>",
+      "createdAt": "2025-08-02T17:51:00Z",
+      "updatedAt": "2025-08-02T17:51:01Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Aethersailor"
+      },
+      "replies": [
+        {
+          "id": "DC_kwDOLAxyNs4A1S_q",
+          "body": "好的谢谢，那请问有没有什么办法可以解决这个问题",
+          "bodyHTML": "<p dir=\"auto\">好的谢谢，那请问有没有什么办法可以解决这个问题</p>",
+          "createdAt": "2025-08-02T17:53:46Z",
+          "updatedAt": "2025-08-02T17:53:47Z",
+          "author": {
+            "login": "mjyhj"
+          }
+        },
+        {
+          "id": "DC_kwDOLAxyNs4A1TBL",
+          "body": "> 好的谢谢，那请问有没有什么办法可以解决这个问题\r\n\r\n换成频道里支持vless的后端就可以了",
+          "bodyHTML": "<blockquote>\n<p dir=\"auto\">好的谢谢，那请问有没有什么办法可以解决这个问题</p>\n</blockquote>\n<p dir=\"auto\">换成频道里支持vless的后端就可以了</p>",
+          "createdAt": "2025-08-02T18:16:24Z",
+          "updatedAt": "2025-08-02T18:16:25Z",
+          "author": {
+            "login": "mjyhj"
+          }
+        }
+      ]
+    }
+  ]
+}

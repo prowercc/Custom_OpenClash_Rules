@@ -1,0 +1,21 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4Ab4dg",
+    "number": 60,
+    "title": "更新模板 和 Wiki",
+    "body": "1. 更新模板，修改策略组名称避免流媒体解锁功能失效 \nhttps://github.com/Aethersailor/Custom_OpenClash_Rules/issues/44 (感谢 [wuiiled](https://github.com/wuiiled))\r\n2. 广告拦截设置方法更新适配 OpenClash 最新 Dev 版 \nhttps://github.com/Aethersailor/Custom_OpenClash_Rules/issues/59\r\n3. 更新一些关于下载流量的设置 \nhttps://github.com/Aethersailor/Custom_OpenClash_Rules/issues/57",
+    "bodyHTML": "<ol dir=\"auto\">\n<li>更新模板，修改策略组名称避免流媒体解锁功能失效<br>\n<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"2554160256\" data-permission-text=\"Title is private\" data-url=\"https://github.com/Aethersailor/Custom_OpenClash_Rules/issues/44\" data-hovercard-type=\"issue\" data-hovercard-url=\"/Aethersailor/Custom_OpenClash_Rules/issues/44/hovercard\" href=\"https://github.com/Aethersailor/Custom_OpenClash_Rules/issues/44\">#44</a> (感谢 <a href=\"https://github.com/wuiiled\">wuiiled</a>)</li>\n<li>广告拦截设置方法更新适配 OpenClash 最新 Dev 版<br>\n<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"2582668542\" data-permission-text=\"Title is private\" data-url=\"https://github.com/Aethersailor/Custom_OpenClash_Rules/issues/59\" data-hovercard-type=\"issue\" data-hovercard-url=\"/Aethersailor/Custom_OpenClash_Rules/issues/59/hovercard\" href=\"https://github.com/Aethersailor/Custom_OpenClash_Rules/issues/59\">#59</a></li>\n<li>更新一些关于下载流量的设置<br>\n<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"2580520080\" data-permission-text=\"Title is private\" data-url=\"https://github.com/Aethersailor/Custom_OpenClash_Rules/issues/57\" data-hovercard-type=\"issue\" data-hovercard-url=\"/Aethersailor/Custom_OpenClash_Rules/issues/57/hovercard\" href=\"https://github.com/Aethersailor/Custom_OpenClash_Rules/issues/57\">#57</a></li>\n</ol>",
+    "createdAt": "2024-10-12T09:05:52Z",
+    "updatedAt": "2024-10-12T18:38:03Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/60",
+    "author": {
+      "login": "Aethersailor"
+    },
+    "category": {
+      "name": "Announcements",
+      "slug": "announcements"
+    }
+  },
+  "comments": []
+}

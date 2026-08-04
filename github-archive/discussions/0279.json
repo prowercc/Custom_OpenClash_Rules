@@ -1,0 +1,21 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4AhJry",
+    "number": 279,
+    "title": "请问光猫作为主路由的问题。",
+    "body": "大佬你好，我是小白。\r\n我在本文本节\r\nhttps://github.com/Aethersailor/Custom_OpenClash_Rules/wiki/%E5%85%B3%E4%BA%8E%E2%80%9C%E6%97%81%E8%B7%AF%E7%94%B1%E2%80%9D%E7%9A%84%E4%B8%80%E4%BA%9B%E5%90%90%E6%A7%BD#3-%E7%BD%91%E4%B8%8A%E6%95%99%E7%A8%8B%E7%9C%9F%E7%9A%84%E6%B2%A1%E9%97%AE%E9%A2%98\r\n“有些人甚至用光猫做主路由，然后再搞个 OpenWrt 旁路由，真的无力吐槽了。”\r\n和本节\r\nhttps://github.com/Aethersailor/Custom_OpenClash_Rules/wiki/%E5%85%B3%E4%BA%8E%E2%80%9C%E6%97%81%E8%B7%AF%E7%94%B1%E2%80%9D%E7%9A%84%E4%B8%80%E4%BA%9B%E5%90%90%E6%A7%BD#10-%E5%AE%B6%E5%BA%AD%E7%BD%91%E7%BB%9C%E5%BA%94%E5%BD%93%E6%98%AF%E4%BB%80%E4%B9%88%E6%A0%B7%E7%9A%84\r\n“搭建家用网路你就直接一个 OpenWrt 主路由 + Mesh 或 AP+AC（AP 数量少的话，连 AC 都不需要）”\r\n\r\n有疑问。\r\n\r\n我家的光猫如果不进行任何设置的话，默认不是桥接模式，这种情况下我如果直接将软路由接入光猫WAN口（设置协议: DHCP 客户端），软路由LAN口接入家用普通光猫（静态地址），那么这样是不是就构成您提到的“光猫做主路由，然后再搞个 OpenWrt 旁路由”。\r\n\r\n我的问题是我这么操作有误吗，或者说，光猫必须设置桥接，由软路由拨号是最佳操作？",
+    "bodyHTML": "<p dir=\"auto\">大佬你好，我是小白。<br>\n我在本文本节<br>\n<a href=\"https://github.com/Aethersailor/Custom_OpenClash_Rules/wiki/%E5%85%B3%E4%BA%8E%E2%80%9C%E6%97%81%E8%B7%AF%E7%94%B1%E2%80%9D%E7%9A%84%E4%B8%80%E4%BA%9B%E5%90%90%E6%A7%BD#3-%E7%BD%91%E4%B8%8A%E6%95%99%E7%A8%8B%E7%9C%9F%E7%9A%84%E6%B2%A1%E9%97%AE%E9%A2%98\">https://github.com/Aethersailor/Custom_OpenClash_Rules/wiki/%E5%85%B3%E4%BA%8E%E2%80%9C%E6%97%81%E8%B7%AF%E7%94%B1%E2%80%9D%E7%9A%84%E4%B8%80%E4%BA%9B%E5%90%90%E6%A7%BD#3-%E7%BD%91%E4%B8%8A%E6%95%99%E7%A8%8B%E7%9C%9F%E7%9A%84%E6%B2%A1%E9%97%AE%E9%A2%98</a><br>\n“有些人甚至用光猫做主路由，然后再搞个 OpenWrt 旁路由，真的无力吐槽了。”<br>\n和本节<br>\n<a href=\"https://github.com/Aethersailor/Custom_OpenClash_Rules/wiki/%E5%85%B3%E4%BA%8E%E2%80%9C%E6%97%81%E8%B7%AF%E7%94%B1%E2%80%9D%E7%9A%84%E4%B8%80%E4%BA%9B%E5%90%90%E6%A7%BD#10-%E5%AE%B6%E5%BA%AD%E7%BD%91%E7%BB%9C%E5%BA%94%E5%BD%93%E6%98%AF%E4%BB%80%E4%B9%88%E6%A0%B7%E7%9A%84\">https://github.com/Aethersailor/Custom_OpenClash_Rules/wiki/%E5%85%B3%E4%BA%8E%E2%80%9C%E6%97%81%E8%B7%AF%E7%94%B1%E2%80%9D%E7%9A%84%E4%B8%80%E4%BA%9B%E5%90%90%E6%A7%BD#10-%E5%AE%B6%E5%BA%AD%E7%BD%91%E7%BB%9C%E5%BA%94%E5%BD%93%E6%98%AF%E4%BB%80%E4%B9%88%E6%A0%B7%E7%9A%84</a><br>\n“搭建家用网路你就直接一个 OpenWrt 主路由 + Mesh 或 AP+AC（AP 数量少的话，连 AC 都不需要）”</p>\n<p dir=\"auto\">有疑问。</p>\n<p dir=\"auto\">我家的光猫如果不进行任何设置的话，默认不是桥接模式，这种情况下我如果直接将软路由接入光猫WAN口（设置协议: DHCP 客户端），软路由LAN口接入家用普通光猫（静态地址），那么这样是不是就构成您提到的“光猫做主路由，然后再搞个 OpenWrt 旁路由”。</p>\n<p dir=\"auto\">我的问题是我这么操作有误吗，或者说，光猫必须设置桥接，由软路由拨号是最佳操作？</p>",
+    "createdAt": "2025-08-06T00:31:18Z",
+    "updatedAt": "2025-08-06T06:42:44Z",
+    "closedAt": "2025-08-06T06:42:44Z",
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/279",
+    "author": {
+      "login": "Minecraftft"
+    },
+    "category": {
+      "name": "Q&A",
+      "slug": "q-a"
+    }
+  },
+  "comments": []
+}

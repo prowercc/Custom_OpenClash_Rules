@@ -1,0 +1,34 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4AhjpW",
+    "number": 286,
+    "title": "最新openclash的覆写模块现已支持远程订阅，更加方便插件的远程管理及统一配置、订阅，能否更新一下广告拦截的设置方式？",
+    "body": "\r\n",
+    "bodyHTML": "",
+    "createdAt": "2025-08-25T06:34:02Z",
+    "updatedAt": "2025-08-25T06:46:31Z",
+    "closedAt": "2025-08-25T06:46:31Z",
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/286",
+    "author": {
+      "login": "levi882"
+    },
+    "category": {
+      "name": "Ideas",
+      "slug": "ideas"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4A2Mhb",
+      "body": "好吧，看错了，以为是开发者插件设置",
+      "bodyHTML": "<p dir=\"auto\">好吧，看错了，以为是开发者插件设置</p>",
+      "createdAt": "2025-08-25T06:46:25Z",
+      "updatedAt": "2025-08-25T06:46:26Z",
+      "isAnswer": false,
+      "author": {
+        "login": "levi882"
+      },
+      "replies": []
+    }
+  ]
+}

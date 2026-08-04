@@ -1,0 +1,34 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4AgS-z",
+    "number": 251,
+    "title": "开发者版本的OpenClash已经开始支持Smart内核切换",
+    "body": "请问现有的配置文件需要做什么相应调整吗？",
+    "bodyHTML": "<p dir=\"auto\">请问现有的配置文件需要做什么相应调整吗？</p>",
+    "createdAt": "2025-06-18T04:14:11Z",
+    "updatedAt": "2025-06-18T09:45:56Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/251",
+    "author": {
+      "login": "sun1a2b3c"
+    },
+    "category": {
+      "name": "Ideas",
+      "slug": "ideas"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4Azhop",
+      "body": "目前本项目配置文件尚不支持 Smart 内核的新特性，等订阅后端转换工具支持后才会跟进",
+      "bodyHTML": "<p dir=\"auto\">目前本项目配置文件尚不支持 Smart 内核的新特性，等订阅后端转换工具支持后才会跟进</p>",
+      "createdAt": "2025-06-18T09:45:56Z",
+      "updatedAt": "2025-06-18T09:45:57Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Aethersailor"
+      },
+      "replies": []
+    }
+  ]
+}

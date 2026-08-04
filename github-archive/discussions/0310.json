@@ -1,0 +1,46 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4AiV23",
+    "number": 310,
+    "title": "在线订阅转换之后节点变少了",
+    "body": "如题，在启用了在线订阅转换之后，节点数量少了很多。\r\n不使用订阅转换的时候，`手动选择`中有70多个节点。启用了在线订阅转换之后，就只有20多个了。\r\n更换了多个订阅转换后端，还是一样的，不知道怎么回事。\r\n求助大佬们。\r\n<img width=\"640\" height=\"799\" alt=\"image\" src=\"https://github.com/user-attachments/assets/57fb4c01-5f92-4b94-bcb2-39c2f6392d58\" />\r\n",
+    "bodyHTML": "<p dir=\"auto\">如题，在启用了在线订阅转换之后，节点数量少了很多。<br>\n不使用订阅转换的时候，<code class=\"notranslate\">手动选择</code>中有70多个节点。启用了在线订阅转换之后，就只有20多个了。<br>\n更换了多个订阅转换后端，还是一样的，不知道怎么回事。<br>\n求助大佬们。<br>\n<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://private-user-images.githubusercontent.com/95362537/499149977-57fb4c01-5f92-4b94-bcb2-39c2f6392d58.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMzEsIm5iZiI6MTc4NTg0NzgzMSwicGF0aCI6Ii85NTM2MjUzNy80OTkxNDk5NzctNTdmYjRjMDEtNWY5Mi00Yjk0LWJjYjItMzljMmY2MzkyZDU4LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAzMVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTM3NmM1NWVhNDEyYWFkYjNiZDQ3MGFkZTVkMDRlYzE3ODlhM2MyNzNlYzE1YWVhMGZhODFiOGMyY2E5ZGE4OWEmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.5W8y6woFoxMJeE31iUMGDba4Qc2MWqqK7ycMwTLHRtU\"><img width=\"640\" height=\"799\" alt=\"image\" src=\"https://private-user-images.githubusercontent.com/95362537/499149977-57fb4c01-5f92-4b94-bcb2-39c2f6392d58.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMzEsIm5iZiI6MTc4NTg0NzgzMSwicGF0aCI6Ii85NTM2MjUzNy80OTkxNDk5NzctNTdmYjRjMDEtNWY5Mi00Yjk0LWJjYjItMzljMmY2MzkyZDU4LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAzMVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTM3NmM1NWVhNDEyYWFkYjNiZDQ3MGFkZTVkMDRlYzE3ODlhM2MyNzNlYzE1YWVhMGZhODFiOGMyY2E5ZGE4OWEmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.5W8y6woFoxMJeE31iUMGDba4Qc2MWqqK7ycMwTLHRtU\" style=\"max-width: 100%; height: auto; max-height: 799px;; aspect-ratio: 640 / 799; background-color: var(--bgColor-muted); border-radius: 6px\" class=\"js-gh-image-fallback\"></a></p>",
+    "createdAt": "2025-10-09T03:12:23Z",
+    "updatedAt": "2025-10-14T09:13:44Z",
+    "closedAt": "2025-10-14T09:13:44Z",
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/310",
+    "author": {
+      "login": "kasuha07"
+    },
+    "category": {
+      "name": "Q&A",
+      "slug": "q-a"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4A33Rm",
+      "body": "一般都是UA问题，可以试一试这个，https://sub.zrfme.com/\r\n还有需要更多信息，例如在什么软件中能完整显示全部节点， 是不是被过滤的为hy2等新协议，等\r\n注意：在线订阅转换存在隐私泄露风险\r\n<!-- ““我也没有完全搞明白，我的机场链接也有这个问题”” -->",
+      "bodyHTML": "<p dir=\"auto\">一般都是UA问题，可以试一试这个，<a href=\"https://sub.zrfme.com/\" rel=\"nofollow\">https://sub.zrfme.com/</a><br>\n还有需要更多信息，例如在什么软件中能完整显示全部节点， 是不是被过滤的为hy2等新协议，等<br>\n注意：在线订阅转换存在隐私泄露风险</p>\n",
+      "createdAt": "2025-10-10T07:14:16Z",
+      "updatedAt": "2025-10-10T07:14:17Z",
+      "isAnswer": true,
+      "author": {
+        "login": "B-22"
+      },
+      "replies": []
+    },
+    {
+      "id": "DC_kwDOLAxyNs4A3-fR",
+      "body": "已解决，是订阅转换后端的问题。缺少的是vless节点，更换到MetaCubeX/subconverter后端就正常了。",
+      "bodyHTML": "<p dir=\"auto\">已解决，是订阅转换后端的问题。缺少的是vless节点，更换到MetaCubeX/subconverter后端就正常了。</p>",
+      "createdAt": "2025-10-14T09:13:33Z",
+      "updatedAt": "2025-10-14T09:13:34Z",
+      "isAnswer": false,
+      "author": {
+        "login": "kasuha07"
+      },
+      "replies": []
+    }
+  ]
+}

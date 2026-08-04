@@ -1,0 +1,34 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4AhamH",
+    "number": 280,
+    "title": "Question about Smart Failure",
+    "body": "完全follow教程，主路由，服务商DNS，没有任何瑕疵，Smart模型下载成功，但是一旦启用就报错：level=fatal msg=\"Parse config error: proxy group[0]: unsupported type: smart\"",
+    "bodyHTML": "<p dir=\"auto\">完全follow教程，主路由，服务商DNS，没有任何瑕疵，Smart模型下载成功，但是一旦启用就报错：level=fatal msg=\"Parse config error: proxy group[0]: unsupported type: smart\"</p>",
+    "createdAt": "2025-08-19T04:44:32Z",
+    "updatedAt": "2025-08-19T14:24:06Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/280",
+    "author": {
+      "login": "CATinTIN"
+    },
+    "category": {
+      "name": "General",
+      "slug": "general"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4A1_ei",
+      "body": "内核没切换smart内核",
+      "bodyHTML": "<p dir=\"auto\">内核没切换smart内核</p>",
+      "createdAt": "2025-08-19T14:24:06Z",
+      "updatedAt": "2025-08-19T14:24:07Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Aethersailor"
+      },
+      "replies": []
+    }
+  ]
+}

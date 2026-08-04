@@ -1,0 +1,34 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4AjxGU",
+    "number": 352,
+    "title": "可否添加关于俄罗斯的节点组",
+    "body": "如题，过滤关键字可以是俄罗斯",
+    "bodyHTML": "<p dir=\"auto\">如题，过滤关键字可以是俄罗斯</p>",
+    "createdAt": "2026-01-22T14:58:23Z",
+    "updatedAt": "2026-02-15T16:34:48Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/352",
+    "author": {
+      "login": "liuzhenghang"
+    },
+    "category": {
+      "name": "Ideas",
+      "slug": "ideas"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4A8Uig",
+      "body": "已添加 full 模板中",
+      "bodyHTML": "<p dir=\"auto\">已添加 full 模板中</p>",
+      "createdAt": "2026-02-15T16:34:48Z",
+      "updatedAt": "2026-02-15T16:34:48Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Aethersailor"
+      },
+      "replies": []
+    }
+  ]
+}

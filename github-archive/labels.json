@@ -1,0 +1,110 @@
+[
+  {
+    "id": 11552823558,
+    "node_id": "LA_kwDOLAxyNs8AAAACsJoZBg",
+    "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/labels/automerge",
+    "name": "automerge",
+    "color": "0e8a16",
+    "default": false,
+    "description": "Automatically merge after required checks pass"
+  },
+  {
+    "id": 6392178329,
+    "node_id": "LA_kwDOLAxyNs8AAAABfQDmmQ",
+    "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/labels/bug",
+    "name": "bug",
+    "color": "d73a4a",
+    "default": true,
+    "description": "Something isn't working"
+  },
+  {
+    "id": 11552823451,
+    "node_id": "LA_kwDOLAxyNs8AAAACsJoYmw",
+    "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/labels/dependencies",
+    "name": "dependencies",
+    "color": "0366d6",
+    "default": false,
+    "description": "Pull requests that update dependencies"
+  },
+  {
+    "id": 6392178332,
+    "node_id": "LA_kwDOLAxyNs8AAAABfQDmnA",
+    "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/labels/documentation",
+    "name": "documentation",
+    "color": "0075ca",
+    "default": true,
+    "description": "Improvements or additions to documentation"
+  },
+  {
+    "id": 6392178334,
+    "node_id": "LA_kwDOLAxyNs8AAAABfQDmng",
+    "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/labels/duplicate",
+    "name": "duplicate",
+    "color": "cfd3d7",
+    "default": true,
+    "description": "This issue or pull request already exists"
+  },
+  {
+    "id": 6392178335,
+    "node_id": "LA_kwDOLAxyNs8AAAABfQDmnw",
+    "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/labels/enhancement",
+    "name": "enhancement",
+    "color": "a2eeef",
+    "default": true,
+    "description": "New feature or request"
+  },
+  {
+    "id": 6392178337,
+    "node_id": "LA_kwDOLAxyNs8AAAABfQDmoQ",
+    "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/labels/good%20first%20issue",
+    "name": "good first issue",
+    "color": "7057ff",
+    "default": true,
+    "description": "Good for newcomers"
+  },
+  {
+    "id": 6392178336,
+    "node_id": "LA_kwDOLAxyNs8AAAABfQDmoA",
+    "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/labels/help%20wanted",
+    "name": "help wanted",
+    "color": "008672",
+    "default": true,
+    "description": "Extra attention is needed"
+  },
+  {
+    "id": 6392178339,
+    "node_id": "LA_kwDOLAxyNs8AAAABfQDmow",
+    "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/labels/invalid",
+    "name": "invalid",
+    "color": "e4e669",
+    "default": true,
+    "description": "This doesn't seem right"
+  },
+  {
+    "id": 6392178341,
+    "node_id": "LA_kwDOLAxyNs8AAAABfQDmpQ",
+    "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/labels/question",
+    "name": "question",
+    "color": "d876e3",
+    "default": true,
+    "description": "Further information is requested"
+  },
+  {
+    "id": 6392178343,
+    "node_id": "LA_kwDOLAxyNs8AAAABfQDmpw",
+    "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/labels/wontfix",
+    "name": "wontfix",
+    "color": "ffffff",
+    "default": true,
+    "description": "This will not be worked on"
+  },
+  {
+    "id": 7558172303,
+    "node_id": "LA_kwDOLAxyNs8AAAABwoCOjw",
+    "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/labels/%E6%97%A0%E5%85%B3",
+    "name": "无关",
+    "color": "1d76db",
+    "default": false,
+    "description": ""
+  }
+]

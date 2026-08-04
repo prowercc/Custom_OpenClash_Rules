@@ -1,0 +1,55 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4Ah15p",
+    "number": 302,
+    "title": "smart 策略自动切换",
+    "body": "启用覆写设置 => smart =>smart 策略自动切换， 内核启动会报错，取消勾选就没问题。 是我哪里没有设置对吗？ 求助求助！",
+    "bodyHTML": "<p dir=\"auto\">启用覆写设置 =&gt; smart =&gt;smart 策略自动切换， 内核启动会报错，取消勾选就没问题。 是我哪里没有设置对吗？ 求助求助！</p>",
+    "createdAt": "2025-09-09T15:10:47Z",
+    "updatedAt": "2025-09-13T05:39:34Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/302",
+    "author": {
+      "login": "actionzheng"
+    },
+    "category": {
+      "name": "Q&A",
+      "slug": "q-a"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4A2xLe",
+      "body": "更新smart内核了吗\r\n",
+      "bodyHTML": "<p dir=\"auto\">更新smart内核了吗</p>",
+      "createdAt": "2025-09-10T01:16:08Z",
+      "updatedAt": "2025-09-10T01:16:09Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Aethersailor"
+      },
+      "replies": [
+        {
+          "id": "DC_kwDOLAxyNs4A245k",
+          "body": "更换了",
+          "bodyHTML": "<p dir=\"auto\">更换了</p>",
+          "createdAt": "2025-09-13T00:36:45Z",
+          "updatedAt": "2025-09-13T00:36:46Z",
+          "author": {
+            "login": "actionzheng"
+          }
+        },
+        {
+          "id": "DC_kwDOLAxyNs4A25Fz",
+          "body": "> 更换了\n\n报错内容",
+          "bodyHTML": "<blockquote>\n<p dir=\"auto\">更换了</p>\n</blockquote>\n<p dir=\"auto\">报错内容</p>",
+          "createdAt": "2025-09-13T05:39:33Z",
+          "updatedAt": "2025-09-13T05:39:34Z",
+          "author": {
+            "login": "Aethersailor"
+          }
+        }
+      ]
+    }
+  ]
+}

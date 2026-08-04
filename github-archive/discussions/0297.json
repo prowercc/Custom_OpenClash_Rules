@@ -1,0 +1,34 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4AhsEe",
+    "number": 297,
+    "title": "[OpenClash 设置方案错误]",
+    "body": "### Verify Steps\n\n- [x] 我已经在 [Issue Tracker](……/) 中找过我要提出的问题\n- [x] 我已经尝试通过观察日志、观察面板、检查 dns 解析流程等方式自行排查故障\n- [x] 我使用的是 OpenWrt/ImmortalWrt 官方发布固件或官方 ImageBuilder 生成的固件，非第三方编译版本\n- [x] 我部署的是主路由网络架构，而非旁路由\n- [x] 我使用的是最新的 dev 版本 OpenClash 和内核\n- [x] 我确定自己完全按照 Wiki 中的设置方案进行了设置\n- [x] 我知晓开发者已经完全检查过设置的可用性。\n- [x] 我确认我遇到的现象，确实是设置方案的 BUG 导致的\n- [x] 我有能力协助开发并解决此问题\n- [ ] 我提交的是无意义的质疑或提问\n\n### OpenClash Version\n\nv0.47.001\n\n### 描述设置方案存在的问题\n\n之前我提的raw.githubusercontent.com DNS解析为0.0.0.0:443的问题找到根源了，是运营商提供的DNS服务器会间歇性的返回0.0.0.0:443的结果，这里就有个问题，为什么这个网址在规则里，还是会交给运营商的DNS服务器解析？\n\n### 描述设置方案问题导致的故障现象\n\n配置使用运营商的DNS导致污染。\n\n### 我提供的解决方案\n\n我希望搞清楚为什么在规则里的网址会由运营商DNS解析。",
+    "bodyHTML": "<h3 dir=\"auto\">Verify Steps</h3>\n<ul class=\"contains-task-list\">\n<li class=\"task-list-item\"><input type=\"checkbox\" id=\"\" disabled=\"\" class=\"task-list-item-checkbox\" aria-label=\"Completed task\" checked=\"\"> 我已经在 <a href=\"%E2%80%A6%E2%80%A6/\">Issue Tracker</a> 中找过我要提出的问题</li>\n<li class=\"task-list-item\"><input type=\"checkbox\" id=\"\" disabled=\"\" class=\"task-list-item-checkbox\" aria-label=\"Completed task\" checked=\"\"> 我已经尝试通过观察日志、观察面板、检查 dns 解析流程等方式自行排查故障</li>\n<li class=\"task-list-item\"><input type=\"checkbox\" id=\"\" disabled=\"\" class=\"task-list-item-checkbox\" aria-label=\"Completed task\" checked=\"\"> 我使用的是 OpenWrt/ImmortalWrt 官方发布固件或官方 ImageBuilder 生成的固件，非第三方编译版本</li>\n<li class=\"task-list-item\"><input type=\"checkbox\" id=\"\" disabled=\"\" class=\"task-list-item-checkbox\" aria-label=\"Completed task\" checked=\"\"> 我部署的是主路由网络架构，而非旁路由</li>\n<li class=\"task-list-item\"><input type=\"checkbox\" id=\"\" disabled=\"\" class=\"task-list-item-checkbox\" aria-label=\"Completed task\" checked=\"\"> 我使用的是最新的 dev 版本 OpenClash 和内核</li>\n<li class=\"task-list-item\"><input type=\"checkbox\" id=\"\" disabled=\"\" class=\"task-list-item-checkbox\" aria-label=\"Completed task\" checked=\"\"> 我确定自己完全按照 Wiki 中的设置方案进行了设置</li>\n<li class=\"task-list-item\"><input type=\"checkbox\" id=\"\" disabled=\"\" class=\"task-list-item-checkbox\" aria-label=\"Completed task\" checked=\"\"> 我知晓开发者已经完全检查过设置的可用性。</li>\n<li class=\"task-list-item\"><input type=\"checkbox\" id=\"\" disabled=\"\" class=\"task-list-item-checkbox\" aria-label=\"Completed task\" checked=\"\"> 我确认我遇到的现象，确实是设置方案的 BUG 导致的</li>\n<li class=\"task-list-item\"><input type=\"checkbox\" id=\"\" disabled=\"\" class=\"task-list-item-checkbox\" aria-label=\"Completed task\" checked=\"\"> 我有能力协助开发并解决此问题</li>\n<li class=\"task-list-item\"><input type=\"checkbox\" id=\"\" disabled=\"\" class=\"task-list-item-checkbox\" aria-label=\"Incomplete task\"> 我提交的是无意义的质疑或提问</li>\n</ul>\n<h3 dir=\"auto\">OpenClash Version</h3>\n<p dir=\"auto\">v0.47.001</p>\n<h3 dir=\"auto\">描述设置方案存在的问题</h3>\n<p dir=\"auto\">之前我提的raw.githubusercontent.com DNS解析为0.0.0.0:443的问题找到根源了，是运营商提供的DNS服务器会间歇性的返回0.0.0.0:443的结果，这里就有个问题，为什么这个网址在规则里，还是会交给运营商的DNS服务器解析？</p>\n<h3 dir=\"auto\">描述设置方案问题导致的故障现象</h3>\n<p dir=\"auto\">配置使用运营商的DNS导致污染。</p>\n<h3 dir=\"auto\">我提供的解决方案</h3>\n<p dir=\"auto\">我希望搞清楚为什么在规则里的网址会由运营商DNS解析。</p>",
+    "createdAt": "2025-09-02T08:16:00Z",
+    "updatedAt": "2025-09-02T11:21:00Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/297",
+    "author": {
+      "login": "Git816Hub"
+    },
+    "category": {
+      "name": "Q&A",
+      "slug": "q-a"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4A2fc1",
+      "body": "按照本项目的设置，raw.githubusercontent.com是交给机场节点解析的，个例问题，建议自行排查\r\n另外非模板和设置方案问题请不要发issue，请移步discussions",
+      "bodyHTML": "<p dir=\"auto\">按照本项目的设置，raw.githubusercontent.com是交给机场节点解析的，个例问题，建议自行排查<br>\n另外非模板和设置方案问题请不要发issue，请移步discussions</p>",
+      "createdAt": "2025-09-02T11:20:48Z",
+      "updatedAt": "2025-09-02T11:38:30Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Aethersailor"
+      },
+      "replies": []
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4Aj32r",
+    "number": 359,
+    "title": "打开github链接会被重定向到百度",
+    "body": "按照教程设置的，确定是clash导致，关掉就就正常了",
+    "bodyHTML": "<p dir=\"auto\">按照教程设置的，确定是clash导致，关掉就就正常了</p>",
+    "createdAt": "2026-01-29T10:03:00Z",
+    "updatedAt": "2026-01-29T11:57:01Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/359",
+    "author": {
+      "login": "YanSGod"
+    },
+    "category": {
+      "name": "Q&A",
+      "slug": "q-a"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4A7qQA",
+      "body": "面板中指定github走代理",
+      "bodyHTML": "<p dir=\"auto\">面板中指定github走代理</p>",
+      "createdAt": "2026-01-29T11:57:00Z",
+      "updatedAt": "2026-01-29T12:05:17Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Aethersailor"
+      },
+      "replies": []
+    }
+  ]
+}

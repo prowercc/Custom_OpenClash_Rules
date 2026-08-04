@@ -1,0 +1,57 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4Aab0h",
+    "number": 10,
+    "title": "给用subconvert的提个醒",
+    "body": "由于我自己规则也很全面,就看看Aethersailor然后补充到自己的规则上面,结果怎么测试都存在DNS泄露,用Aethersailor的就没有泄露，openclash没改只能是订阅文件的问题\r\n\r\nruleset=🔮 AI,rules\\Self\\Clash\\Ruleset\\AI.list\r\nruleset=🔮 AI,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Copilot/Copilot.list\r\nruleset=🔮 AI,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/OpenAI/OpenAI.list\r\nruleset=🔮 AI,clash-classic:https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/BardAI/BardAI.yaml,86400\r\nruleset=🔮 AI,https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/OpenAi.list\r\nruleset=🔮 AI,clash-classic:https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Claude/Claude.yaml,86400\r\nruleset=🔮 AI,clash-classic:https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/BardAI/BardAI.yaml,86400\r\nruleset=🔮 AI,clash-classic:https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Gemini/Gemini.yaml,86400\r\n\r\n试了一个多小时，每个ruleset逐个排查，最后发现是`ruleset=🔮 AI,rules\\Self\\Clash\\Ruleset\\AI.list`,我发现只要加了这一行,openclash里就会存在dns泄露,删掉就正常,目前不清楚什么原因，AI.list也只有两个配置\r\nDOMAIN-KEYWORD,perplexity\r\nDOMAIN-SUFFIX,lingq.com\r\nopenclash配置文件也没看出来异常，有可能是subconvert的 Bug\r\n\r\n另外,我不是很理解DNS泄露是如何避免的,可能我搞错了openclash的原理，如访问一个链接,\r\n`er6xxxxxxv-192.ipleak.net:443`,openclash发现规则中没有后,不是会通过NameServer和fallback同时DNS查询吗,然后判定为国外IP走漏网之鱼,这时候用到NameServer查询不是已经dns泄露了吗，如果不进行dns查询的话，怎么知道这个域名走国内还是国外，只依靠GEO数据库和大陆白名单就够了吗？\r\n\r\n另外，在此感谢Aethersailor作出的贡献\r\n",
+    "bodyHTML": "<p dir=\"auto\">由于我自己规则也很全面,就看看Aethersailor然后补充到自己的规则上面,结果怎么测试都存在DNS泄露,用Aethersailor的就没有泄露，openclash没改只能是订阅文件的问题</p>\n<p dir=\"auto\">ruleset=🔮 AI,rules\\Self\\Clash\\Ruleset\\AI.list<br>\nruleset=🔮 AI,<a href=\"https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Copilot/Copilot.list\" rel=\"nofollow\">https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Copilot/Copilot.list</a><br>\nruleset=🔮 AI,<a href=\"https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/OpenAI/OpenAI.list\" rel=\"nofollow\">https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/OpenAI/OpenAI.list</a><br>\nruleset=🔮 AI,clash-classic:<a href=\"https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/BardAI/BardAI.yaml,86400\" rel=\"nofollow\">https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/BardAI/BardAI.yaml,86400</a><br>\nruleset=🔮 AI,<a href=\"https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/OpenAi.list\" rel=\"nofollow\">https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/OpenAi.list</a><br>\nruleset=🔮 AI,clash-classic:<a href=\"https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Claude/Claude.yaml,86400\" rel=\"nofollow\">https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Claude/Claude.yaml,86400</a><br>\nruleset=🔮 AI,clash-classic:<a href=\"https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/BardAI/BardAI.yaml,86400\" rel=\"nofollow\">https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/BardAI/BardAI.yaml,86400</a><br>\nruleset=🔮 AI,clash-classic:<a href=\"https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Gemini/Gemini.yaml,86400\" rel=\"nofollow\">https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Gemini/Gemini.yaml,86400</a></p>\n<p dir=\"auto\">试了一个多小时，每个ruleset逐个排查，最后发现是<code class=\"notranslate\">ruleset=🔮 AI,rules\\Self\\Clash\\Ruleset\\AI.list</code>,我发现只要加了这一行,openclash里就会存在dns泄露,删掉就正常,目前不清楚什么原因，AI.list也只有两个配置<br>\nDOMAIN-KEYWORD,perplexity<br>\nDOMAIN-SUFFIX,lingq.com<br>\nopenclash配置文件也没看出来异常，有可能是subconvert的 Bug</p>\n<p dir=\"auto\">另外,我不是很理解DNS泄露是如何避免的,可能我搞错了openclash的原理，如访问一个链接,<br>\n<code class=\"notranslate\">er6xxxxxxv-192.ipleak.net:443</code>,openclash发现规则中没有后,不是会通过NameServer和fallback同时DNS查询吗,然后判定为国外IP走漏网之鱼,这时候用到NameServer查询不是已经dns泄露了吗，如果不进行dns查询的话，怎么知道这个域名走国内还是国外，只依靠GEO数据库和大陆白名单就够了吗？</p>\n<p dir=\"auto\">另外，在此感谢Aethersailor作出的贡献</p>",
+    "createdAt": "2024-07-13T10:17:06Z",
+    "updatedAt": "2024-07-13T14:19:07Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/10",
+    "author": {
+      "login": "XCJYO"
+    },
+    "category": {
+      "name": "General",
+      "slug": "general"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4AmS6o",
+      "body": "你的 AI.list 的内容理论上并不会导致泄露，请问你的规则有没有引用一些体积巨大的规则碎片？比如某些条目达到数万条的规则文件\r\n订阅转换网站大多对单个规则碎片的规则条目数量做了限制，如果引用的规则碎片中的条目超出了这个限制，那么转换后的配置文件的规则部分就会有所缺失。比如订阅转换网站限制单个规则碎片2000条，那么2000条之后的条目就会丢失，ipleak.net可能会命中的规则（包括漏网之鱼）因为缺失会不存在，肯定就产生泄露了。\r\n个人推测有可能是上述情况，你可以观察一下 OpenClash > 配置管理页面左边的配置文件是否存在这个情况\r\n\r\n\r\n关于如何避免泄露，在本仓库的模板中，所有 IP 类规则全部加了 no-resolve ，并且er6xxxxxxv-192.ipleak.net:443 会命中 ruleset=🐟 漏网之鱼,[]FINAL 这个策略组，然后按照 dashboard 中选择的节点直接就交给远端服务器解析了，不会再去依靠 NameServer 做判断，所以不会产生泄露\r\n\r\n整个分流确实是在 GEO 数据库和大陆白名单的基础上完成的，用一些规则碎片做了一些补充，所有的 IP 类型规则都加了 no-resolve 这个是关键。缺点就是极个别的小众网站可能会走代理，但我实际日常使用中几乎没有影响\r\n",
+      "bodyHTML": "<p dir=\"auto\">你的 AI.list 的内容理论上并不会导致泄露，请问你的规则有没有引用一些体积巨大的规则碎片？比如某些条目达到数万条的规则文件<br>\n订阅转换网站大多对单个规则碎片的规则条目数量做了限制，如果引用的规则碎片中的条目超出了这个限制，那么转换后的配置文件的规则部分就会有所缺失。比如订阅转换网站限制单个规则碎片2000条，那么2000条之后的条目就会丢失，ipleak.net可能会命中的规则（包括漏网之鱼）因为缺失会不存在，肯定就产生泄露了。<br>\n个人推测有可能是上述情况，你可以观察一下 OpenClash &gt; 配置管理页面左边的配置文件是否存在这个情况</p>\n<p dir=\"auto\">关于如何避免泄露，在本仓库的模板中，所有 IP 类规则全部加了 no-resolve ，并且er6xxxxxxv-192.ipleak.net:443 会命中 ruleset=🐟 漏网之鱼,[]FINAL 这个策略组，然后按照 dashboard 中选择的节点直接就交给远端服务器解析了，不会再去依靠 NameServer 做判断，所以不会产生泄露</p>\n<p dir=\"auto\">整个分流确实是在 GEO 数据库和大陆白名单的基础上完成的，用一些规则碎片做了一些补充，所有的 IP 类型规则都加了 no-resolve 这个是关键。缺点就是极个别的小众网站可能会走代理，但我实际日常使用中几乎没有影响</p>",
+      "createdAt": "2024-07-13T12:37:27Z",
+      "updatedAt": "2024-07-13T13:01:59Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Aethersailor"
+      },
+      "replies": []
+    },
+    {
+      "id": "DC_kwDOLAxyNs4AmS7c",
+      "body": "我没有用订阅转换网站,是[subconvert](https://github.com/tindy2013/subconverter),本地部署的一个订阅转换工具,应该就是缺失导致的",
+      "bodyHTML": "<p dir=\"auto\">我没有用订阅转换网站,是<a href=\"https://github.com/tindy2013/subconverter\">subconvert</a>,本地部署的一个订阅转换工具,应该就是缺失导致的</p>",
+      "createdAt": "2024-07-13T13:18:45Z",
+      "updatedAt": "2024-07-13T13:18:46Z",
+      "isAnswer": false,
+      "author": {
+        "login": "XCJYO"
+      },
+      "replies": [
+        {
+          "id": "DC_kwDOLAxyNs4AmS_6",
+          "body": "有个参数可以修改最大允许的条目数量，找一下吧",
+          "bodyHTML": "<p dir=\"auto\">有个参数可以修改最大允许的条目数量，找一下吧</p>",
+          "createdAt": "2024-07-13T14:19:07Z",
+          "updatedAt": "2024-07-13T14:19:07Z",
+          "author": {
+            "login": "Aethersailor"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2317 @@
+{
+  "issue": {
+    "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/209",
+    "repository_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules",
+    "labels_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/209/labels{/name}",
+    "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/209/comments",
+    "events_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/209/events",
+    "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/pull/209",
+    "id": 2996216392,
+    "node_id": "PR_kwDOLAxyNs6SqGaG",
+    "number": 209,
+    "title": "Feat/add gfw gg config",
+    "user": {
+      "login": "hirinnLH",
+      "id": 49181867,
+      "node_id": "MDQ6VXNlcjQ5MTgxODY3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/49181867?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/hirinnLH",
+      "html_url": "https://github.com/hirinnLH",
+      "followers_url": "https://api.github.com/users/hirinnLH/followers",
+      "following_url": "https://api.github.com/users/hirinnLH/following{/other_user}",
+      "gists_url": "https://api.github.com/users/hirinnLH/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/hirinnLH/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/hirinnLH/subscriptions",
+      "organizations_url": "https://api.github.com/users/hirinnLH/orgs",
+      "repos_url": "https://api.github.com/users/hirinnLH/repos",
+      "events_url": "https://api.github.com/users/hirinnLH/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/hirinnLH/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "labels": [],
+    "state": "closed",
+    "locked": false,
+    "assignees": [],
+    "milestone": null,
+    "comments": 1,
+    "created_at": "2025-04-15T12:13:40Z",
+    "updated_at": "2025-04-15T12:15:07Z",
+    "closed_at": "2025-04-15T12:14:50Z",
+    "assignee": null,
+    "author_association": "NONE",
+    "active_lock_reason": null,
+    "draft": false,
+    "pull_request": {
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/209",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/pull/209",
+      "diff_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/pull/209.diff",
+      "patch_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/pull/209.patch",
+      "merged_at": null
+    },
+    "body": "add Poland and the uk proxy group",
+    "closed_by": {
+      "login": "hirinnLH",
+      "id": 49181867,
+      "node_id": "MDQ6VXNlcjQ5MTgxODY3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/49181867?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/hirinnLH",
+      "html_url": "https://github.com/hirinnLH",
+      "followers_url": "https://api.github.com/users/hirinnLH/followers",
+      "following_url": "https://api.github.com/users/hirinnLH/following{/other_user}",
+      "gists_url": "https://api.github.com/users/hirinnLH/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/hirinnLH/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/hirinnLH/subscriptions",
+      "organizations_url": "https://api.github.com/users/hirinnLH/orgs",
+      "repos_url": "https://api.github.com/users/hirinnLH/repos",
+      "events_url": "https://api.github.com/users/hirinnLH/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/hirinnLH/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "reactions": {
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/209/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "timeline_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/209/timeline",
+    "performed_via_github_app": null,
+    "state_reason": null
+  },
+  "comments": [
+    {
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/comments/2804847513",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/pull/209#issuecomment-2804847513",
+      "issue_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/209",
+      "id": 2804847513,
+      "node_id": "IC_kwDOLAxyNs6nLpOZ",
+      "user": {
+        "login": "hirinnLH",
+        "id": 49181867,
+        "node_id": "MDQ6VXNlcjQ5MTgxODY3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49181867?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hirinnLH",
+        "html_url": "https://github.com/hirinnLH",
+        "followers_url": "https://api.github.com/users/hirinnLH/followers",
+        "following_url": "https://api.github.com/users/hirinnLH/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hirinnLH/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hirinnLH/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hirinnLH/subscriptions",
+        "organizations_url": "https://api.github.com/users/hirinnLH/orgs",
+        "repos_url": "https://api.github.com/users/hirinnLH/repos",
+        "events_url": "https://api.github.com/users/hirinnLH/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hirinnLH/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2025-04-15T12:15:06Z",
+      "updated_at": "2025-04-15T12:15:06Z",
+      "body": "raise pr wrong place",
+      "author_association": "NONE",
+      "reactions": {
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/comments/2804847513/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    }
+  ],
+  "pull": {
+    "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/209",
+    "id": 2460509830,
+    "node_id": "PR_kwDOLAxyNs6SqGaG",
+    "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/pull/209",
+    "diff_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/pull/209.diff",
+    "patch_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/pull/209.patch",
+    "issue_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/209",
+    "number": 209,
+    "state": "closed",
+    "locked": false,
+    "title": "Feat/add gfw gg config",
+    "user": {
+      "login": "hirinnLH",
+      "id": 49181867,
+      "node_id": "MDQ6VXNlcjQ5MTgxODY3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/49181867?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/hirinnLH",
+      "html_url": "https://github.com/hirinnLH",
+      "followers_url": "https://api.github.com/users/hirinnLH/followers",
+      "following_url": "https://api.github.com/users/hirinnLH/following{/other_user}",
+      "gists_url": "https://api.github.com/users/hirinnLH/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/hirinnLH/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/hirinnLH/subscriptions",
+      "organizations_url": "https://api.github.com/users/hirinnLH/orgs",
+      "repos_url": "https://api.github.com/users/hirinnLH/repos",
+      "events_url": "https://api.github.com/users/hirinnLH/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/hirinnLH/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "body": "add Poland and the uk proxy group",
+    "created_at": "2025-04-15T12:13:40Z",
+    "updated_at": "2025-04-15T12:15:07Z",
+    "closed_at": "2025-04-15T12:14:50Z",
+    "merged_at": null,
+    "merge_commit_sha": null,
+    "assignees": [],
+    "requested_reviewers": [],
+    "requested_teams": [],
+    "labels": [],
+    "milestone": null,
+    "draft": false,
+    "commits_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/209/commits",
+    "review_comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/209/comments",
+    "review_comment_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/comments{/number}",
+    "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/209/comments",
+    "statuses_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/statuses/2e215a14c5677ff5c76ce8faa2bdf1acb6b81396",
+    "head": {
+      "label": "hirinnLH:feat/add_gfw_gg_config",
+      "ref": "feat/add_gfw_gg_config",
+      "sha": "2e215a14c5677ff5c76ce8faa2bdf1acb6b81396",
+      "user": {
+        "login": "hirinnLH",
+        "id": 49181867,
+        "node_id": "MDQ6VXNlcjQ5MTgxODY3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49181867?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hirinnLH",
+        "html_url": "https://github.com/hirinnLH",
+        "followers_url": "https://api.github.com/users/hirinnLH/followers",
+        "following_url": "https://api.github.com/users/hirinnLH/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hirinnLH/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hirinnLH/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hirinnLH/subscriptions",
+        "organizations_url": "https://api.github.com/users/hirinnLH/orgs",
+        "repos_url": "https://api.github.com/users/hirinnLH/repos",
+        "events_url": "https://api.github.com/users/hirinnLH/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hirinnLH/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "repo": {
+        "id": 922504612,
+        "node_id": "R_kgDONvxNpA",
+        "name": "Custom_OpenClash_Rules",
+        "full_name": "hirinnLH/Custom_OpenClash_Rules",
+        "private": false,
+        "owner": {
+          "login": "hirinnLH",
+          "id": 49181867,
+          "node_id": "MDQ6VXNlcjQ5MTgxODY3",
+          "avatar_url": "https://avatars.githubusercontent.com/u/49181867?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/hirinnLH",
+          "html_url": "https://github.com/hirinnLH",
+          "followers_url": "https://api.github.com/users/hirinnLH/followers",
+          "following_url": "https://api.github.com/users/hirinnLH/following{/other_user}",
+          "gists_url": "https://api.github.com/users/hirinnLH/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/hirinnLH/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/hirinnLH/subscriptions",
+          "organizations_url": "https://api.github.com/users/hirinnLH/orgs",
+          "repos_url": "https://api.github.com/users/hirinnLH/repos",
+          "events_url": "https://api.github.com/users/hirinnLH/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/hirinnLH/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/hirinnLH/Custom_OpenClash_Rules",
+        "description": "分流完善的 OpenClash 订阅转换模板，搭配保姆级 OpenClash 设置教程，无需套娃其他插件即可实现完美分流、DNS无污染无泄漏，且快速的国内外上网体验。",
+        "fork": true,
+        "url": "https://api.github.com/repos/hirinnLH/Custom_OpenClash_Rules",
+        "forks_url": "https://api.github.com/repos/hirinnLH/Custom_OpenClash_Rules/forks",
+        "keys_url": "https://api.github.com/repos/hirinnLH/Custom_OpenClash_Rules/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/hirinnLH/Custom_OpenClash_Rules/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/hirinnLH/Custom_OpenClash_Rules/teams",
+        "hooks_url": "https://api.github.com/repos/hirinnLH/Custom_OpenClash_Rules/hooks",
+        "issue_events_url": "https://api.github.com/repos/hirinnLH/Custom_OpenClash_Rules/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/hirinnLH/Custom_OpenClash_Rules/events",
+        "assignees_url": "https://api.github.com/repos/hirinnLH/Custom_OpenClash_Rules/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/hirinnLH/Custom_OpenClash_Rules/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/hirinnLH/Custom_OpenClash_Rules/tags",
+        "blobs_url": "https://api.github.com/repos/hirinnLH/Custom_OpenClash_Rules/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/hirinnLH/Custom_OpenClash_Rules/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/hirinnLH/Custom_OpenClash_Rules/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/hirinnLH/Custom_OpenClash_Rules/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/hirinnLH/Custom_OpenClash_Rules/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/hirinnLH/Custom_OpenClash_Rules/languages",
+        "stargazers_url": "https://api.github.com/repos/hirinnLH/Custom_OpenClash_Rules/stargazers",
+        "contributors_url": "https://api.github.com/repos/hirinnLH/Custom_OpenClash_Rules/contributors",
+        "subscribers_url": "https://api.github.com/repos/hirinnLH/Custom_OpenClash_Rules/subscribers",
+        "subscription_url": "https://api.github.com/repos/hirinnLH/Custom_OpenClash_Rules/subscription",
+        "commits_url": "https://api.github.com/repos/hirinnLH/Custom_OpenClash_Rules/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/hirinnLH/Custom_OpenClash_Rules/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/hirinnLH/Custom_OpenClash_Rules/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/hirinnLH/Custom_OpenClash_Rules/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/hirinnLH/Custom_OpenClash_Rules/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/hirinnLH/Custom_OpenClash_Rules/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/hirinnLH/Custom_OpenClash_Rules/merges",
+        "archive_url": "https://api.github.com/repos/hirinnLH/Custom_OpenClash_Rules/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/hirinnLH/Custom_OpenClash_Rules/downloads",
+        "issues_url": "https://api.github.com/repos/hirinnLH/Custom_OpenClash_Rules/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/hirinnLH/Custom_OpenClash_Rules/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/hirinnLH/Custom_OpenClash_Rules/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/hirinnLH/Custom_OpenClash_Rules/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/hirinnLH/Custom_OpenClash_Rules/labels{/name}",
+        "releases_url": "https://api.github.com/repos/hirinnLH/Custom_OpenClash_Rules/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/hirinnLH/Custom_OpenClash_Rules/deployments",
+        "created_at": "2025-01-26T11:55:46Z",
+        "updated_at": "2026-02-04T03:43:07Z",
+        "pushed_at": "2026-02-04T03:43:03Z",
+        "git_url": "git://github.com/hirinnLH/Custom_OpenClash_Rules.git",
+        "ssh_url": "git@github.com:hirinnLH/Custom_OpenClash_Rules.git",
+        "clone_url": "https://github.com/hirinnLH/Custom_OpenClash_Rules.git",
+        "svn_url": "https://github.com/hirinnLH/Custom_OpenClash_Rules",
+        "homepage": "https://t.me/custom_openclash_rules",
+        "size": 26745,
+        "stargazers_count": 0,
+        "watchers_count": 0,
+        "language": "Shell",
+        "has_issues": false,
+        "has_projects": true,
+        "has_downloads": false,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 0,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": {
+          "key": "cc-by-sa-4.0",
+          "name": "Creative Commons Attribution Share Alike 4.0 International",
+          "spdx_id": "CC-BY-SA-4.0",
+          "url": "https://api.github.com/licenses/cc-by-sa-4.0",
+          "node_id": "MDc6TGljZW5zZTI2"
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 0,
+        "open_issues": 0,
+        "watchers": 0,
+        "default_branch": "main"
+      }
+    },
+    "base": {
+      "label": "Aethersailor:main",
+      "ref": "main",
+      "sha": "27cbdce67242bf626f21b437c1a8770e8dbf52e1",
+      "user": {
+        "login": "Aethersailor",
+        "id": 22260104,
+        "node_id": "MDQ6VXNlcjIyMjYwMTA0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/22260104?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Aethersailor",
+        "html_url": "https://github.com/Aethersailor",
+        "followers_url": "https://api.github.com/users/Aethersailor/followers",
+        "following_url": "https://api.github.com/users/Aethersailor/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Aethersailor/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/Aethersailor/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Aethersailor/subscriptions",
+        "organizations_url": "https://api.github.com/users/Aethersailor/orgs",
+        "repos_url": "https://api.github.com/users/Aethersailor/repos",
+        "events_url": "https://api.github.com/users/Aethersailor/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/Aethersailor/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "repo": {
+        "id": 739013174,
+        "node_id": "R_kgDOLAxyNg",
+        "name": "Custom_OpenClash_Rules",
+        "full_name": "Aethersailor/Custom_OpenClash_Rules",
+        "private": false,
+        "owner": {
+          "login": "Aethersailor",
+          "id": 22260104,
+          "node_id": "MDQ6VXNlcjIyMjYwMTA0",
+          "avatar_url": "https://avatars.githubusercontent.com/u/22260104?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Aethersailor",
+          "html_url": "https://github.com/Aethersailor",
+          "followers_url": "https://api.github.com/users/Aethersailor/followers",
+          "following_url": "https://api.github.com/users/Aethersailor/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Aethersailor/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Aethersailor/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Aethersailor/subscriptions",
+          "organizations_url": "https://api.github.com/users/Aethersailor/orgs",
+          "repos_url": "https://api.github.com/users/Aethersailor/repos",
+          "events_url": "https://api.github.com/users/Aethersailor/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Aethersailor/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules",
+        "description": "面向 OpenClash 用户的综合配置与扩展资源库，提供图文设置方案、订阅转换模板、YAML 配置示例与远程 YAML 部署方式，收录直连、代理、Steam CDN、加密 DNS 及游戏等规则碎片，并配套 OpenClash 安装、更新与架构检测脚本、覆写模块资源，以及 IPv6 配置方案和故障排除文档。",
+        "fork": false,
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules",
+        "forks_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/forks",
+        "keys_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/teams",
+        "hooks_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/hooks",
+        "issue_events_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/events",
+        "assignees_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/tags",
+        "blobs_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/languages",
+        "stargazers_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/stargazers",
+        "contributors_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/contributors",
+        "subscribers_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/subscribers",
+        "subscription_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/subscription",
+        "commits_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/merges",
+        "archive_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/downloads",
+        "issues_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/labels{/name}",
+        "releases_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/deployments",
+        "created_at": "2024-01-04T15:15:35Z",
+        "updated_at": "2026-08-04T12:03:54Z",
+        "pushed_at": "2026-08-04T05:09:36Z",
+        "git_url": "git://github.com/Aethersailor/Custom_OpenClash_Rules.git",
+        "ssh_url": "git@github.com:Aethersailor/Custom_OpenClash_Rules.git",
+        "clone_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules.git",
+        "svn_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules",
+        "homepage": "",
+        "size": 11976,
+        "stargazers_count": 6252,
+        "watchers_count": 6252,
+        "language": "Shell",
+        "has_issues": true,
+        "has_projects": false,
+        "has_downloads": false,
+        "has_wiki": true,
+        "has_pages": true,
+        "has_discussions": true,
+        "forks_count": 1347,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": {
+          "key": "cc-by-sa-4.0",
+          "name": "Creative Commons Attribution Share Alike 4.0 International",
+          "spdx_id": "CC-BY-SA-4.0",
+          "url": "https://api.github.com/licenses/cc-by-sa-4.0",
+          "node_id": "MDc6TGljZW5zZTI2"
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [
+          "clash",
+          "clash-meta",
+          "gfwlist",
+          "openclash",
+          "openwrt",
+          "ruleset",
+          "vless"
+        ],
+        "visibility": "public",
+        "forks": 1347,
+        "open_issues": 0,
+        "watchers": 6252,
+        "default_branch": "main"
+      }
+    },
+    "_links": {
+      "self": {
+        "href": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/209"
+      },
+      "html": {
+        "href": "https://github.com/Aethersailor/Custom_OpenClash_Rules/pull/209"
+      },
+      "issue": {
+        "href": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/209"
+      },
+      "comments": {
+        "href": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/issues/209/comments"
+      },
+      "review_comments": {
+        "href": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/209/comments"
+      },
+      "review_comment": {
+        "href": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/comments{/number}"
+      },
+      "commits": {
+        "href": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/pulls/209/commits"
+      },
+      "statuses": {
+        "href": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/statuses/2e215a14c5677ff5c76ce8faa2bdf1acb6b81396"
+      }
+    },
+    "author_association": "NONE",
+    "auto_merge": null,
+    "assignee": null,
+    "active_lock_reason": null,
+    "merged": false,
+    "mergeable": false,
+    "rebaseable": false,
+    "mergeable_state": "dirty",
+    "merged_by": null,
+    "comments": 1,
+    "review_comments": 0,
+    "maintainer_can_modify": false,
+    "commits": 24,
+    "additions": 205,
+    "deletions": 40,
+    "changed_files": 6
+  },
+  "reviews": [],
+  "review_comments": [],
+  "commits": [
+    {
+      "sha": "911d2f0c1f49824e6de41727acc3ed78da33b714",
+      "node_id": "C_kwDONvxNpNoAKDkxMWQyZjBjMWY0OTgyNGU2ZGU0MTcyN2FjYzNlZDc4ZGEzM2I3MTQ",
+      "commit": {
+        "author": {
+          "name": "hirinnLH",
+          "email": "49181867+hirinnLH@users.noreply.github.com",
+          "date": "2025-01-26T12:25:17Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2025-01-26T12:25:17Z"
+        },
+        "message": "add proxy group",
+        "tree": {
+          "sha": "c9f3ba3696db1b33d684046b33b3298e6c6808d8",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/c9f3ba3696db1b33d684046b33b3298e6c6808d8"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/911d2f0c1f49824e6de41727acc3ed78da33b714",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJnlimuCRC1aQ7uu5UhlAAAguwQADMjXrOFXJ2u3iyVZyd6zaI4\nrFmYaYxruZuLy2uZwhkOJH4yUp1HAFkEyJ8RSthHauNpbvocsVb6Rs6Ng+SHw5pe\nWEIQIOaMdGTIq/GU3tlOQS/pSsfEERvnuIwrCnGSSsAwwNbnjps+V2cmbNf+eUNN\nns5YWpLWZ5UIbH3t5TQKCuRnnhnoyOVBkz30i7C3oQ5EtdpAbPBDPj1/Tp9PzJwF\nxd0vBQAu13cbVjvvbbCLf+pO7fLhJ4qz95UW5yAs6C8GA7vWtfykOc+EOKCApwUu\n+S4wH/ov1JrqrlQ1LmQ3CAr1RwKJz2JX+imZ4vjhKVu3xwAvun835Wm+TTH601nd\n7J8xnKZjf6ZT1O5wdK0BUxa4Cf9zliIQ+6T01opjnLEUZxyzq/CN/6SDUbOc3aAG\n5E5KCr8BTlGolsQKcGV0uRzAsiscovScRZRB48JFTVb9TsAeV0wDpZTPOa8Qt5Za\nzSVb5n3hJc94Aes2MHEtBn03D8RgaeC52LqGgcYNm+qWtHMyfrnkg7ai8ujAQwwD\nNXTjgbauB9NYZ3YVShho1F6oJhU86tHE5lgFXiSmSxyRUu1ZNeHP2IxfK9QvqyhQ\nW3gNO7ejikrWheGHrbWEMUVcM82qWkB6880TY8E/5zcAWWR/M4tlmaMKyTcQQD9d\nORXM4WMqgWzjQltokWBu\n=tRUV\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree c9f3ba3696db1b33d684046b33b3298e6c6808d8\nparent f5bb853790f59aa9b72b59f69eae136f0cb089fc\nauthor hirinnLH <49181867+hirinnLH@users.noreply.github.com> 1737894317 +0800\ncommitter GitHub <noreply@github.com> 1737894317 +0800\n\nadd proxy group",
+          "verified_at": "2025-01-26T12:30:19Z"
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/911d2f0c1f49824e6de41727acc3ed78da33b714",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/911d2f0c1f49824e6de41727acc3ed78da33b714",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/911d2f0c1f49824e6de41727acc3ed78da33b714/comments",
+      "author": {
+        "login": "hirinnLH",
+        "id": 49181867,
+        "node_id": "MDQ6VXNlcjQ5MTgxODY3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49181867?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hirinnLH",
+        "html_url": "https://github.com/hirinnLH",
+        "followers_url": "https://api.github.com/users/hirinnLH/followers",
+        "following_url": "https://api.github.com/users/hirinnLH/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hirinnLH/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hirinnLH/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hirinnLH/subscriptions",
+        "organizations_url": "https://api.github.com/users/hirinnLH/orgs",
+        "repos_url": "https://api.github.com/users/hirinnLH/repos",
+        "events_url": "https://api.github.com/users/hirinnLH/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hirinnLH/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "f5bb853790f59aa9b72b59f69eae136f0cb089fc",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/f5bb853790f59aa9b72b59f69eae136f0cb089fc",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/f5bb853790f59aa9b72b59f69eae136f0cb089fc"
+        }
+      ]
+    },
+    {
+      "sha": "d9bdbd1ca43bf9f1768a631d1050741b5eef165d",
+      "node_id": "C_kwDONvxNpNoAKGQ5YmRiZDFjYTQzYmY5ZjE3NjhhNjMxZDEwNTA3NDFiNWVlZjE2NWQ",
+      "commit": {
+        "author": {
+          "name": "黃費琳",
+          "email": "lotushuang@huangfeilindeMacBook-Pro.local",
+          "date": "2025-01-26T15:38:02Z"
+        },
+        "committer": {
+          "name": "黃費琳",
+          "email": "lotushuang@huangfeilindeMacBook-Pro.local",
+          "date": "2025-01-26T15:38:02Z"
+        },
+        "message": "add GOV_nodes and ruleset",
+        "tree": {
+          "sha": "631dbbd822038de58dc4f95d5d07d1add14f1142",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/631dbbd822038de58dc4f95d5d07d1add14f1142"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/d9bdbd1ca43bf9f1768a631d1050741b5eef165d",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/d9bdbd1ca43bf9f1768a631d1050741b5eef165d",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/d9bdbd1ca43bf9f1768a631d1050741b5eef165d",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/d9bdbd1ca43bf9f1768a631d1050741b5eef165d/comments",
+      "author": null,
+      "committer": null,
+      "parents": [
+        {
+          "sha": "911d2f0c1f49824e6de41727acc3ed78da33b714",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/911d2f0c1f49824e6de41727acc3ed78da33b714",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/911d2f0c1f49824e6de41727acc3ed78da33b714"
+        }
+      ]
+    },
+    {
+      "sha": "8b049593df25edbb29b41911aa6556c7a474c0f7",
+      "node_id": "C_kwDONvxNpNoAKDhiMDQ5NTkzZGYyNWVkYmIyOWI0MTkxMWFhNjU1NmM3YTQ3NGMwZjc",
+      "commit": {
+        "author": {
+          "name": "黃費琳",
+          "email": "lotushuang@huangfeilindeMacBook-Pro.local",
+          "date": "2025-01-26T16:01:27Z"
+        },
+        "committer": {
+          "name": "黃費琳",
+          "email": "lotushuang@huangfeilindeMacBook-Pro.local",
+          "date": "2025-01-26T16:01:27Z"
+        },
+        "message": "fix nodes cannot be found",
+        "tree": {
+          "sha": "3dcaaefb0c230d72ca57b39925085e98177aed47",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/3dcaaefb0c230d72ca57b39925085e98177aed47"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/8b049593df25edbb29b41911aa6556c7a474c0f7",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/8b049593df25edbb29b41911aa6556c7a474c0f7",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/8b049593df25edbb29b41911aa6556c7a474c0f7",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/8b049593df25edbb29b41911aa6556c7a474c0f7/comments",
+      "author": null,
+      "committer": null,
+      "parents": [
+        {
+          "sha": "d9bdbd1ca43bf9f1768a631d1050741b5eef165d",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/d9bdbd1ca43bf9f1768a631d1050741b5eef165d",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/d9bdbd1ca43bf9f1768a631d1050741b5eef165d"
+        }
+      ]
+    },
+    {
+      "sha": "0b746748c23646a53b6e51fcba70f54f1bc33c42",
+      "node_id": "C_kwDONvxNpNoAKDBiNzQ2NzQ4YzIzNjQ2YTUzYjZlNTFmY2JhNzBmNTRmMWJjMzNjNDI",
+      "commit": {
+        "author": {
+          "name": "黃費琳",
+          "email": "lotushuang@huangfeilindeMacBook-Pro.local",
+          "date": "2025-01-26T16:07:50Z"
+        },
+        "committer": {
+          "name": "黃費琳",
+          "email": "lotushuang@huangfeilindeMacBook-Pro.local",
+          "date": "2025-01-26T16:07:50Z"
+        },
+        "message": "fix canada nodes cannot be found",
+        "tree": {
+          "sha": "e4ae3f9688a0b5f4ffcc4395a8bed8a620d31c72",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/e4ae3f9688a0b5f4ffcc4395a8bed8a620d31c72"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/0b746748c23646a53b6e51fcba70f54f1bc33c42",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/0b746748c23646a53b6e51fcba70f54f1bc33c42",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/0b746748c23646a53b6e51fcba70f54f1bc33c42",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/0b746748c23646a53b6e51fcba70f54f1bc33c42/comments",
+      "author": null,
+      "committer": null,
+      "parents": [
+        {
+          "sha": "8b049593df25edbb29b41911aa6556c7a474c0f7",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/8b049593df25edbb29b41911aa6556c7a474c0f7",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/8b049593df25edbb29b41911aa6556c7a474c0f7"
+        }
+      ]
+    },
+    {
+      "sha": "5cc9a4ee8be53618ce34ffb762bf14ec86ff1dd2",
+      "node_id": "C_kwDONvxNpNoAKDVjYzlhNGVlOGJlNTM2MThjZTM0ZmZiNzYyYmYxNGVjODZmZjFkZDI",
+      "commit": {
+        "author": {
+          "name": "黃費琳",
+          "email": "lotushuang@huangfeilindeMacBook-Pro.local",
+          "date": "2025-01-26T16:11:32Z"
+        },
+        "committer": {
+          "name": "黃費琳",
+          "email": "lotushuang@huangfeilindeMacBook-Pro.local",
+          "date": "2025-01-26T16:11:32Z"
+        },
+        "message": "test",
+        "tree": {
+          "sha": "d35ba710d2b364ba24d4f5ac7cb3106b4734cd9e",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/d35ba710d2b364ba24d4f5ac7cb3106b4734cd9e"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/5cc9a4ee8be53618ce34ffb762bf14ec86ff1dd2",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/5cc9a4ee8be53618ce34ffb762bf14ec86ff1dd2",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/5cc9a4ee8be53618ce34ffb762bf14ec86ff1dd2",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/5cc9a4ee8be53618ce34ffb762bf14ec86ff1dd2/comments",
+      "author": null,
+      "committer": null,
+      "parents": [
+        {
+          "sha": "0b746748c23646a53b6e51fcba70f54f1bc33c42",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/0b746748c23646a53b6e51fcba70f54f1bc33c42",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/0b746748c23646a53b6e51fcba70f54f1bc33c42"
+        }
+      ]
+    },
+    {
+      "sha": "f8af5aa23cc26441a87cae398f0b5f151e001cb7",
+      "node_id": "C_kwDONvxNpNoAKGY4YWY1YWEyM2NjMjY0NDFhODdjYWUzOThmMGI1ZjE1MWUwMDFjYjc",
+      "commit": {
+        "author": {
+          "name": "黃費琳",
+          "email": "lotushuang@huangfeilindeMacBook-Pro.local",
+          "date": "2025-01-26T16:16:44Z"
+        },
+        "committer": {
+          "name": "黃費琳",
+          "email": "lotushuang@huangfeilindeMacBook-Pro.local",
+          "date": "2025-01-26T16:16:44Z"
+        },
+        "message": "test",
+        "tree": {
+          "sha": "e4ae3f9688a0b5f4ffcc4395a8bed8a620d31c72",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/e4ae3f9688a0b5f4ffcc4395a8bed8a620d31c72"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/f8af5aa23cc26441a87cae398f0b5f151e001cb7",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/f8af5aa23cc26441a87cae398f0b5f151e001cb7",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/f8af5aa23cc26441a87cae398f0b5f151e001cb7",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/f8af5aa23cc26441a87cae398f0b5f151e001cb7/comments",
+      "author": null,
+      "committer": null,
+      "parents": [
+        {
+          "sha": "5cc9a4ee8be53618ce34ffb762bf14ec86ff1dd2",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/5cc9a4ee8be53618ce34ffb762bf14ec86ff1dd2",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/5cc9a4ee8be53618ce34ffb762bf14ec86ff1dd2"
+        }
+      ]
+    },
+    {
+      "sha": "a99c31bb01575cb59856f4f751ee9f6ffadbe530",
+      "node_id": "C_kwDONvxNpNoAKGE5OWMzMWJiMDE1NzVjYjU5ODU2ZjRmNzUxZWU5ZjZmZmFkYmU1MzA",
+      "commit": {
+        "author": {
+          "name": "黃費琳",
+          "email": "lotushuang@huangfeilindeMacBook-Pro.local",
+          "date": "2025-01-27T01:37:41Z"
+        },
+        "committer": {
+          "name": "黃費琳",
+          "email": "lotushuang@huangfeilindeMacBook-Pro.local",
+          "date": "2025-01-27T01:37:41Z"
+        },
+        "message": "add video_nodes",
+        "tree": {
+          "sha": "1d0c07a2f2552e03bc22b8b38c61d98a2397c1c6",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/1d0c07a2f2552e03bc22b8b38c61d98a2397c1c6"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/a99c31bb01575cb59856f4f751ee9f6ffadbe530",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/a99c31bb01575cb59856f4f751ee9f6ffadbe530",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/a99c31bb01575cb59856f4f751ee9f6ffadbe530",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/a99c31bb01575cb59856f4f751ee9f6ffadbe530/comments",
+      "author": null,
+      "committer": null,
+      "parents": [
+        {
+          "sha": "f8af5aa23cc26441a87cae398f0b5f151e001cb7",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/f8af5aa23cc26441a87cae398f0b5f151e001cb7",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/f8af5aa23cc26441a87cae398f0b5f151e001cb7"
+        }
+      ]
+    },
+    {
+      "sha": "03c381acbe9e83f39dd8ad62b1e37383f030572b",
+      "node_id": "C_kwDONvxNpNoAKDAzYzM4MWFjYmU5ZTgzZjM5ZGQ4YWQ2MmIxZTM3MzgzZjAzMDU3MmI",
+      "commit": {
+        "author": {
+          "name": "hirinnLH",
+          "email": "waretoons@126.com",
+          "date": "2025-01-27T02:12:09Z"
+        },
+        "committer": {
+          "name": "hirinnLH",
+          "email": "waretoons@126.com",
+          "date": "2025-01-27T02:12:09Z"
+        },
+        "message": "add emoji test",
+        "tree": {
+          "sha": "cdc135c6e06c5c9a298631b8ce027a2ee0ef0b0d",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/cdc135c6e06c5c9a298631b8ce027a2ee0ef0b0d"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/03c381acbe9e83f39dd8ad62b1e37383f030572b",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/03c381acbe9e83f39dd8ad62b1e37383f030572b",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/03c381acbe9e83f39dd8ad62b1e37383f030572b",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/03c381acbe9e83f39dd8ad62b1e37383f030572b/comments",
+      "author": {
+        "login": "hirinnLH",
+        "id": 49181867,
+        "node_id": "MDQ6VXNlcjQ5MTgxODY3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49181867?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hirinnLH",
+        "html_url": "https://github.com/hirinnLH",
+        "followers_url": "https://api.github.com/users/hirinnLH/followers",
+        "following_url": "https://api.github.com/users/hirinnLH/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hirinnLH/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hirinnLH/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hirinnLH/subscriptions",
+        "organizations_url": "https://api.github.com/users/hirinnLH/orgs",
+        "repos_url": "https://api.github.com/users/hirinnLH/repos",
+        "events_url": "https://api.github.com/users/hirinnLH/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hirinnLH/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "hirinnLH",
+        "id": 49181867,
+        "node_id": "MDQ6VXNlcjQ5MTgxODY3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49181867?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hirinnLH",
+        "html_url": "https://github.com/hirinnLH",
+        "followers_url": "https://api.github.com/users/hirinnLH/followers",
+        "following_url": "https://api.github.com/users/hirinnLH/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hirinnLH/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hirinnLH/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hirinnLH/subscriptions",
+        "organizations_url": "https://api.github.com/users/hirinnLH/orgs",
+        "repos_url": "https://api.github.com/users/hirinnLH/repos",
+        "events_url": "https://api.github.com/users/hirinnLH/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hirinnLH/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "a99c31bb01575cb59856f4f751ee9f6ffadbe530",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/a99c31bb01575cb59856f4f751ee9f6ffadbe530",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/a99c31bb01575cb59856f4f751ee9f6ffadbe530"
+        }
+      ]
+    },
+    {
+      "sha": "e6b184d8c993f0f38ec59c8fc3f723dd0903f034",
+      "node_id": "C_kwDONvxNpNoAKGU2YjE4NGQ4Yzk5M2YwZjM4ZWM1OWM4ZmMzZjcyM2RkMDkwM2YwMzQ",
+      "commit": {
+        "author": {
+          "name": "hirinnLH",
+          "email": "waretoons@126.com",
+          "date": "2025-01-27T02:21:43Z"
+        },
+        "committer": {
+          "name": "hirinnLH",
+          "email": "waretoons@126.com",
+          "date": "2025-01-27T02:21:43Z"
+        },
+        "message": "add emoji test",
+        "tree": {
+          "sha": "b6334cdd0b9a773830e4c8b7c2a7d418f59cd0ae",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/b6334cdd0b9a773830e4c8b7c2a7d418f59cd0ae"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/e6b184d8c993f0f38ec59c8fc3f723dd0903f034",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/e6b184d8c993f0f38ec59c8fc3f723dd0903f034",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/e6b184d8c993f0f38ec59c8fc3f723dd0903f034",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/e6b184d8c993f0f38ec59c8fc3f723dd0903f034/comments",
+      "author": {
+        "login": "hirinnLH",
+        "id": 49181867,
+        "node_id": "MDQ6VXNlcjQ5MTgxODY3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49181867?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hirinnLH",
+        "html_url": "https://github.com/hirinnLH",
+        "followers_url": "https://api.github.com/users/hirinnLH/followers",
+        "following_url": "https://api.github.com/users/hirinnLH/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hirinnLH/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hirinnLH/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hirinnLH/subscriptions",
+        "organizations_url": "https://api.github.com/users/hirinnLH/orgs",
+        "repos_url": "https://api.github.com/users/hirinnLH/repos",
+        "events_url": "https://api.github.com/users/hirinnLH/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hirinnLH/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "hirinnLH",
+        "id": 49181867,
+        "node_id": "MDQ6VXNlcjQ5MTgxODY3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49181867?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hirinnLH",
+        "html_url": "https://github.com/hirinnLH",
+        "followers_url": "https://api.github.com/users/hirinnLH/followers",
+        "following_url": "https://api.github.com/users/hirinnLH/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hirinnLH/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hirinnLH/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hirinnLH/subscriptions",
+        "organizations_url": "https://api.github.com/users/hirinnLH/orgs",
+        "repos_url": "https://api.github.com/users/hirinnLH/repos",
+        "events_url": "https://api.github.com/users/hirinnLH/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hirinnLH/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "03c381acbe9e83f39dd8ad62b1e37383f030572b",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/03c381acbe9e83f39dd8ad62b1e37383f030572b",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/03c381acbe9e83f39dd8ad62b1e37383f030572b"
+        }
+      ]
+    },
+    {
+      "sha": "89e5b68d12a5ed60d0f1be10acfd2f85d2b28ca7",
+      "node_id": "C_kwDONvxNpNoAKDg5ZTViNjhkMTJhNWVkNjBkMGYxYmUxMGFjZmQyZjg1ZDJiMjhjYTc",
+      "commit": {
+        "author": {
+          "name": "hirinnLH",
+          "email": "waretoons@126.com",
+          "date": "2025-01-27T03:55:12Z"
+        },
+        "committer": {
+          "name": "hirinnLH",
+          "email": "waretoons@126.com",
+          "date": "2025-01-27T03:55:12Z"
+        },
+        "message": "test",
+        "tree": {
+          "sha": "f635abf6ebad929fa18b99c7d2bc45ca9fb30efe",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/f635abf6ebad929fa18b99c7d2bc45ca9fb30efe"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/89e5b68d12a5ed60d0f1be10acfd2f85d2b28ca7",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/89e5b68d12a5ed60d0f1be10acfd2f85d2b28ca7",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/89e5b68d12a5ed60d0f1be10acfd2f85d2b28ca7",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/89e5b68d12a5ed60d0f1be10acfd2f85d2b28ca7/comments",
+      "author": {
+        "login": "hirinnLH",
+        "id": 49181867,
+        "node_id": "MDQ6VXNlcjQ5MTgxODY3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49181867?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hirinnLH",
+        "html_url": "https://github.com/hirinnLH",
+        "followers_url": "https://api.github.com/users/hirinnLH/followers",
+        "following_url": "https://api.github.com/users/hirinnLH/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hirinnLH/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hirinnLH/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hirinnLH/subscriptions",
+        "organizations_url": "https://api.github.com/users/hirinnLH/orgs",
+        "repos_url": "https://api.github.com/users/hirinnLH/repos",
+        "events_url": "https://api.github.com/users/hirinnLH/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hirinnLH/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "hirinnLH",
+        "id": 49181867,
+        "node_id": "MDQ6VXNlcjQ5MTgxODY3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49181867?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hirinnLH",
+        "html_url": "https://github.com/hirinnLH",
+        "followers_url": "https://api.github.com/users/hirinnLH/followers",
+        "following_url": "https://api.github.com/users/hirinnLH/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hirinnLH/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hirinnLH/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hirinnLH/subscriptions",
+        "organizations_url": "https://api.github.com/users/hirinnLH/orgs",
+        "repos_url": "https://api.github.com/users/hirinnLH/repos",
+        "events_url": "https://api.github.com/users/hirinnLH/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hirinnLH/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "e6b184d8c993f0f38ec59c8fc3f723dd0903f034",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/e6b184d8c993f0f38ec59c8fc3f723dd0903f034",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/e6b184d8c993f0f38ec59c8fc3f723dd0903f034"
+        }
+      ]
+    },
+    {
+      "sha": "ca36634123734edabde403d8a13449fd6b5b4e42",
+      "node_id": "C_kwDONvxNpNoAKGNhMzY2MzQxMjM3MzRlZGFiZGU0MDNkOGExMzQ0OWZkNmI1YjRlNDI",
+      "commit": {
+        "author": {
+          "name": "hirinnLH",
+          "email": "waretoons@126.com",
+          "date": "2025-01-27T04:00:09Z"
+        },
+        "committer": {
+          "name": "hirinnLH",
+          "email": "waretoons@126.com",
+          "date": "2025-01-27T04:00:09Z"
+        },
+        "message": "test",
+        "tree": {
+          "sha": "1d2766541329aa1919cbac108fddec07621736f8",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/1d2766541329aa1919cbac108fddec07621736f8"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/ca36634123734edabde403d8a13449fd6b5b4e42",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/ca36634123734edabde403d8a13449fd6b5b4e42",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/ca36634123734edabde403d8a13449fd6b5b4e42",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/ca36634123734edabde403d8a13449fd6b5b4e42/comments",
+      "author": {
+        "login": "hirinnLH",
+        "id": 49181867,
+        "node_id": "MDQ6VXNlcjQ5MTgxODY3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49181867?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hirinnLH",
+        "html_url": "https://github.com/hirinnLH",
+        "followers_url": "https://api.github.com/users/hirinnLH/followers",
+        "following_url": "https://api.github.com/users/hirinnLH/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hirinnLH/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hirinnLH/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hirinnLH/subscriptions",
+        "organizations_url": "https://api.github.com/users/hirinnLH/orgs",
+        "repos_url": "https://api.github.com/users/hirinnLH/repos",
+        "events_url": "https://api.github.com/users/hirinnLH/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hirinnLH/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "hirinnLH",
+        "id": 49181867,
+        "node_id": "MDQ6VXNlcjQ5MTgxODY3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49181867?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hirinnLH",
+        "html_url": "https://github.com/hirinnLH",
+        "followers_url": "https://api.github.com/users/hirinnLH/followers",
+        "following_url": "https://api.github.com/users/hirinnLH/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hirinnLH/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hirinnLH/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hirinnLH/subscriptions",
+        "organizations_url": "https://api.github.com/users/hirinnLH/orgs",
+        "repos_url": "https://api.github.com/users/hirinnLH/repos",
+        "events_url": "https://api.github.com/users/hirinnLH/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hirinnLH/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "89e5b68d12a5ed60d0f1be10acfd2f85d2b28ca7",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/89e5b68d12a5ed60d0f1be10acfd2f85d2b28ca7",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/89e5b68d12a5ed60d0f1be10acfd2f85d2b28ca7"
+        }
+      ]
+    },
+    {
+      "sha": "9f55ab18b564e82d681a693fb71f607a63440d6d",
+      "node_id": "C_kwDONvxNpNoAKDlmNTVhYjE4YjU2NGU4MmQ2ODFhNjkzZmI3MWY2MDdhNjM0NDBkNmQ",
+      "commit": {
+        "author": {
+          "name": "hirinnLH",
+          "email": "waretoons@126.com",
+          "date": "2025-01-27T13:23:08Z"
+        },
+        "committer": {
+          "name": "hirinnLH",
+          "email": "waretoons@126.com",
+          "date": "2025-01-27T13:23:08Z"
+        },
+        "message": "modify gov rule regex",
+        "tree": {
+          "sha": "bdfb4a4f926c64f7352eba9d9e446cd5a44ec763",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/bdfb4a4f926c64f7352eba9d9e446cd5a44ec763"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/9f55ab18b564e82d681a693fb71f607a63440d6d",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/9f55ab18b564e82d681a693fb71f607a63440d6d",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/9f55ab18b564e82d681a693fb71f607a63440d6d",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/9f55ab18b564e82d681a693fb71f607a63440d6d/comments",
+      "author": {
+        "login": "hirinnLH",
+        "id": 49181867,
+        "node_id": "MDQ6VXNlcjQ5MTgxODY3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49181867?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hirinnLH",
+        "html_url": "https://github.com/hirinnLH",
+        "followers_url": "https://api.github.com/users/hirinnLH/followers",
+        "following_url": "https://api.github.com/users/hirinnLH/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hirinnLH/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hirinnLH/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hirinnLH/subscriptions",
+        "organizations_url": "https://api.github.com/users/hirinnLH/orgs",
+        "repos_url": "https://api.github.com/users/hirinnLH/repos",
+        "events_url": "https://api.github.com/users/hirinnLH/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hirinnLH/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "hirinnLH",
+        "id": 49181867,
+        "node_id": "MDQ6VXNlcjQ5MTgxODY3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49181867?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hirinnLH",
+        "html_url": "https://github.com/hirinnLH",
+        "followers_url": "https://api.github.com/users/hirinnLH/followers",
+        "following_url": "https://api.github.com/users/hirinnLH/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hirinnLH/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hirinnLH/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hirinnLH/subscriptions",
+        "organizations_url": "https://api.github.com/users/hirinnLH/orgs",
+        "repos_url": "https://api.github.com/users/hirinnLH/repos",
+        "events_url": "https://api.github.com/users/hirinnLH/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hirinnLH/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "ca36634123734edabde403d8a13449fd6b5b4e42",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/ca36634123734edabde403d8a13449fd6b5b4e42",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/ca36634123734edabde403d8a13449fd6b5b4e42"
+        }
+      ]
+    },
+    {
+      "sha": "c53407a8d3d0ce1432ff83f7159cffa688e8c40e",
+      "node_id": "C_kwDONvxNpNoAKGM1MzQwN2E4ZDNkMGNlMTQzMmZmODNmNzE1OWNmZmE2ODhlOGM0MGU",
+      "commit": {
+        "author": {
+          "name": "hirinnLH",
+          "email": "waretoons@126.com",
+          "date": "2025-01-27T13:30:34Z"
+        },
+        "committer": {
+          "name": "hirinnLH",
+          "email": "waretoons@126.com",
+          "date": "2025-01-27T13:30:34Z"
+        },
+        "message": "update GOV sequence",
+        "tree": {
+          "sha": "f964189538313e3d9055ccd271e1ee84f6d1ac38",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/f964189538313e3d9055ccd271e1ee84f6d1ac38"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/c53407a8d3d0ce1432ff83f7159cffa688e8c40e",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/c53407a8d3d0ce1432ff83f7159cffa688e8c40e",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/c53407a8d3d0ce1432ff83f7159cffa688e8c40e",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/c53407a8d3d0ce1432ff83f7159cffa688e8c40e/comments",
+      "author": {
+        "login": "hirinnLH",
+        "id": 49181867,
+        "node_id": "MDQ6VXNlcjQ5MTgxODY3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49181867?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hirinnLH",
+        "html_url": "https://github.com/hirinnLH",
+        "followers_url": "https://api.github.com/users/hirinnLH/followers",
+        "following_url": "https://api.github.com/users/hirinnLH/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hirinnLH/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hirinnLH/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hirinnLH/subscriptions",
+        "organizations_url": "https://api.github.com/users/hirinnLH/orgs",
+        "repos_url": "https://api.github.com/users/hirinnLH/repos",
+        "events_url": "https://api.github.com/users/hirinnLH/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hirinnLH/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "hirinnLH",
+        "id": 49181867,
+        "node_id": "MDQ6VXNlcjQ5MTgxODY3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49181867?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hirinnLH",
+        "html_url": "https://github.com/hirinnLH",
+        "followers_url": "https://api.github.com/users/hirinnLH/followers",
+        "following_url": "https://api.github.com/users/hirinnLH/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hirinnLH/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hirinnLH/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hirinnLH/subscriptions",
+        "organizations_url": "https://api.github.com/users/hirinnLH/orgs",
+        "repos_url": "https://api.github.com/users/hirinnLH/repos",
+        "events_url": "https://api.github.com/users/hirinnLH/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hirinnLH/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "9f55ab18b564e82d681a693fb71f607a63440d6d",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/9f55ab18b564e82d681a693fb71f607a63440d6d",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/9f55ab18b564e82d681a693fb71f607a63440d6d"
+        }
+      ]
+    },
+    {
+      "sha": "2429fea61903a7efb45a3d6b4b746dc3abaf2fb7",
+      "node_id": "C_kwDONvxNpNoAKDI0MjlmZWE2MTkwM2E3ZWZiNDVhM2Q2YjRiNzQ2ZGMzYWJhZjJmYjc",
+      "commit": {
+        "author": {
+          "name": "hirinnLH",
+          "email": "waretoons@126.com",
+          "date": "2025-01-27T13:34:05Z"
+        },
+        "committer": {
+          "name": "hirinnLH",
+          "email": "waretoons@126.com",
+          "date": "2025-01-27T13:34:05Z"
+        },
+        "message": "change gov rule from regex to suffix",
+        "tree": {
+          "sha": "0d65b6d52d88cbb91344a9d19948d50abd56a218",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/0d65b6d52d88cbb91344a9d19948d50abd56a218"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/2429fea61903a7efb45a3d6b4b746dc3abaf2fb7",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/2429fea61903a7efb45a3d6b4b746dc3abaf2fb7",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/2429fea61903a7efb45a3d6b4b746dc3abaf2fb7",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/2429fea61903a7efb45a3d6b4b746dc3abaf2fb7/comments",
+      "author": {
+        "login": "hirinnLH",
+        "id": 49181867,
+        "node_id": "MDQ6VXNlcjQ5MTgxODY3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49181867?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hirinnLH",
+        "html_url": "https://github.com/hirinnLH",
+        "followers_url": "https://api.github.com/users/hirinnLH/followers",
+        "following_url": "https://api.github.com/users/hirinnLH/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hirinnLH/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hirinnLH/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hirinnLH/subscriptions",
+        "organizations_url": "https://api.github.com/users/hirinnLH/orgs",
+        "repos_url": "https://api.github.com/users/hirinnLH/repos",
+        "events_url": "https://api.github.com/users/hirinnLH/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hirinnLH/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "hirinnLH",
+        "id": 49181867,
+        "node_id": "MDQ6VXNlcjQ5MTgxODY3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49181867?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hirinnLH",
+        "html_url": "https://github.com/hirinnLH",
+        "followers_url": "https://api.github.com/users/hirinnLH/followers",
+        "following_url": "https://api.github.com/users/hirinnLH/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hirinnLH/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hirinnLH/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hirinnLH/subscriptions",
+        "organizations_url": "https://api.github.com/users/hirinnLH/orgs",
+        "repos_url": "https://api.github.com/users/hirinnLH/repos",
+        "events_url": "https://api.github.com/users/hirinnLH/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hirinnLH/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "c53407a8d3d0ce1432ff83f7159cffa688e8c40e",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/c53407a8d3d0ce1432ff83f7159cffa688e8c40e",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/c53407a8d3d0ce1432ff83f7159cffa688e8c40e"
+        }
+      ]
+    },
+    {
+      "sha": "c0dbb1b4f9e26b4c6fc80a150d3fd90c1665db8e",
+      "node_id": "C_kwDONvxNpNoAKGMwZGJiMWI0ZjllMjZiNGM2ZmM4MGExNTBkM2ZkOTBjMTY2NWRiOGU",
+      "commit": {
+        "author": {
+          "name": "hirinnLH",
+          "email": "waretoons@126.com",
+          "date": "2025-01-27T13:37:49Z"
+        },
+        "committer": {
+          "name": "hirinnLH",
+          "email": "waretoons@126.com",
+          "date": "2025-01-27T13:37:49Z"
+        },
+        "message": "test",
+        "tree": {
+          "sha": "863bdc482fd02614feffbb82e23efae24bb58e34",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/863bdc482fd02614feffbb82e23efae24bb58e34"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/c0dbb1b4f9e26b4c6fc80a150d3fd90c1665db8e",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/c0dbb1b4f9e26b4c6fc80a150d3fd90c1665db8e",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/c0dbb1b4f9e26b4c6fc80a150d3fd90c1665db8e",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/c0dbb1b4f9e26b4c6fc80a150d3fd90c1665db8e/comments",
+      "author": {
+        "login": "hirinnLH",
+        "id": 49181867,
+        "node_id": "MDQ6VXNlcjQ5MTgxODY3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49181867?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hirinnLH",
+        "html_url": "https://github.com/hirinnLH",
+        "followers_url": "https://api.github.com/users/hirinnLH/followers",
+        "following_url": "https://api.github.com/users/hirinnLH/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hirinnLH/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hirinnLH/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hirinnLH/subscriptions",
+        "organizations_url": "https://api.github.com/users/hirinnLH/orgs",
+        "repos_url": "https://api.github.com/users/hirinnLH/repos",
+        "events_url": "https://api.github.com/users/hirinnLH/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hirinnLH/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "hirinnLH",
+        "id": 49181867,
+        "node_id": "MDQ6VXNlcjQ5MTgxODY3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49181867?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hirinnLH",
+        "html_url": "https://github.com/hirinnLH",
+        "followers_url": "https://api.github.com/users/hirinnLH/followers",
+        "following_url": "https://api.github.com/users/hirinnLH/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hirinnLH/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hirinnLH/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hirinnLH/subscriptions",
+        "organizations_url": "https://api.github.com/users/hirinnLH/orgs",
+        "repos_url": "https://api.github.com/users/hirinnLH/repos",
+        "events_url": "https://api.github.com/users/hirinnLH/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hirinnLH/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "2429fea61903a7efb45a3d6b4b746dc3abaf2fb7",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/2429fea61903a7efb45a3d6b4b746dc3abaf2fb7",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/2429fea61903a7efb45a3d6b4b746dc3abaf2fb7"
+        }
+      ]
+    },
+    {
+      "sha": "01ece3005084c98dc303b993edecac82aec685af",
+      "node_id": "C_kwDONvxNpNoAKDAxZWNlMzAwNTA4NGM5OGRjMzAzYjk5M2VkZWNhYzgyYWVjNjg1YWY",
+      "commit": {
+        "author": {
+          "name": "hirinnLH",
+          "email": "waretoons@126.com",
+          "date": "2025-01-30T04:24:04Z"
+        },
+        "committer": {
+          "name": "hirinnLH",
+          "email": "waretoons@126.com",
+          "date": "2025-01-30T04:24:04Z"
+        },
+        "message": "add 长颈猫 into direct ruleset",
+        "tree": {
+          "sha": "12deacc9d9ecc0ae9e7cf0c01cb96a3a3a377b28",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/12deacc9d9ecc0ae9e7cf0c01cb96a3a3a377b28"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/01ece3005084c98dc303b993edecac82aec685af",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/01ece3005084c98dc303b993edecac82aec685af",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/01ece3005084c98dc303b993edecac82aec685af",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/01ece3005084c98dc303b993edecac82aec685af/comments",
+      "author": {
+        "login": "hirinnLH",
+        "id": 49181867,
+        "node_id": "MDQ6VXNlcjQ5MTgxODY3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49181867?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hirinnLH",
+        "html_url": "https://github.com/hirinnLH",
+        "followers_url": "https://api.github.com/users/hirinnLH/followers",
+        "following_url": "https://api.github.com/users/hirinnLH/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hirinnLH/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hirinnLH/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hirinnLH/subscriptions",
+        "organizations_url": "https://api.github.com/users/hirinnLH/orgs",
+        "repos_url": "https://api.github.com/users/hirinnLH/repos",
+        "events_url": "https://api.github.com/users/hirinnLH/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hirinnLH/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "hirinnLH",
+        "id": 49181867,
+        "node_id": "MDQ6VXNlcjQ5MTgxODY3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49181867?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hirinnLH",
+        "html_url": "https://github.com/hirinnLH",
+        "followers_url": "https://api.github.com/users/hirinnLH/followers",
+        "following_url": "https://api.github.com/users/hirinnLH/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hirinnLH/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hirinnLH/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hirinnLH/subscriptions",
+        "organizations_url": "https://api.github.com/users/hirinnLH/orgs",
+        "repos_url": "https://api.github.com/users/hirinnLH/repos",
+        "events_url": "https://api.github.com/users/hirinnLH/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hirinnLH/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "c0dbb1b4f9e26b4c6fc80a150d3fd90c1665db8e",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/c0dbb1b4f9e26b4c6fc80a150d3fd90c1665db8e",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/c0dbb1b4f9e26b4c6fc80a150d3fd90c1665db8e"
+        }
+      ]
+    },
+    {
+      "sha": "66a919929beb14ac4fa0a7ea1832c5fdf45569c3",
+      "node_id": "C_kwDONvxNpNoAKDY2YTkxOTkyOWJlYjE0YWM0ZmEwYTdlYTE4MzJjNWZkZjQ1NTY5YzM",
+      "commit": {
+        "author": {
+          "name": "hirinnLH",
+          "email": "waretoons@126.com",
+          "date": "2025-01-31T02:44:42Z"
+        },
+        "committer": {
+          "name": "hirinnLH",
+          "email": "waretoons@126.com",
+          "date": "2025-01-31T02:44:42Z"
+        },
+        "message": "update custom_direct",
+        "tree": {
+          "sha": "01fc3aa7b7f4648dd27391c6659eceff423b987d",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/01fc3aa7b7f4648dd27391c6659eceff423b987d"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/66a919929beb14ac4fa0a7ea1832c5fdf45569c3",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/66a919929beb14ac4fa0a7ea1832c5fdf45569c3",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/66a919929beb14ac4fa0a7ea1832c5fdf45569c3",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/66a919929beb14ac4fa0a7ea1832c5fdf45569c3/comments",
+      "author": {
+        "login": "hirinnLH",
+        "id": 49181867,
+        "node_id": "MDQ6VXNlcjQ5MTgxODY3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49181867?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hirinnLH",
+        "html_url": "https://github.com/hirinnLH",
+        "followers_url": "https://api.github.com/users/hirinnLH/followers",
+        "following_url": "https://api.github.com/users/hirinnLH/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hirinnLH/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hirinnLH/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hirinnLH/subscriptions",
+        "organizations_url": "https://api.github.com/users/hirinnLH/orgs",
+        "repos_url": "https://api.github.com/users/hirinnLH/repos",
+        "events_url": "https://api.github.com/users/hirinnLH/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hirinnLH/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "hirinnLH",
+        "id": 49181867,
+        "node_id": "MDQ6VXNlcjQ5MTgxODY3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49181867?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hirinnLH",
+        "html_url": "https://github.com/hirinnLH",
+        "followers_url": "https://api.github.com/users/hirinnLH/followers",
+        "following_url": "https://api.github.com/users/hirinnLH/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hirinnLH/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hirinnLH/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hirinnLH/subscriptions",
+        "organizations_url": "https://api.github.com/users/hirinnLH/orgs",
+        "repos_url": "https://api.github.com/users/hirinnLH/repos",
+        "events_url": "https://api.github.com/users/hirinnLH/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hirinnLH/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "01ece3005084c98dc303b993edecac82aec685af",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/01ece3005084c98dc303b993edecac82aec685af",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/01ece3005084c98dc303b993edecac82aec685af"
+        }
+      ]
+    },
+    {
+      "sha": "0548508e7585198e87d88782832226a2312baa00",
+      "node_id": "C_kwDONvxNpNoAKDA1NDg1MDhlNzU4NTE5OGU4N2Q4ODc4MjgzMjIyNmEyMzEyYmFhMDA",
+      "commit": {
+        "author": {
+          "name": "hirinnLH",
+          "email": "waretoons@126.com",
+          "date": "2025-01-31T02:54:56Z"
+        },
+        "committer": {
+          "name": "hirinnLH",
+          "email": "waretoons@126.com",
+          "date": "2025-01-31T02:54:56Z"
+        },
+        "message": "reform custom_direct",
+        "tree": {
+          "sha": "52937514f514139cf0faf068125a8a3c1c4a815d",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/52937514f514139cf0faf068125a8a3c1c4a815d"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/0548508e7585198e87d88782832226a2312baa00",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/0548508e7585198e87d88782832226a2312baa00",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/0548508e7585198e87d88782832226a2312baa00",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/0548508e7585198e87d88782832226a2312baa00/comments",
+      "author": {
+        "login": "hirinnLH",
+        "id": 49181867,
+        "node_id": "MDQ6VXNlcjQ5MTgxODY3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49181867?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hirinnLH",
+        "html_url": "https://github.com/hirinnLH",
+        "followers_url": "https://api.github.com/users/hirinnLH/followers",
+        "following_url": "https://api.github.com/users/hirinnLH/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hirinnLH/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hirinnLH/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hirinnLH/subscriptions",
+        "organizations_url": "https://api.github.com/users/hirinnLH/orgs",
+        "repos_url": "https://api.github.com/users/hirinnLH/repos",
+        "events_url": "https://api.github.com/users/hirinnLH/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hirinnLH/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "hirinnLH",
+        "id": 49181867,
+        "node_id": "MDQ6VXNlcjQ5MTgxODY3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49181867?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hirinnLH",
+        "html_url": "https://github.com/hirinnLH",
+        "followers_url": "https://api.github.com/users/hirinnLH/followers",
+        "following_url": "https://api.github.com/users/hirinnLH/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hirinnLH/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hirinnLH/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hirinnLH/subscriptions",
+        "organizations_url": "https://api.github.com/users/hirinnLH/orgs",
+        "repos_url": "https://api.github.com/users/hirinnLH/repos",
+        "events_url": "https://api.github.com/users/hirinnLH/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hirinnLH/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "66a919929beb14ac4fa0a7ea1832c5fdf45569c3",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/66a919929beb14ac4fa0a7ea1832c5fdf45569c3",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/66a919929beb14ac4fa0a7ea1832c5fdf45569c3"
+        }
+      ]
+    },
+    {
+      "sha": "b4be9bb1aa1099737cdb9ff7c03cad3558a29af8",
+      "node_id": "C_kwDONvxNpNoAKGI0YmU5YmIxYWExMDk5NzM3Y2RiOWZmN2MwM2NhZDM1NThhMjlhZjg",
+      "commit": {
+        "author": {
+          "name": "hirinnLH",
+          "email": "waretoons@126.com",
+          "date": "2025-02-03T10:44:06Z"
+        },
+        "committer": {
+          "name": "hirinnLH",
+          "email": "waretoons@126.com",
+          "date": "2025-02-03T10:44:06Z"
+        },
+        "message": "update added Clash rules",
+        "tree": {
+          "sha": "d9939fbc324a1e00baa78f0a8b3721884ec4b341",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/d9939fbc324a1e00baa78f0a8b3721884ec4b341"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/b4be9bb1aa1099737cdb9ff7c03cad3558a29af8",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/b4be9bb1aa1099737cdb9ff7c03cad3558a29af8",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/b4be9bb1aa1099737cdb9ff7c03cad3558a29af8",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/b4be9bb1aa1099737cdb9ff7c03cad3558a29af8/comments",
+      "author": {
+        "login": "hirinnLH",
+        "id": 49181867,
+        "node_id": "MDQ6VXNlcjQ5MTgxODY3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49181867?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hirinnLH",
+        "html_url": "https://github.com/hirinnLH",
+        "followers_url": "https://api.github.com/users/hirinnLH/followers",
+        "following_url": "https://api.github.com/users/hirinnLH/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hirinnLH/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hirinnLH/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hirinnLH/subscriptions",
+        "organizations_url": "https://api.github.com/users/hirinnLH/orgs",
+        "repos_url": "https://api.github.com/users/hirinnLH/repos",
+        "events_url": "https://api.github.com/users/hirinnLH/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hirinnLH/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "hirinnLH",
+        "id": 49181867,
+        "node_id": "MDQ6VXNlcjQ5MTgxODY3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49181867?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hirinnLH",
+        "html_url": "https://github.com/hirinnLH",
+        "followers_url": "https://api.github.com/users/hirinnLH/followers",
+        "following_url": "https://api.github.com/users/hirinnLH/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hirinnLH/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hirinnLH/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hirinnLH/subscriptions",
+        "organizations_url": "https://api.github.com/users/hirinnLH/orgs",
+        "repos_url": "https://api.github.com/users/hirinnLH/repos",
+        "events_url": "https://api.github.com/users/hirinnLH/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hirinnLH/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "0548508e7585198e87d88782832226a2312baa00",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/0548508e7585198e87d88782832226a2312baa00",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/0548508e7585198e87d88782832226a2312baa00"
+        }
+      ]
+    },
+    {
+      "sha": "0d1d90590b36386c8a2eeb655b8558c366942235",
+      "node_id": "C_kwDONvxNpNoAKDBkMWQ5MDU5MGIzNjM4NmM4YTJlZWI2NTViODU1OGMzNjY5NDIyMzU",
+      "commit": {
+        "author": {
+          "name": "hirinnLH",
+          "email": "waretoons@126.com",
+          "date": "2025-02-08T03:42:15Z"
+        },
+        "committer": {
+          "name": "hirinnLH",
+          "email": "waretoons@126.com",
+          "date": "2025-02-08T03:42:15Z"
+        },
+        "message": "增加叔叔公司規則",
+        "tree": {
+          "sha": "c55ef9ceeb9ce1d01a3e29fa5ad62b3c6f2c9c49",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/c55ef9ceeb9ce1d01a3e29fa5ad62b3c6f2c9c49"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/0d1d90590b36386c8a2eeb655b8558c366942235",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/0d1d90590b36386c8a2eeb655b8558c366942235",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/0d1d90590b36386c8a2eeb655b8558c366942235",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/0d1d90590b36386c8a2eeb655b8558c366942235/comments",
+      "author": {
+        "login": "hirinnLH",
+        "id": 49181867,
+        "node_id": "MDQ6VXNlcjQ5MTgxODY3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49181867?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hirinnLH",
+        "html_url": "https://github.com/hirinnLH",
+        "followers_url": "https://api.github.com/users/hirinnLH/followers",
+        "following_url": "https://api.github.com/users/hirinnLH/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hirinnLH/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hirinnLH/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hirinnLH/subscriptions",
+        "organizations_url": "https://api.github.com/users/hirinnLH/orgs",
+        "repos_url": "https://api.github.com/users/hirinnLH/repos",
+        "events_url": "https://api.github.com/users/hirinnLH/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hirinnLH/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "hirinnLH",
+        "id": 49181867,
+        "node_id": "MDQ6VXNlcjQ5MTgxODY3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49181867?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hirinnLH",
+        "html_url": "https://github.com/hirinnLH",
+        "followers_url": "https://api.github.com/users/hirinnLH/followers",
+        "following_url": "https://api.github.com/users/hirinnLH/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hirinnLH/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hirinnLH/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hirinnLH/subscriptions",
+        "organizations_url": "https://api.github.com/users/hirinnLH/orgs",
+        "repos_url": "https://api.github.com/users/hirinnLH/repos",
+        "events_url": "https://api.github.com/users/hirinnLH/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hirinnLH/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "b4be9bb1aa1099737cdb9ff7c03cad3558a29af8",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/b4be9bb1aa1099737cdb9ff7c03cad3558a29af8",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/b4be9bb1aa1099737cdb9ff7c03cad3558a29af8"
+        }
+      ]
+    },
+    {
+      "sha": "68dac1743bf3f7eef69c2f7a0df9533f9913de3d",
+      "node_id": "C_kwDONvxNpNoAKDY4ZGFjMTc0M2JmM2Y3ZWVmNjljMmY3YTBkZjk1MzNmOTkxM2RlM2Q",
+      "commit": {
+        "author": {
+          "name": "hirinnLH",
+          "email": "waretoons@126.com",
+          "date": "2025-02-08T03:44:15Z"
+        },
+        "committer": {
+          "name": "hirinnLH",
+          "email": "waretoons@126.com",
+          "date": "2025-02-08T03:44:15Z"
+        },
+        "message": "add Taiwan specific proxy group",
+        "tree": {
+          "sha": "bc0961c88c9fd16f23deb8ef0a2167e94d0cde86",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/bc0961c88c9fd16f23deb8ef0a2167e94d0cde86"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/68dac1743bf3f7eef69c2f7a0df9533f9913de3d",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/68dac1743bf3f7eef69c2f7a0df9533f9913de3d",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/68dac1743bf3f7eef69c2f7a0df9533f9913de3d",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/68dac1743bf3f7eef69c2f7a0df9533f9913de3d/comments",
+      "author": {
+        "login": "hirinnLH",
+        "id": 49181867,
+        "node_id": "MDQ6VXNlcjQ5MTgxODY3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49181867?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hirinnLH",
+        "html_url": "https://github.com/hirinnLH",
+        "followers_url": "https://api.github.com/users/hirinnLH/followers",
+        "following_url": "https://api.github.com/users/hirinnLH/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hirinnLH/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hirinnLH/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hirinnLH/subscriptions",
+        "organizations_url": "https://api.github.com/users/hirinnLH/orgs",
+        "repos_url": "https://api.github.com/users/hirinnLH/repos",
+        "events_url": "https://api.github.com/users/hirinnLH/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hirinnLH/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "hirinnLH",
+        "id": 49181867,
+        "node_id": "MDQ6VXNlcjQ5MTgxODY3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49181867?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hirinnLH",
+        "html_url": "https://github.com/hirinnLH",
+        "followers_url": "https://api.github.com/users/hirinnLH/followers",
+        "following_url": "https://api.github.com/users/hirinnLH/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hirinnLH/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hirinnLH/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hirinnLH/subscriptions",
+        "organizations_url": "https://api.github.com/users/hirinnLH/orgs",
+        "repos_url": "https://api.github.com/users/hirinnLH/repos",
+        "events_url": "https://api.github.com/users/hirinnLH/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hirinnLH/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "0d1d90590b36386c8a2eeb655b8558c366942235",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/0d1d90590b36386c8a2eeb655b8558c366942235",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/0d1d90590b36386c8a2eeb655b8558c366942235"
+        }
+      ]
+    },
+    {
+      "sha": "1b41c550f16ca3dfda11af86c8217fe6c575cc9b",
+      "node_id": "C_kwDONvxNpNoAKDFiNDFjNTUwZjE2Y2EzZGZkYTExYWY4NmM4MjE3ZmU2YzU3NWNjOWI",
+      "commit": {
+        "author": {
+          "name": "hirinnLH",
+          "email": "waretoons@126.com",
+          "date": "2025-03-24T15:47:52Z"
+        },
+        "committer": {
+          "name": "hirinnLH",
+          "email": "waretoons@126.com",
+          "date": "2025-03-24T15:47:52Z"
+        },
+        "message": "add roborock domain suffix in direct",
+        "tree": {
+          "sha": "1f9d16ba8f3d65834bf3e48433571c11171580c9",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/1f9d16ba8f3d65834bf3e48433571c11171580c9"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/1b41c550f16ca3dfda11af86c8217fe6c575cc9b",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/1b41c550f16ca3dfda11af86c8217fe6c575cc9b",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/1b41c550f16ca3dfda11af86c8217fe6c575cc9b",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/1b41c550f16ca3dfda11af86c8217fe6c575cc9b/comments",
+      "author": {
+        "login": "hirinnLH",
+        "id": 49181867,
+        "node_id": "MDQ6VXNlcjQ5MTgxODY3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49181867?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hirinnLH",
+        "html_url": "https://github.com/hirinnLH",
+        "followers_url": "https://api.github.com/users/hirinnLH/followers",
+        "following_url": "https://api.github.com/users/hirinnLH/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hirinnLH/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hirinnLH/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hirinnLH/subscriptions",
+        "organizations_url": "https://api.github.com/users/hirinnLH/orgs",
+        "repos_url": "https://api.github.com/users/hirinnLH/repos",
+        "events_url": "https://api.github.com/users/hirinnLH/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hirinnLH/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "hirinnLH",
+        "id": 49181867,
+        "node_id": "MDQ6VXNlcjQ5MTgxODY3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49181867?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hirinnLH",
+        "html_url": "https://github.com/hirinnLH",
+        "followers_url": "https://api.github.com/users/hirinnLH/followers",
+        "following_url": "https://api.github.com/users/hirinnLH/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hirinnLH/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hirinnLH/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hirinnLH/subscriptions",
+        "organizations_url": "https://api.github.com/users/hirinnLH/orgs",
+        "repos_url": "https://api.github.com/users/hirinnLH/repos",
+        "events_url": "https://api.github.com/users/hirinnLH/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hirinnLH/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "68dac1743bf3f7eef69c2f7a0df9533f9913de3d",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/68dac1743bf3f7eef69c2f7a0df9533f9913de3d",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/68dac1743bf3f7eef69c2f7a0df9533f9913de3d"
+        }
+      ]
+    },
+    {
+      "sha": "0da9e8ffd7d7a5d1d5f507f77fe58d71f9215e45",
+      "node_id": "C_kwDONvxNpNoAKDBkYTllOGZmZDdkN2E1ZDFkNWY1MDdmNzdmZTU4ZDcxZjkyMTVlNDU",
+      "commit": {
+        "author": {
+          "name": "hirinnLH",
+          "email": "waretoons@126.com",
+          "date": "2025-04-15T12:10:28Z"
+        },
+        "committer": {
+          "name": "hirinnLH",
+          "email": "waretoons@126.com",
+          "date": "2025-04-15T12:10:28Z"
+        },
+        "message": "add some proxy group",
+        "tree": {
+          "sha": "d9e604343587366857675d9b8b6bea1c61c75af0",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/d9e604343587366857675d9b8b6bea1c61c75af0"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/0da9e8ffd7d7a5d1d5f507f77fe58d71f9215e45",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/0da9e8ffd7d7a5d1d5f507f77fe58d71f9215e45",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/0da9e8ffd7d7a5d1d5f507f77fe58d71f9215e45",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/0da9e8ffd7d7a5d1d5f507f77fe58d71f9215e45/comments",
+      "author": {
+        "login": "hirinnLH",
+        "id": 49181867,
+        "node_id": "MDQ6VXNlcjQ5MTgxODY3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49181867?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hirinnLH",
+        "html_url": "https://github.com/hirinnLH",
+        "followers_url": "https://api.github.com/users/hirinnLH/followers",
+        "following_url": "https://api.github.com/users/hirinnLH/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hirinnLH/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hirinnLH/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hirinnLH/subscriptions",
+        "organizations_url": "https://api.github.com/users/hirinnLH/orgs",
+        "repos_url": "https://api.github.com/users/hirinnLH/repos",
+        "events_url": "https://api.github.com/users/hirinnLH/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hirinnLH/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "hirinnLH",
+        "id": 49181867,
+        "node_id": "MDQ6VXNlcjQ5MTgxODY3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49181867?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hirinnLH",
+        "html_url": "https://github.com/hirinnLH",
+        "followers_url": "https://api.github.com/users/hirinnLH/followers",
+        "following_url": "https://api.github.com/users/hirinnLH/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hirinnLH/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hirinnLH/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hirinnLH/subscriptions",
+        "organizations_url": "https://api.github.com/users/hirinnLH/orgs",
+        "repos_url": "https://api.github.com/users/hirinnLH/repos",
+        "events_url": "https://api.github.com/users/hirinnLH/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hirinnLH/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "1b41c550f16ca3dfda11af86c8217fe6c575cc9b",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/1b41c550f16ca3dfda11af86c8217fe6c575cc9b",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/1b41c550f16ca3dfda11af86c8217fe6c575cc9b"
+        }
+      ]
+    },
+    {
+      "sha": "2e215a14c5677ff5c76ce8faa2bdf1acb6b81396",
+      "node_id": "C_kwDONvxNpNoAKDJlMjE1YTE0YzU2NzdmZjVjNzZjZThmYWEyYmRmMWFjYjZiODEzOTY",
+      "commit": {
+        "author": {
+          "name": "hirinnLH",
+          "email": "waretoons@126.com",
+          "date": "2025-04-15T12:11:49Z"
+        },
+        "committer": {
+          "name": "hirinnLH",
+          "email": "waretoons@126.com",
+          "date": "2025-04-15T12:11:49Z"
+        },
+        "message": "use the proxy group",
+        "tree": {
+          "sha": "8411b390ad38256a49af665aa80a33675f9e8105",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/trees/8411b390ad38256a49af665aa80a33675f9e8105"
+        },
+        "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/git/commits/2e215a14c5677ff5c76ce8faa2bdf1acb6b81396",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/2e215a14c5677ff5c76ce8faa2bdf1acb6b81396",
+      "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/2e215a14c5677ff5c76ce8faa2bdf1acb6b81396",
+      "comments_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/2e215a14c5677ff5c76ce8faa2bdf1acb6b81396/comments",
+      "author": {
+        "login": "hirinnLH",
+        "id": 49181867,
+        "node_id": "MDQ6VXNlcjQ5MTgxODY3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49181867?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hirinnLH",
+        "html_url": "https://github.com/hirinnLH",
+        "followers_url": "https://api.github.com/users/hirinnLH/followers",
+        "following_url": "https://api.github.com/users/hirinnLH/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hirinnLH/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hirinnLH/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hirinnLH/subscriptions",
+        "organizations_url": "https://api.github.com/users/hirinnLH/orgs",
+        "repos_url": "https://api.github.com/users/hirinnLH/repos",
+        "events_url": "https://api.github.com/users/hirinnLH/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hirinnLH/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "hirinnLH",
+        "id": 49181867,
+        "node_id": "MDQ6VXNlcjQ5MTgxODY3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49181867?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hirinnLH",
+        "html_url": "https://github.com/hirinnLH",
+        "followers_url": "https://api.github.com/users/hirinnLH/followers",
+        "following_url": "https://api.github.com/users/hirinnLH/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hirinnLH/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hirinnLH/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hirinnLH/subscriptions",
+        "organizations_url": "https://api.github.com/users/hirinnLH/orgs",
+        "repos_url": "https://api.github.com/users/hirinnLH/repos",
+        "events_url": "https://api.github.com/users/hirinnLH/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hirinnLH/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "0da9e8ffd7d7a5d1d5f507f77fe58d71f9215e45",
+          "url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/commits/0da9e8ffd7d7a5d1d5f507f77fe58d71f9215e45",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/commit/0da9e8ffd7d7a5d1d5f507f77fe58d71f9215e45"
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "sha": "fa54369c06935f085d099ef96fdff54433373ffc",
+      "filename": "cfg/Custom_Clash_Mainland.ini",
+      "status": "modified",
+      "additions": 43,
+      "deletions": 39,
+      "changes": 82,
+      "blob_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/2e215a14c5677ff5c76ce8faa2bdf1acb6b81396/cfg%2FCustom_Clash_Mainland.ini",
+      "raw_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/raw/2e215a14c5677ff5c76ce8faa2bdf1acb6b81396/cfg%2FCustom_Clash_Mainland.ini",
+      "contents_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/contents/cfg%2FCustom_Clash_Mainland.ini?ref=2e215a14c5677ff5c76ce8faa2bdf1acb6b81396",
+      "patch": "@@ -14,8 +14,10 @@\n ;以下规则，按照从上往下的顺序遍历，优先命中上位规则\n ;修改顺序会影响分流效果\n \n+ruleset=🏛️ GOV,https://gh-proxy.com/https://raw.githubusercontent.com/hirinnLH/Custom_OpenClash_Rules/main/rule/Custom_GOV.list,28800\n ruleset=🎯 全球直连,https://gh-proxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Lan/Lan.list,28800\n ruleset=🎯 全球直连,https://gh-proxy.com/https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Custom_Direct.list,28800\n+ruleset=🎯 全球直连,https://gh-proxy.com/https://raw.githubusercontent.com/hirinnLH/Custom_OpenClash_Rules/refs/heads/main/rule/Custom_Direct_add.list,28800\n ruleset=🚀 节点选择,https://gh-proxy.com/https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Custom_Proxy.list,28800\n ruleset=🎯 全球直连,https://gh-proxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Direct/Direct.list,28800\n ruleset=🎯 全球直连,[]GEOSITE,google-cn\n@@ -73,50 +75,52 @@ ruleset=🐟 漏网之鱼,[]FINAL\n \n ;设置节点分组标志位\n ;节点地区分组参考本项目推荐机场而设立\n-custom_proxy_group=🚀 节点选择`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]♻️ 自动选择`.*\n+custom_proxy_group=🏛️ GOV`select`[]🏛️ Gov_nodes\n+custom_proxy_group=🚀 节点选择`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]♻️ 自动选择`.*\n custom_proxy_group=♻️ 自动选择`url-test`.*`https://cp.cloudflare.com/generate_204`300,,50\n-custom_proxy_group=🚀 GitHub`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🎯 全球直连\n-custom_proxy_group=📲 Telegram`select`[]♻️ 自动选择`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择\n-custom_proxy_group=🕊️ Twitter(X)`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`.*\n-custom_proxy_group=💬 ChatGPT`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`.*\n-custom_proxy_group=💬 Copilot`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🎯 全球直连`.*\n-custom_proxy_group=🤖 AI服务`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`.*\n-custom_proxy_group=🎶 TikTok`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🎯 全球直连`.*\n-custom_proxy_group=📹 YouTube`select`[]🇸🇬 新加坡节点`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`.*\n-custom_proxy_group=🎥 Netflix`select`[]🇸🇬 新加坡节点`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`.*\n-custom_proxy_group=🎥 DisneyPlus`select`[]🇸🇬 新加坡节点`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`.*\n-custom_proxy_group=🎥 HBO`select`[]🇸🇬 新加坡节点`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🎯 全球直连`.*\n-custom_proxy_group=🎥 PrimeVideo`select`[]🇸🇬 新加坡节点`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🎯 全球直连`.*\n-custom_proxy_group=🎥 AppleTV+`select`[]🇸🇬 新加坡节点`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🎯 全球直连`.*\n-custom_proxy_group=🎥 Emby`select`[]🎯 全球直连`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`.*\n-custom_proxy_group=🎻 Spotify`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🎯 全球直连`.*\n+custom_proxy_group=🚀 GitHub`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🎯 全球直连\n+custom_proxy_group=📲 Telegram`select`[]♻️ 自动选择`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择\n+custom_proxy_group=🕊️ Twitter(X)`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`.*\n+custom_proxy_group=💬 ChatGPT`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`.*\n+custom_proxy_group=💬 Copilot`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🎯 全球直连`.*\n+custom_proxy_group=🤖 AI服务`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`.*\n+custom_proxy_group=🎶 TikTok`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🎯 全球直连`.*\n+custom_proxy_group=📹 YouTube`select`[]🎬 Media_nodes`[]🇸🇬 新加坡节点`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`.*\n+custom_proxy_group=🎥 Netflix`select`[]🎬 Media_nodes`[]🇸🇬 新加坡节点`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`.*\n+custom_proxy_group=🎥 DisneyPlus`select`[]🎬 Media_nodes`[]🇸🇬 新加坡节点`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`.*\n+custom_proxy_group=🎥 HBO`select`[]🎬 Media_nodes`[]🇸🇬 新加坡节点`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🎯 全球直连`.*\n+custom_proxy_group=🎥 PrimeVideo`select`[]🎬 Media_nodes`[]🇸🇬 新加坡节点`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🎯 全球直连`.*\n+custom_proxy_group=🎥 AppleTV+`select`[]🎬 Media_nodes`[]🇸🇬 新加坡节点`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🎯 全球直连`.*\n+custom_proxy_group=🎥 Emby`select`[]🎯 全球直连`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`.*\n+custom_proxy_group=🎻 Spotify`select`[]🎬 Media_nodes`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🎯 全球直连`.*\n custom_proxy_group=📺 Bahamut`select`[]🇹🇼 台湾节点`[]🚀 节点选择`[]🎯 全球直连\n custom_proxy_group=🎶 网易音乐`select`[]🎯 全球直连`[]🚀 节点选择`[]♻️ 自动选择`(网易|音乐|解锁|Music|NetEase)\n custom_proxy_group=📺 国内媒体`select`[]🎯 全球直连`[]🇹🇼 台湾节点`[]🇭🇰 香港节点\n-custom_proxy_group=🌎 国外媒体`select`[]🇸🇬 新加坡节点`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🎯 全球直连`.*\n-custom_proxy_group=🛒 国外电商`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🎯 全球直连`.*\n-custom_proxy_group=📢 谷歌FCM`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🎯 全球直连\n-custom_proxy_group=🇬 谷歌服务`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🎯 全球直连\n-custom_proxy_group=🍎 苹果服务`select`[]🎯 全球直连`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择\n-custom_proxy_group=Ⓜ️ 微软服务`select`[]🎯 全球直连`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择\n-custom_proxy_group=🎮 游戏平台`select`[]🎯 全球直连`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择\n-custom_proxy_group=🎮 Steam`select`[]🎯 全球直连`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`.*\n-custom_proxy_group=🚀 测速工具`select`[]🎯 全球直连`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`.*\n-custom_proxy_group=🐟 漏网之鱼`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇨🇦 加拿大节点`[]🇬🇧 英国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🎯 全球直连`.*\n+custom_proxy_group=🌎 国外媒体`select`[]🎬 Media_nodes`[]🇸🇬 新加坡节点`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🎯 全球直连`.*\n+custom_proxy_group=🛒 国外电商`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🎯 全球直连`.*\n+custom_proxy_group=📢 谷歌FCM`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🎯 全球直连\n+custom_proxy_group=🇬 谷歌服务`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🎯 全球直连\n+custom_proxy_group=🍎 苹果服务`select`[]🎯 全球直连`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择\n+custom_proxy_group=Ⓜ️ 微软服务`select`[]🎯 全球直连`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择\n+custom_proxy_group=🎮 游戏平台`select`[]🎯 全球直连`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择\n+custom_proxy_group=🎮 Steam`select`[]🎯 全球直连`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`.*\n+custom_proxy_group=🚀 测速工具`select`[]🎯 全球直连`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`.*\n+custom_proxy_group=🐟 漏网之鱼`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇩🇪 德国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🎯 全球直连`.*\n custom_proxy_group=🎯 全球直连`select`[]DIRECT\n-custom_proxy_group=🇭🇰 香港节点`url-test`(港|HK|hk|Hong Kong|HongKong|hongkong|深港)`https://cp.cloudflare.com/generate_204`300,,50\n-custom_proxy_group=🇺🇸 美国节点`url-test`(美|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|US|United States|UnitedStates)`http://cp.cloudflare.com/generate_204`300,,50\n-custom_proxy_group=🇯🇵 日本节点`url-test`(日本|川日|东京|大阪|泉日|埼玉|沪日|深日|[^-]日|JP|Japan|🇯🇵)`http://cp.cloudflare.com/generate_204`300,,50\n-custom_proxy_group=🇸🇬 新加坡节点`url-test`(新加坡|坡|狮城|SG|Singapore)`https://cp.cloudflare.com/generate_204`300,,50\n-custom_proxy_group=🇹🇼 台湾节点`url-test`(台|新北|彰化|TW|Taiwan)`https://cp.cloudflare.com/generate_204`300,,50\n-custom_proxy_group=🇰🇷 韩国节点`url-test`(KR|Korea|KOR|首尔|韩|韓)`https://cp.cloudflare.com/generate_204`300,,50\n-custom_proxy_group=🇨🇦 加拿大节点`url-test`(加拿大|Canada|渥太华|温哥华|卡尔加里)`https://cp.cloudflare.com/generate_204`300,,50\n-custom_proxy_group=🇬🇧 英国节点`url-test`(英国|Great Britain)`https://cp.cloudflare.com/generate_204`300,,50\n-custom_proxy_group=🇫🇷 法国节点`url-test`(法国|France|巴黎)`https://cp.cloudflare.com/generate_204`300,,50\n-custom_proxy_group=🇩🇪 德国节点`url-test`(德国|Germany|柏林|法兰克福)`https://cp.cloudflare.com/generate_204`300,,50\n-custom_proxy_group=🇳🇱 荷兰节点`url-test`(荷兰|Netherlands|阿姆斯特丹)`https://cp.cloudflare.com/generate_204`300,,50\n-custom_proxy_group=🇹🇷 土耳其节点`url-test`(土耳其|Turkey|Türkiye)`https://cp.cloudflare.com/generate_204`300,,50\n-custom_proxy_group=🇻🇳 越南节点`url-test`(越南|Vietnam)`https://cp.cloudflare.com/generate_204`300,,50\n+custom_proxy_group=🇭🇰 香港节点`url-test`(HK)`https://cp.cloudflare.com/generate_204`300,,50\n+custom_proxy_group=🇺🇸 美国节点`url-test`(US)`http://cp.cloudflare.com/generate_204`300,,50\n+custom_proxy_group=🇯🇵 日本节点`url-test`(JP)`http://cp.cloudflare.com/generate_204`300,,50\n+custom_proxy_group=🇸🇬 新加坡节点`url-test`(SG)`https://cp.cloudflare.com/generate_204`300,,50\n+custom_proxy_group=🇹🇼 台湾节点`url-test`(TW)`https://cp.cloudflare.com/generate_204`300,,50\n+custom_proxy_group=🇰🇷 韩国节点`url-test`(KR)`https://cp.cloudflare.com/generate_204`300,,50\n+custom_proxy_group=🇫🇷 法国节点`url-test`(FR)`https://cp.cloudflare.com/generate_204`300,,50\n+custom_proxy_group=🇦🇺 澳洲节点`url-test`(AU)`https://cp.cloudflare.com/generate_204`300,,50\n+custom_proxy_group=🇩🇪 德国节点`url-test`(DE)`https://cp.cloudflare.com/generate_204`300,,50\n+custom_proxy_group=🇳🇱 荷兰节点`url-test`(NL)`https://cp.cloudflare.com/generate_204`300,,50\n+custom_proxy_group=🇹🇷 土耳其节点`url-test`(TR)`https://cp.cloudflare.com/generate_204`300,,50\n+custom_proxy_group=🇻🇳 越南节点`url-test`(VN)`https://cp.cloudflare.com/generate_204`300,,50\n+custom_proxy_group=🏛️ Gov_nodes`url-test`(核心|边缘)`https://cp.cloudflare.com/generate_204`300,,50\n+custom_proxy_group=🎬 Media_nodes`url-test`(x0.2)`https://cp.cloudflare.com/generate_204`300,,50\n ;设置分组标志位\n \n ;下方参数请勿修改"
+    },
+    {
+      "sha": "2dd81647010a858fe3036361525b531ced4c53b2",
+      "filename": "cfg/Custom_Clash_add.ini",
+      "status": "added",
+      "additions": 133,
+      "deletions": 0,
+      "changes": 133,
+      "blob_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/2e215a14c5677ff5c76ce8faa2bdf1acb6b81396/cfg%2FCustom_Clash_add.ini",
+      "raw_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/raw/2e215a14c5677ff5c76ce8faa2bdf1acb6b81396/cfg%2FCustom_Clash_add.ini",
+      "contents_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/contents/cfg%2FCustom_Clash_add.ini?ref=2e215a14c5677ff5c76ce8faa2bdf1acb6b81396",
+      "patch": "@@ -0,0 +1,133 @@\n+;Custom_OpenClash_Rules\n+;全分组防 DNS 泄漏订阅转换模板\n+;作者：https://github.com/Aethersailor\n+;项目地址：https://github.com/Aethersailor/Custom_OpenClash_Rules\n+;基于 ACL4SSR 模板魔改而来，感谢原作者！\n+;<必须>搭配本项目配套教程，实现最佳化的 OpenClash 使用效果！\n+;教程：https://github.com/Aethersailor/Custom_OpenClash_Rules/wiki/OpenClash-%E8%AE%BE%E7%BD%AE%E6%96%B9%E6%A1%88\n+;有问题可提 issue，或者加入本项目 Telegram 群组进行讨论\n+;Telegram 群组：https://t.me/custom_openclash_rules_group\n+;Telegram 通知频道：https://t.me/custom_openclash_rules\n+\n+[custom]\n+;设置规则标志位\n+;以下规则，按照从上往下的顺序遍历，优先命中上位规则\n+;修改顺序会影响分流效果\n+\n+ruleset=🏛️ GOV,https://raw.githubusercontent.com/hirinnLH/Custom_OpenClash_Rules/main/rule/Custom_GOV.list,28800\n+ruleset=🎯 全球直连,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Lan/Lan.list,28800\n+ruleset=🎯 全球直连,https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Custom_Direct.list,28800\n+ruleset=🎯 全球直连,https://raw.githubusercontent.com/hirinnLH/Custom_OpenClash_Rules/refs/heads/main/rule/Custom_Direct_add.list,28800\n+ruleset=🚀 节点选择,https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Custom_Proxy.list,28800\n+ruleset=🎯 全球直连,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Direct/Direct.list,28800\n+ruleset=🎯 全球直连,[]GEOSITE,google-cn\n+ruleset=🚀 节点选择,https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/GoogleCNProxyIP.list,28800\n+ruleset=🎯 全球直连,[]GEOSITE,steam@cn\n+ruleset=🎯 全球直连,https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Steam_CDN.list,28800\n+ruleset=🎯 全球直连,[]GEOSITE,category-public-tracker\n+ruleset=📲 Telegram,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Telegram/Telegram.list,28800\n+ruleset=🕊️ Twitter(X),[]GEOSITE,twitter\n+ruleset=🕊️ Twitter(X),[]GEOIP,twitter,no-resolve\n+ruleset=💬 ChatGPT,[]GEOSITE,openai\n+ruleset=💬 Copilot,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Copilot/Copilot.list,28800\n+ruleset=🤖 AI服务,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Claude/Claude.list,28800\n+ruleset=🤖 AI服务,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Gemini/Gemini.list,28800\n+ruleset=🚀 GitHub,[]GEOSITE,github\n+ruleset=🚀 测速工具,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Speedtest/Speedtest.list,28800\n+ruleset=📹 YouTube,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/YouTube/YouTube.list,28800\n+ruleset=🎥 AppleTV+,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/AppleTV/AppleTV.list,28800\n+ruleset=🍎 苹果服务,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Apple/Apple.list,28800\n+ruleset=Ⓜ️ 微软服务,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Microsoft/Microsoft.list,28800\n+ruleset=🎯 全球直连,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/XiaoMi/XiaoMi.list,28800\n+ruleset=📢 谷歌FCM,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GoogleFCM/GoogleFCM.list,28800\n+ruleset=🇬 谷歌服务,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Google/Google.list,28800\n+ruleset=🎶 TikTok,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/TikTok/TikTok.list,28800\n+ruleset=🎥 Netflix,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Netflix/Netflix.list,28800\n+ruleset=🎥 DisneyPlus,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Disney/Disney.list,28800\n+ruleset=🎥 HBO,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/HBO/HBO.list,28800\n+ruleset=🎥 HBO,https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/refs/heads/main/rule/HBO_fix.list,28800\n+ruleset=🎥 PrimeVideo,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/AmazonPrimeVideo/AmazonPrimeVideo.list,28800\n+ruleset=🎥 Emby,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Emby/Emby.list,28800\n+ruleset=🎥 Emby,https://raw.githubusercontent.com/ddgksf2013/Filter/refs/heads/master/Emby.list,28800\n+ruleset=🎻 Spotify,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Spotify/Spotify.list,28800\n+ruleset=📺 Bahamut,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Bahamut/Bahamut.list,28800\n+ruleset=🎯 指定台灣,https://raw.githubusercontent.com/hirinnLH/Custom_OpenClash_Rules/refs/heads/main/rule/Custom_Taiwan.list,28800\n+ruleset=🎶 网易音乐,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/NetEaseMusic/NetEaseMusic.list,28800\n+ruleset=📺 国内媒体,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/ChinaMedia/ChinaMedia.list,28800\n+ruleset=🎯 全球直连,https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/refs/heads/main/rule/IPTVMainland_Domain.list,28800\n+ruleset=🌎 国外媒体,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GlobalMedia/GlobalMedia.list,28800\n+ruleset=🛒 国外电商,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Amazon/Amazon.list,28800\n+ruleset=🛒 国外电商,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/AmazonIP/AmazonIP.list,28800\n+ruleset=🛒 国外电商,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Shopee/Shopee.list,28800\n+ruleset=🛒 国外电商,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Shopify/Shopify.list,28800\n+ruleset=🛒 国外电商,https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/refs/heads/main/rule/Ozon.list,28800\n+ruleset=🎮 游戏平台,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Epic/Epic.list,28800\n+ruleset=🎮 游戏平台,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/EA/EA.list,28800\n+ruleset=🎮 游戏平台,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Blizzard/Blizzard.list,28800\n+ruleset=🎮 游戏平台,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/UBI/UBI.list,28800\n+ruleset=🎮 游戏平台,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Sony/Sony.list,28800\n+ruleset=🎮 游戏平台,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Nintendo/Nintendo.list,28800\n+ruleset=🎮 Steam,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Steam/Steam.list,28800\n+ruleset=🚀 节点选择,[]GEOSITE,gfw\n+ruleset=🎯 全球直连,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Download/Download.list,28800\n+ruleset=🎯 全球直连,[]GEOSITE,cn\n+ruleset=🐟 漏网之鱼,[]FINAL\n+;设置规则标志位结束\n+\n+;设置节点分组标志位\n+;节点地区分组参考本项目推荐机场而设立\n+custom_proxy_group=🏛️ GOV`select`[]🏛️ Gov_nodes\n+custom_proxy_group=🚀 节点选择`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇵🇱 波兰节点`[]🇩🇪 德国节点`[]🇬🇧 英国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]♻️ 自动选择`.*\n+custom_proxy_group=♻️ 自动选择`url-test`.*`https://cp.cloudflare.com/generate_204`300,,50\n+custom_proxy_group=🚀 GitHub`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇵🇱 波兰节点`[]🇩🇪 德国节点`[]🇬🇧 英国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🎯 全球直连\n+custom_proxy_group=📲 Telegram`select`[]♻️ 自动选择`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇵🇱 波兰节点`[]🇩🇪 德国节点`[]🇬🇧 英国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择\n+custom_proxy_group=🕊️ Twitter(X)`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇵🇱 波兰节点`[]🇩🇪 德国节点`[]🇬🇧 英国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`.*\n+custom_proxy_group=💬 ChatGPT`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇵🇱 波兰节点`[]🇩🇪 德国节点`[]🇬🇧 英国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`.*\n+custom_proxy_group=💬 Copilot`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇵🇱 波兰节点`[]🇩🇪 德国节点`[]🇬🇧 英国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🎯 全球直连`.*\n+custom_proxy_group=🤖 AI服务`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇵🇱 波兰节点`[]🇩🇪 德国节点`[]🇬🇧 英国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`.*\n+custom_proxy_group=🎶 TikTok`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇵🇱 波兰节点`[]🇩🇪 德国节点`[]🇬🇧 英国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🎯 全球直连`.*\n+custom_proxy_group=📹 YouTube`select`[]🎬 Media_nodes`[]🇸🇬 新加坡节点`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇵🇱 波兰节点`[]🇩🇪 德国节点`[]🇬🇧 英国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`.*\n+custom_proxy_group=🎥 Netflix`select`[]🎬 Media_nodes`[]🇸🇬 新加坡节点`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇵🇱 波兰节点`[]🇩🇪 德国节点`[]🇬🇧 英国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`.*\n+custom_proxy_group=🎥 DisneyPlus`select`[]🎬 Media_nodes`[]🇸🇬 新加坡节点`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇵🇱 波兰节点`[]🇩🇪 德国节点`[]🇬🇧 英国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`.*\n+custom_proxy_group=🎥 HBO`select`[]🎬 Media_nodes`[]🇸🇬 新加坡节点`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇵🇱 波兰节点`[]🇩🇪 德国节点`[]🇬🇧 英国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🎯 全球直连`.*\n+custom_proxy_group=🎥 PrimeVideo`select`[]🎬 Media_nodes`[]🇸🇬 新加坡节点`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇵🇱 波兰节点`[]🇩🇪 德国节点`[]🇬🇧 英国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🎯 全球直连`.*\n+custom_proxy_group=🎥 AppleTV+`select`[]🎬 Media_nodes`[]🇸🇬 新加坡节点`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇵🇱 波兰节点`[]🇩🇪 德国节点`[]🇬🇧 英国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🎯 全球直连`.*\n+custom_proxy_group=🎥 Emby`select`[]🎯 全球直连`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇵🇱 波兰节点`[]🇩🇪 德国节点`[]🇬🇧 英国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`.*\n+custom_proxy_group=🎻 Spotify`select`[]🎬 Media_nodes`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇵🇱 波兰节点`[]🇩🇪 德国节点`[]🇬🇧 英国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🎯 全球直连`.*\n+custom_proxy_group=📺 Bahamut`select`[]🇹🇼 台湾节点`[]🚀 节点选择`[]🎯 全球直连\n+custom_proxy_group=🎯 指定台灣`select`[]🇹🇼 台湾节点`[]🚀 节点选择`[]🎯 全球直连\n+custom_proxy_group=🎶 网易音乐`select`[]🎯 全球直连`[]🚀 节点选择`[]♻️ 自动选择`(网易|音乐|解锁|Music|NetEase)\n+custom_proxy_group=📺 国内媒体`select`[]🎯 全球直连`[]🇹🇼 台湾节点`[]🇭🇰 香港节点\n+custom_proxy_group=🌎 国外媒体`select`[]🎬 Media_nodes`[]🇸🇬 新加坡节点`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇵🇱 波兰节点`[]🇩🇪 德国节点`[]🇬🇧 英国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🎯 全球直连`.*\n+custom_proxy_group=🛒 国外电商`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇵🇱 波兰节点`[]🇩🇪 德国节点`[]🇬🇧 英国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🎯 全球直连`.*\n+custom_proxy_group=📢 谷歌FCM`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇵🇱 波兰节点`[]🇩🇪 德国节点`[]🇬🇧 英国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🎯 全球直连\n+custom_proxy_group=🇬 谷歌服务`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇵🇱 波兰节点`[]🇩🇪 德国节点`[]🇬🇧 英国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🎯 全球直连\n+custom_proxy_group=🍎 苹果服务`select`[]🎯 全球直连`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇵🇱 波兰节点`[]🇩🇪 德国节点`[]🇬🇧 英国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择\n+custom_proxy_group=Ⓜ️ 微软服务`select`[]🎯 全球直连`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇵🇱 波兰节点`[]🇩🇪 德国节点`[]🇬🇧 英国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择\n+custom_proxy_group=🎮 游戏平台`select`[]🎯 全球直连`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇵🇱 波兰节点`[]🇩🇪 德国节点`[]🇬🇧 英国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择\n+custom_proxy_group=🎮 Steam`select`[]🎯 全球直连`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇵🇱 波兰节点`[]🇩🇪 德国节点`[]🇬🇧 英国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`.*\n+custom_proxy_group=🚀 测速工具`select`[]🎯 全球直连`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇵🇱 波兰节点`[]🇩🇪 德国节点`[]🇬🇧 英国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`.*\n+custom_proxy_group=🐟 漏网之鱼`select`[]🇭🇰 香港节点`[]🇺🇸 美国节点`[]🇯🇵 日本节点`[]🇸🇬 新加坡节点`[]🇹🇼 台湾节点`[]🇰🇷 韩国节点`[]🇫🇷 法国节点`[]🇵🇱 波兰节点`[]🇩🇪 德国节点`[]🇬🇧 英国节点`[]🇳🇱 荷兰节点`[]🇹🇷 土耳其节点`[]🇻🇳 越南节点`[]🚀 节点选择`[]♻️ 自动选择`[]🎯 全球直连`.*\n+custom_proxy_group=🎯 全球直连`select`[]DIRECT\n+custom_proxy_group=🇭🇰 香港节点`url-test`(HK|香港)`https://cp.cloudflare.com/generate_204`300,,50\n+custom_proxy_group=🇺🇸 美国节点`url-test`(US|美国)`http://cp.cloudflare.com/generate_204`300,,50\n+custom_proxy_group=🇯🇵 日本节点`url-test`(JP|日本)`http://cp.cloudflare.com/generate_204`300,,50\n+custom_proxy_group=🇸🇬 新加坡节点`url-test`(SG|新加坡)`https://cp.cloudflare.com/generate_204`300,,50\n+custom_proxy_group=🇹🇼 台湾节点`url-test`(TW)`https://cp.cloudflare.com/generate_204`300,,50\n+custom_proxy_group=🇰🇷 韩国节点`url-test`(KR|韩国)`https://cp.cloudflare.com/generate_204`300,,50\n+custom_proxy_group=🇫🇷 法国节点`url-test`(FR|法国)`https://cp.cloudflare.com/generate_204`300,,50\n+custom_proxy_group=🇵🇱 波兰节点`url-test`(波兰)`https://cp.cloudflare.com/generate_204`300,,50\n+custom_proxy_group=🇦🇺 澳洲节点`url-test`(AU|澳大利亚)`https://cp.cloudflare.com/generate_204`300,,50\n+custom_proxy_group=🇩🇪 德国节点`url-test`(DE|德国)`https://cp.cloudflare.com/generate_204`300,,50\n+custom_proxy_group=🇬🇧 英国节点`url-test`(英国)`https://cp.cloudflare.com/generate_204`300,,50\n+custom_proxy_group=🇳🇱 荷兰节点`url-test`(NL)`https://cp.cloudflare.com/generate_204`300,,50\n+custom_proxy_group=🇹🇷 土耳其节点`url-test`(TR)`https://cp.cloudflare.com/generate_204`300,,50\n+custom_proxy_group=🇻🇳 越南节点`url-test`(VN)`https://cp.cloudflare.com/generate_204`300,,50\n+custom_proxy_group=🏛️ Gov_nodes`url-test`(核心|边缘)`https://cp.cloudflare.com/generate_204`300,,50\n+custom_proxy_group=🎬 Media_nodes`url-test`(x0.2)`https://cp.cloudflare.com/generate_204`300,,50\n+;设置分组标志位\n+\n+;下方参数请勿修改\n+enable_rule_generator=true\n+overwrite_original_rules=true\n+"
+    },
+    {
+      "sha": "2b7e235dbebbfb24b08387e18ff4bacc6639dd84",
+      "filename": "rule/Custom_Direct.list",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "blob_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/2e215a14c5677ff5c76ce8faa2bdf1acb6b81396/rule%2FCustom_Direct.list",
+      "raw_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/raw/2e215a14c5677ff5c76ce8faa2bdf1acb6b81396/rule%2FCustom_Direct.list",
+      "contents_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/contents/rule%2FCustom_Direct.list?ref=2e215a14c5677ff5c76ce8faa2bdf1acb6b81396",
+      "patch": "@@ -120,4 +120,4 @@ DOMAIN-SUFFIX,bdcat.top\n # 宁停车\n DOMAIN-SUFFIX,ningtingche.com\n # GUOO 物流\n-DOMAIN-SUFFIX,guoocang.com\n+DOMAIN-SUFFIX,guoocang.com\n\\ No newline at end of file"
+    },
+    {
+      "sha": "1ec242256a3ef2e864618487392d0c58dbbe699c",
+      "filename": "rule/Custom_Direct_add.list",
+      "status": "added",
+      "additions": 12,
+      "deletions": 0,
+      "changes": 12,
+      "blob_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/2e215a14c5677ff5c76ce8faa2bdf1acb6b81396/rule%2FCustom_Direct_add.list",
+      "raw_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/raw/2e215a14c5677ff5c76ce8faa2bdf1acb6b81396/rule%2FCustom_Direct_add.list",
+      "contents_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/contents/rule%2FCustom_Direct_add.list?ref=2e215a14c5677ff5c76ce8faa2bdf1acb6b81396",
+      "patch": "@@ -0,0 +1,12 @@\n+# NAME: Custom_Direct_add\n+# AUTHOR: Lotus\n+# REPO: https://github.com/hirinnLH/Custom_OpenClash_Rules\n+# 强制直连域名列表，来自个人收集\n+# 部分域名可能和中国大陆域名列表存在重叠\n+# 规则内容较少，不会影响性能，请放心使用\n+\n+# 长颈猫\n+DOMAIN-SUFFIX,xiangjiabao.com\n+\n+# roborock\n+DOMAIN-SUFFIX,roborock.com\n\\ No newline at end of file"
+    },
+    {
+      "sha": "9a4fb6f1dc09a1f8976060999085ac31701072ed",
+      "filename": "rule/Custom_GOV.list",
+      "status": "added",
+      "additions": 7,
+      "deletions": 0,
+      "changes": 7,
+      "blob_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/2e215a14c5677ff5c76ce8faa2bdf1acb6b81396/rule%2FCustom_GOV.list",
+      "raw_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/raw/2e215a14c5677ff5c76ce8faa2bdf1acb6b81396/rule%2FCustom_GOV.list",
+      "contents_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/contents/rule%2FCustom_GOV.list?ref=2e215a14c5677ff5c76ce8faa2bdf1acb6b81396",
+      "patch": "@@ -0,0 +1,7 @@\n+# NAME: Custom_GOV\n+# AUTHOR: Lotus\n+# REPO: https://github.com/hirinnLH/Custom_OpenClash_Rules\n+# 針對naiu的審計規則，無法訪問gov.tw域名，輔以leiting訪問\n+\n+DOMAIN-SUFFIX,gov.tw\n+"
+    },
+    {
+      "sha": "afc2bbb0446065299a440938d057f42f0e11a7fc",
+      "filename": "rule/Custom_Taiwan.list",
+      "status": "added",
+      "additions": 9,
+      "deletions": 0,
+      "changes": 9,
+      "blob_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/2e215a14c5677ff5c76ce8faa2bdf1acb6b81396/rule%2FCustom_Taiwan.list",
+      "raw_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/raw/2e215a14c5677ff5c76ce8faa2bdf1acb6b81396/rule%2FCustom_Taiwan.list",
+      "contents_url": "https://api.github.com/repos/Aethersailor/Custom_OpenClash_Rules/contents/rule%2FCustom_Taiwan.list?ref=2e215a14c5677ff5c76ce8faa2bdf1acb6b81396",
+      "patch": "@@ -0,0 +1,9 @@\n+# NAME: Custom_Taiwan\n+# AUTHOR: Lotus\n+# REPO: https://github.com/hirinnLH/Custom_OpenClash_Rules\n+# 强制直连域名列表，来自个人收集\n+# 部分域名可能和中国大陆域名列表存在重叠\n+# 规则内容较少，不会影响性能，请放心使用\n+\n+# 叔叔公司\n+DOMAIN-SUFFIX,amiwecarelife.com\n\\ No newline at end of file"
+    }
+  ]
+}

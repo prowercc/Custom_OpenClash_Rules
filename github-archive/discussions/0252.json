@@ -1,0 +1,21 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4AgZv4",
+    "number": 252,
+    "title": "Fake-ip模式下是没有类似禁止内网哪些设备通过openclash的相关配置吗？",
+    "body": "redir-host模式在【黑白名单】里有对内网的ip或者mac进行禁止的配置，fake-ip模式下好像没有。\r\n有其他配置方法吗？",
+    "bodyHTML": "<p dir=\"auto\">redir-host模式在【黑白名单】里有对内网的ip或者mac进行禁止的配置，fake-ip模式下好像没有。<br>\n有其他配置方法吗？</p>",
+    "createdAt": "2025-06-25T14:38:21Z",
+    "updatedAt": "2025-06-25T14:38:22Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/252",
+    "author": {
+      "login": "Giresharu"
+    },
+    "category": {
+      "name": "Q&A",
+      "slug": "q-a"
+    }
+  },
+  "comments": []
+}

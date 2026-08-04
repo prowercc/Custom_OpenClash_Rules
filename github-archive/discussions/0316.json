@@ -1,0 +1,21 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4AihX3",
+    "number": 316,
+    "title": "按照wiki的思路，我搞了一个nikki的设置，大家可以参考一下，性能开销比OC更小",
+    "body": "https://github.com/levi882/Custom_OpenWrt-nikki_Rules\r\n\r\n使用的模板和规则集还是仓库里面的，加了一些自己转换的规则",
+    "bodyHTML": "<p dir=\"auto\"><a href=\"https://github.com/levi882/Custom_OpenWrt-nikki_Rules\">https://github.com/levi882/Custom_OpenWrt-nikki_Rules</a></p>\n<p dir=\"auto\">使用的模板和规则集还是仓库里面的，加了一些自己转换的规则</p>",
+    "createdAt": "2025-10-20T07:20:42Z",
+    "updatedAt": "2025-10-20T07:20:45Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/316",
+    "author": {
+      "login": "levi882"
+    },
+    "category": {
+      "name": "Show and tell",
+      "slug": "show-and-tell"
+    }
+  },
+  "comments": []
+}

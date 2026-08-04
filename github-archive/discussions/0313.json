@@ -1,0 +1,58 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4AiaRP",
+    "number": 313,
+    "title": "战网已确定被代理，但是暗黑4登录黑屏",
+    "body": "本人小白，添加了以下规则在自定义规则：\r\npayload:\r\n  - DOMAIN,blizzard.nefficient.co.kr\r\n  - DOMAIN,blzddist1-a.akamaihd.net\r\n  - DOMAIN,blzddistkr1-a.akamaihd.net\r\n  - DOMAIN,bnetproduct-a.akamaihd.net\r\n  - DOMAIN,cdn.blz-contentstack.com\r\n  - DOMAIN-SUFFIX,battle.net\r\n  - DOMAIN-SUFFIX,blizzard.com\r\n  - DOMAIN-SUFFIX,battlenet.com.cn\r\n  - DOMAIN-blizzard.gcdn.cloudn.co.kr\r\n确定战网已经被代理，一开始游戏也能登录游玩，但是玩一阵子退出再进，就会卡在黑屏无法进入。\r\n尝试过增强-tun-混合模式，尝试过清理dns缓存。\r\n<img width=\"1154\" height=\"509\" alt=\"截屏2025-10-13 15 20 40\" src=\"https://github.com/user-attachments/assets/3d144839-1851-4dc4-b171-27f8ddc91d46\" />\r\n",
+    "bodyHTML": "<p dir=\"auto\">本人小白，添加了以下规则在自定义规则：<br>\npayload:</p>\n<ul dir=\"auto\">\n<li>DOMAIN,blizzard.nefficient.co.kr</li>\n<li>DOMAIN,blzddist1-a.akamaihd.net</li>\n<li>DOMAIN,blzddistkr1-a.akamaihd.net</li>\n<li>DOMAIN,bnetproduct-a.akamaihd.net</li>\n<li>DOMAIN,cdn.blz-contentstack.com</li>\n<li>DOMAIN-SUFFIX,battle.net</li>\n<li>DOMAIN-SUFFIX,blizzard.com</li>\n<li>DOMAIN-SUFFIX,battlenet.com.cn</li>\n<li>DOMAIN-blizzard.gcdn.cloudn.co.kr<br>\n确定战网已经被代理，一开始游戏也能登录游玩，但是玩一阵子退出再进，就会卡在黑屏无法进入。<br>\n尝试过增强-tun-混合模式，尝试过清理dns缓存。</li>\n</ul>\n<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://private-user-images.githubusercontent.com/25974048/500388823-3d144839-1851-4dc4-b171-27f8ddc91d46.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMzEsIm5iZiI6MTc4NTg0NzgzMSwicGF0aCI6Ii8yNTk3NDA0OC81MDAzODg4MjMtM2QxNDQ4MzktMTg1MS00ZGM0LWIxNzEtMjdmOGRkYzkxZDQ2LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAzMVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWU4YzE1MGY3NWNmYWY2OTQ1YmI5MDI2NWMxZmYyYzIyNmZkZmY2MWExYjMxMmUyMzA5OTE0ZGIyY2MzNWI0MjAmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.rCUv4JlTf14vHmYnSgqJCNsjpTBKgLlghrD5_QTt9Ek\"><img width=\"1154\" height=\"509\" alt=\"截屏2025-10-13 15 20 40\" src=\"https://private-user-images.githubusercontent.com/25974048/500388823-3d144839-1851-4dc4-b171-27f8ddc91d46.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMzEsIm5iZiI6MTc4NTg0NzgzMSwicGF0aCI6Ii8yNTk3NDA0OC81MDAzODg4MjMtM2QxNDQ4MzktMTg1MS00ZGM0LWIxNzEtMjdmOGRkYzkxZDQ2LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAzMVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWU4YzE1MGY3NWNmYWY2OTQ1YmI5MDI2NWMxZmYyYzIyNmZkZmY2MWExYjMxMmUyMzA5OTE0ZGIyY2MzNWI0MjAmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.rCUv4JlTf14vHmYnSgqJCNsjpTBKgLlghrD5_QTt9Ek\" style=\"max-width: 100%; height: auto; max-height: 509px;; aspect-ratio: 1154 / 509; background-color: var(--bgColor-muted); border-radius: 6px\" class=\"js-gh-image-fallback\"></a>",
+    "createdAt": "2025-10-13T07:25:45Z",
+    "updatedAt": "2025-10-15T13:56:51Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/313",
+    "author": {
+      "login": "playbtceth"
+    },
+    "category": {
+      "name": "General",
+      "slug": "general"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4A38Rl",
+      "body": "补充，我找到一个暴雪的规则。\r\nhttps://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/Blizzard\r\n怎么添加到第三方规则集呢？\r\n我目前用的是土办法，直接复制内容拖到自定义规则，但是没有生效，还是黑屏。不知道是啥问题了。",
+      "bodyHTML": "<p dir=\"auto\">补充，我找到一个暴雪的规则。<br>\n<a href=\"https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/Blizzard\">https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/Blizzard</a><br>\n怎么添加到第三方规则集呢？<br>\n我目前用的是土办法，直接复制内容拖到自定义规则，但是没有生效，还是黑屏。不知道是啥问题了。</p>",
+      "createdAt": "2025-10-13T11:35:32Z",
+      "updatedAt": "2025-10-13T11:35:33Z",
+      "isAnswer": false,
+      "author": {
+        "login": "playbtceth"
+      },
+      "replies": []
+    },
+    {
+      "id": "DC_kwDOLAxyNs4A39Pg",
+      "body": "查了内核日志，暴雪的域名是正常的。\r\n<img width=\"1265\" height=\"316\" alt=\"截屏2025-10-14 03 15 04\" src=\"https://github.com/user-attachments/assets/970a033c-23e6-4423-b641-389ee19a0400\" />\r\n",
+      "bodyHTML": "<p dir=\"auto\">查了内核日志，暴雪的域名是正常的。<br>\n<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://private-user-images.githubusercontent.com/25974048/500640452-970a033c-23e6-4423-b641-389ee19a0400.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxNDQsIm5iZiI6MTc4NTg0Nzg0NCwicGF0aCI6Ii8yNTk3NDA0OC81MDA2NDA0NTItOTcwYTAzM2MtMjNlNi00NDIzLWI2NDEtMzg5ZWUxOWEwNDAwLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTA0NFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWY5YWJlMWEzZmY4YWQ5ZmFmYjUxY2I5ZDA2NmNhY2UyNTk2YzZjZGEyZGFiYmRlNDA0NmVhODY4N2QzMDkxMTYmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.154yBhfq3vMQ7qATFm8LKQKjT7iOpasHQVICq8mtxdY\"><img width=\"1265\" height=\"316\" alt=\"截屏2025-10-14 03 15 04\" src=\"https://private-user-images.githubusercontent.com/25974048/500640452-970a033c-23e6-4423-b641-389ee19a0400.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxNDQsIm5iZiI6MTc4NTg0Nzg0NCwicGF0aCI6Ii8yNTk3NDA0OC81MDA2NDA0NTItOTcwYTAzM2MtMjNlNi00NDIzLWI2NDEtMzg5ZWUxOWEwNDAwLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTA0NFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWY5YWJlMWEzZmY4YWQ5ZmFmYjUxY2I5ZDA2NmNhY2UyNTk2YzZjZGEyZGFiYmRlNDA0NmVhODY4N2QzMDkxMTYmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.154yBhfq3vMQ7qATFm8LKQKjT7iOpasHQVICq8mtxdY\" style=\"max-width: 100%; height: auto; max-height: 316px;; aspect-ratio: 1265 / 316; background-color: var(--bgColor-muted); border-radius: 6px\" class=\"js-gh-image-fallback\"></a></p>",
+      "createdAt": "2025-10-13T19:16:18Z",
+      "updatedAt": "2025-10-13T19:16:19Z",
+      "isAnswer": false,
+      "author": {
+        "login": "playbtceth"
+      },
+      "replies": []
+    },
+    {
+      "id": "DC_kwDOLAxyNs4A4B7c",
+      "body": "游戏需要udp代理并且代理支持udp转发，另外可以用工具自己采集一下暗黑4需要代理的ip地址",
+      "bodyHTML": "<p dir=\"auto\">游戏需要udp代理并且代理支持udp转发，另外可以用工具自己采集一下暗黑4需要代理的ip地址</p>",
+      "createdAt": "2025-10-15T13:56:51Z",
+      "updatedAt": "2025-10-15T13:56:52Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Aethersailor"
+      },
+      "replies": []
+    }
+  ]
+}

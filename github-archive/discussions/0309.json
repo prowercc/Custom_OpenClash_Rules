@@ -1,0 +1,45 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4AiMpQ",
+    "number": 309,
+    "title": "软路由NAT转发性能问题",
+    "body": "大多数软路由无法使用硬件nat，这是否会对日常使用带来影响？\n若有影响，使用所谓的旁路网关方案无法带来任何改善吗？\n在硬件路由器上刷入OpenWrt后还可以使用硬件nat吗？\n小白诚心发问望大佬解答",
+    "bodyHTML": "<p dir=\"auto\">大多数软路由无法使用硬件nat，这是否会对日常使用带来影响？<br>\n若有影响，使用所谓的旁路网关方案无法带来任何改善吗？<br>\n在硬件路由器上刷入OpenWrt后还可以使用硬件nat吗？<br>\n小白诚心发问望大佬解答</p>",
+    "createdAt": "2025-09-30T03:16:00Z",
+    "updatedAt": "2025-10-01T01:32:12Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/309",
+    "author": {
+      "login": "Winson-Huang"
+    },
+    "category": {
+      "name": "Q&A",
+      "slug": "q-a"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4A3iBZ",
+      "body": "1. 无\r\n2. 网关互指的设置方法不能\r\n3. 部分可以",
+      "bodyHTML": "<ol dir=\"auto\">\n<li>无</li>\n<li>网关互指的设置方法不能</li>\n<li>部分可以</li>\n</ol>",
+      "createdAt": "2025-09-30T22:00:16Z",
+      "updatedAt": "2025-09-30T22:00:16Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Aethersailor"
+      },
+      "replies": [
+        {
+          "id": "DC_kwDOLAxyNs4A3iOY",
+          "body": "谢谢\n",
+          "bodyHTML": "<p dir=\"auto\">谢谢</p>",
+          "createdAt": "2025-10-01T01:32:11Z",
+          "updatedAt": "2025-10-01T01:32:14Z",
+          "author": {
+            "login": "Winson-Huang"
+          }
+        }
+      ]
+    }
+  ]
+}

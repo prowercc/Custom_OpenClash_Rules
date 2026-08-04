@@ -1,0 +1,34 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4Ags5u",
+    "number": 261,
+    "title": "请问当前Smart方案有使用到AI模型吗？",
+    "body": "最好直接用现有的模型，这样就不需要自己再训练了。",
+    "bodyHTML": "<p dir=\"auto\">最好直接用现有的模型，这样就不需要自己再训练了。</p>",
+    "createdAt": "2025-07-13T06:02:08Z",
+    "updatedAt": "2025-07-13T07:10:16Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/261",
+    "author": {
+      "login": "sun1a2b3c"
+    },
+    "category": {
+      "name": "General",
+      "slug": "general"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4A0bBd",
+      "body": "查到啦，当前配置是开启AI模型且关闭数据收集的状态。\r\nuselightgbm: true\r\ncollectdata: false\r\n",
+      "bodyHTML": "<p dir=\"auto\">查到啦，当前配置是开启AI模型且关闭数据收集的状态。<br>\nuselightgbm: true<br>\ncollectdata: false</p>",
+      "createdAt": "2025-07-13T07:10:16Z",
+      "updatedAt": "2025-07-13T07:10:17Z",
+      "isAnswer": false,
+      "author": {
+        "login": "sun1a2b3c"
+      },
+      "replies": []
+    }
+  ]
+}

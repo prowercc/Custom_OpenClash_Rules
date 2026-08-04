@@ -1,0 +1,67 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4AgwV2",
+    "number": 262,
+    "title": "使用smart的配置文件出问题",
+    "body": "确认配置是custom_proxy_group=🇭🇰 香港智能`smart`，但是openclash启动后内核和面板面板显示的是urltest",
+    "bodyHTML": "<p dir=\"auto\">确认配置是custom_proxy_group=🇭🇰 香港智能<code class=\"notranslate\">smart</code>，但是openclash启动后内核和面板面板显示的是urltest</p>",
+    "createdAt": "2025-07-15T13:10:00Z",
+    "updatedAt": "2025-07-17T14:34:06Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/262",
+    "author": {
+      "login": "lixinzai"
+    },
+    "category": {
+      "name": "Q&A",
+      "slug": "q-a"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4A0gwZ",
+      "body": "请使用支持 Smart 节点组参数的订阅后端，比如本项目的订阅后端",
+      "bodyHTML": "<p dir=\"auto\">请使用支持 Smart 节点组参数的订阅后端，比如本项目的订阅后端</p>",
+      "createdAt": "2025-07-15T14:32:22Z",
+      "updatedAt": "2025-07-15T14:32:23Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Aethersailor"
+      },
+      "replies": [
+        {
+          "id": "DC_kwDOLAxyNs4A0hZG",
+          "body": "使用本项目后端后smart可用了，但是vless节点变成不能用了，查看节点信息是这样  - {name: 🇺🇸 美国, server: x.x.x.x, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid:x , servername: a, skip-cert-verify: true, udp: true}\r\n能用的节点信息应该是这样    - {name: 🇺🇸 美国, server: x.x.x.x, port: 443, type: vless, uuid: x, tls: true, skip-cert-verify: true, servername: a, client-fingerprint: chrome, network: ws, ws-opts: {path: /, headers: {Host: a}}, udp: true}",
+          "bodyHTML": "<p dir=\"auto\">使用本项目后端后smart可用了，但是vless节点变成不能用了，查看节点信息是这样  - {name: 🇺🇸 美国, server: x.x.x.x, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid:x , servername: a, skip-cert-verify: true, udp: true}<br>\n能用的节点信息应该是这样    - {name: 🇺🇸 美国, server: x.x.x.x, port: 443, type: vless, uuid: x, tls: true, skip-cert-verify: true, servername: a, client-fingerprint: chrome, network: ws, ws-opts: {path: /, headers: {Host: a}}, udp: true}</p>",
+          "createdAt": "2025-07-15T18:42:57Z",
+          "updatedAt": "2025-07-15T18:42:57Z",
+          "author": {
+            "login": "lixinzai"
+          }
+        },
+        {
+          "id": "DC_kwDOLAxyNs4A0i3P",
+          "body": "> 使用本项目后端后smart可用了，但是vless节点变成不能用了，查看节点信息是这样 - {name: 🇺🇸 美国, server: x.x.x.x, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid:x , servername: a, skip-cert-verify: true, udp: true} 能用的节点信息应该是这样 - {name: 🇺🇸 美国, server: x.x.x.x, port: 443, type: vless, uuid: x, tls: true, skip-cert-verify: true, servername: a, client-fingerprint: chrome, network: ws, ws-opts: {path: /, headers: {Host: a}}, udp: true}\r\n\r\n我回头测试一下，你之前用的是哪个后端",
+          "bodyHTML": "<blockquote>\n<p dir=\"auto\">使用本项目后端后smart可用了，但是vless节点变成不能用了，查看节点信息是这样 - {name: 🇺🇸 美国, server: x.x.x.x, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid:x , servername: a, skip-cert-verify: true, udp: true} 能用的节点信息应该是这样 - {name: 🇺🇸 美国, server: x.x.x.x, port: 443, type: vless, uuid: x, tls: true, skip-cert-verify: true, servername: a, client-fingerprint: chrome, network: ws, ws-opts: {path: /, headers: {Host: a}}, udp: true}</p>\n</blockquote>\n<p dir=\"auto\">我回头测试一下，你之前用的是哪个后端</p>",
+          "createdAt": "2025-07-16T08:22:45Z",
+          "updatedAt": "2025-07-16T08:22:45Z",
+          "author": {
+            "login": "Aethersailor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "DC_kwDOLAxyNs4A0i7N",
+      "body": "用的这个 https://github.com/asdlokj1qpi233/subconverter",
+      "bodyHTML": "<p dir=\"auto\">用的这个 <a href=\"https://github.com/asdlokj1qpi233/subconverter\">https://github.com/asdlokj1qpi233/subconverter</a></p>",
+      "createdAt": "2025-07-16T08:43:31Z",
+      "updatedAt": "2025-07-16T08:43:32Z",
+      "isAnswer": false,
+      "author": {
+        "login": "lixinzai"
+      },
+      "replies": []
+    }
+  ]
+}

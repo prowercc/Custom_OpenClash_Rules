@@ -1,0 +1,34 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4Aasp6",
+    "number": 16,
+    "title": "如何搭配Adguard Home使用？",
+    "body": "感谢repo作者细致的教程！我看到教程有通过开发者选项去广告的方法。但我仍想请教一下，有没有办法搭配Adguard Home使用？用它我可以对某些设备进行限制（例如儿童设备），也可以方便地增减屏蔽或放行的域名，还可以查看各设备的DNS请求记录。谢谢！",
+    "bodyHTML": "<p dir=\"auto\">感谢repo作者细致的教程！我看到教程有通过开发者选项去广告的方法。但我仍想请教一下，有没有办法搭配Adguard Home使用？用它我可以对某些设备进行限制（例如儿童设备），也可以方便地增减屏蔽或放行的域名，还可以查看各设备的DNS请求记录。谢谢！</p>",
+    "createdAt": "2024-07-31T12:37:17Z",
+    "updatedAt": "2024-08-01T14:33:28Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/16",
+    "author": {
+      "login": "bolisci"
+    },
+    "category": {
+      "name": "General",
+      "slug": "general"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4Am9ip",
+      "body": "因为 openclash 对 53 端口重定向的原因，本仓库的教程设置不适合在同一系统下搭配 adguardhome 使用\n你可以百度一下其他的设置方法，网上有很多 openclash 和 adguardhome 搭配方案",
+      "bodyHTML": "<p dir=\"auto\">因为 openclash 对 53 端口重定向的原因，本仓库的教程设置不适合在同一系统下搭配 adguardhome 使用<br>\n你可以百度一下其他的设置方法，网上有很多 openclash 和 adguardhome 搭配方案</p>",
+      "createdAt": "2024-08-01T14:33:28Z",
+      "updatedAt": "2024-08-01T14:33:28Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Aethersailor"
+      },
+      "replies": []
+    }
+  ]
+}

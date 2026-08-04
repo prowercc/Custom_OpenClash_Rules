@@ -1,0 +1,55 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4AhgYI",
+    "number": 283,
+    "title": "配置文件失败",
+    "body": "内核日志：\r\n2025-08-23 15:54:52 level=error msg=\"proxy 97: invalid REALITY short ID\"\r\n2025-08-23 15:54:52 level=info msg=\"Start initial configuration in progress\"\r\n2025-08-23 15:54:42 level=error msg=\"proxy 97: invalid REALITY short ID\"\r\n2025-08-23 15:54:42 level=info msg=\"Start initial configuration in progress\"\r\n\r\n发现转换的配置文件下的proxy中有\r\n`....short-id: d97842fb....`\r\n\r\n是否是因为没有引号导致的，查到相关问题：\r\n[节点配置中reality-opts的某些short-id值会导致openclash无法启动](https://github.com/vernesong/OpenClash/issues/4482)",
+    "bodyHTML": "<p dir=\"auto\">内核日志：<br>\n2025-08-23 15:54:52 level=error msg=\"proxy 97: invalid REALITY short ID\"<br>\n2025-08-23 15:54:52 level=info msg=\"Start initial configuration in progress\"<br>\n2025-08-23 15:54:42 level=error msg=\"proxy 97: invalid REALITY short ID\"<br>\n2025-08-23 15:54:42 level=info msg=\"Start initial configuration in progress\"</p>\n<p dir=\"auto\">发现转换的配置文件下的proxy中有<br>\n<code class=\"notranslate\">....short-id: d97842fb....</code></p>\n<p dir=\"auto\">是否是因为没有引号导致的，查到相关问题：<br>\n<a href=\"https://github.com/vernesong/OpenClash/issues/4482\" data-hovercard-type=\"issue\" data-hovercard-url=\"/vernesong/OpenClash/issues/4482/hovercard\">节点配置中reality-opts的某些short-id值会导致openclash无法启动</a></p>",
+    "createdAt": "2025-08-23T08:02:48Z",
+    "updatedAt": "2025-08-24T03:33:02Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/283",
+    "author": {
+      "login": "liuzhenghang"
+    },
+    "category": {
+      "name": "Q&A",
+      "slug": "q-a"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4A2J3O",
+      "body": "换支持reality的后端",
+      "bodyHTML": "<p dir=\"auto\">换支持reality的后端</p>",
+      "createdAt": "2025-08-23T10:21:11Z",
+      "updatedAt": "2025-08-23T10:21:12Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Aethersailor"
+      },
+      "replies": [
+        {
+          "id": "DC_kwDOLAxyNs4A2J45",
+          "body": "感谢回复\n目前正在使用本项目推荐的https://api.asailor.org/sub\n这个支持吗 ",
+          "bodyHTML": "<p dir=\"auto\">感谢回复<br>\n目前正在使用本项目推荐的<a href=\"https://api.asailor.org/sub\" rel=\"nofollow\">https://api.asailor.org/sub</a><br>\n这个支持吗</p>",
+          "createdAt": "2025-08-23T10:53:41Z",
+          "updatedAt": "2025-08-23T10:53:41Z",
+          "author": {
+            "login": "liuzhenghang"
+          }
+        },
+        {
+          "id": "DC_kwDOLAxyNs4A2KyX",
+          "body": "> 感谢回复 目前正在使用本项目推荐的https://api.asailor.org/sub 这个支持吗\r\n\r\n这个我没测试过，后端是使用 [asdlokj1qpi233/subconverter](https://github.com/asdlokj1qpi233/subconverter) 进行部署的，如有转换有问题，建议向该仓库进行反馈",
+          "bodyHTML": "<blockquote>\n<p dir=\"auto\">感谢回复 目前正在使用本项目推荐的<a href=\"https://api.asailor.org/sub\" rel=\"nofollow\">https://api.asailor.org/sub</a> 这个支持吗</p>\n</blockquote>\n<p dir=\"auto\">这个我没测试过，后端是使用 <a href=\"https://github.com/asdlokj1qpi233/subconverter\">asdlokj1qpi233/subconverter</a> 进行部署的，如有转换有问题，建议向该仓库进行反馈</p>",
+          "createdAt": "2025-08-24T03:33:02Z",
+          "updatedAt": "2025-08-24T03:33:03Z",
+          "author": {
+            "login": "Aethersailor"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4Ajyqq",
+    "number": 354,
+    "title": "Steam_CDN_Classical规则直连导致无法下载",
+    "body": "默认配置文件中存在该规则( RULE-SET,Steam_CDN_Classical,🎯 全球直连)，在steam中手动指定中国-郑州下载节点的情况下，所有下载项目（包括游戏、创意工坊内容）均失败报错，提示为“无互联网链接”。将该规则注释掉后下载正常，并且均绕过内核或内核中直连，未走代理流量。\r\n\r\n是不是这个rule-set该更新一下或者直接删掉\r\n<img width=\"1439\" height=\"381\" alt=\"image\" src=\"https://github.com/user-attachments/assets/421fc5d7-df7b-41d7-b620-0d6ad635d145\" />\r\n<img width=\"1534\" height=\"276\" alt=\"image\" src=\"https://github.com/user-attachments/assets/706b8a3f-8313-4a3c-af91-e086867b62cb\" />\r\n",
+    "bodyHTML": "<p dir=\"auto\">默认配置文件中存在该规则( RULE-SET,Steam_CDN_Classical,🎯 全球直连)，在steam中手动指定中国-郑州下载节点的情况下，所有下载项目（包括游戏、创意工坊内容）均失败报错，提示为“无互联网链接”。将该规则注释掉后下载正常，并且均绕过内核或内核中直连，未走代理流量。</p>\n<p dir=\"auto\">是不是这个rule-set该更新一下或者直接删掉<br>\n<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://private-user-images.githubusercontent.com/72027402/540077003-421fc5d7-df7b-41d7-b620-0d6ad635d145.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMzEsIm5iZiI6MTc4NTg0NzgzMSwicGF0aCI6Ii83MjAyNzQwMi81NDAwNzcwMDMtNDIxZmM1ZDctZGY3Yi00MWQ3LWI2MjAtMGQ2YWQ2MzVkMTQ1LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAzMVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTFjYmVhYTBhZDNiNDNiYmEyODE0Y2E0ZjBkOWJkYTljOGNhMjVlNzIwOGU5OTg2NmFkNzhkNGQyYjBhNTQwYzQmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.megudGZyoEfz6lBrV_AjCVD15bFsdcd6B9JIzPZS4so\"><img width=\"1439\" height=\"381\" alt=\"image\" src=\"https://private-user-images.githubusercontent.com/72027402/540077003-421fc5d7-df7b-41d7-b620-0d6ad635d145.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMzEsIm5iZiI6MTc4NTg0NzgzMSwicGF0aCI6Ii83MjAyNzQwMi81NDAwNzcwMDMtNDIxZmM1ZDctZGY3Yi00MWQ3LWI2MjAtMGQ2YWQ2MzVkMTQ1LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAzMVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTFjYmVhYTBhZDNiNDNiYmEyODE0Y2E0ZjBkOWJkYTljOGNhMjVlNzIwOGU5OTg2NmFkNzhkNGQyYjBhNTQwYzQmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.megudGZyoEfz6lBrV_AjCVD15bFsdcd6B9JIzPZS4so\" style=\"max-width: 100%; height: auto; max-height: 381px;; aspect-ratio: 1439 / 381; background-color: var(--bgColor-muted); border-radius: 6px\" class=\"js-gh-image-fallback\"></a><br>\n<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://private-user-images.githubusercontent.com/72027402/540077040-706b8a3f-8313-4a3c-af91-e086867b62cb.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMzEsIm5iZiI6MTc4NTg0NzgzMSwicGF0aCI6Ii83MjAyNzQwMi81NDAwNzcwNDAtNzA2YjhhM2YtODMxMy00YTNjLWFmOTEtZTA4Njg2N2I2MmNiLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAzMVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWNhYzMwYWM3ZDM4MDYwYzQ4ODAwYTBkZDI1N2U4MDE2N2Q4MTNiNTU1ODIzMjE5OTk4M2I1NjRmZDgzODNkM2QmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.ZGwSmX4uAseYNmgbjETTz7ZUoQuFCRfBPn2GaUUhd90\"><img width=\"1534\" height=\"276\" alt=\"image\" src=\"https://private-user-images.githubusercontent.com/72027402/540077040-706b8a3f-8313-4a3c-af91-e086867b62cb.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODU4NDgxMzEsIm5iZiI6MTc4NTg0NzgzMSwicGF0aCI6Ii83MjAyNzQwMi81NDAwNzcwNDAtNzA2YjhhM2YtODMxMy00YTNjLWFmOTEtZTA4Njg2N2I2MmNiLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA4MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwODA0VDEyNTAzMVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWNhYzMwYWM3ZDM4MDYwYzQ4ODAwYTBkZDI1N2U4MDE2N2Q4MTNiNTU1ODIzMjE5OTk4M2I1NjRmZDgzODNkM2QmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.ZGwSmX4uAseYNmgbjETTz7ZUoQuFCRfBPn2GaUUhd90\" style=\"max-width: 100%; height: auto; max-height: 276px;; aspect-ratio: 1534 / 276; background-color: var(--bgColor-muted); border-radius: 6px\" class=\"js-gh-image-fallback\"></a></p>",
+    "createdAt": "2026-01-24T08:50:06Z",
+    "updatedAt": "2026-01-29T12:04:56Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/354",
+    "author": {
+      "login": "ranzaiyi"
+    },
+    "category": {
+      "name": "General",
+      "slug": "general"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4A7ecV",
+      "body": "未能复现",
+      "bodyHTML": "<p dir=\"auto\">未能复现</p>",
+      "createdAt": "2026-01-24T13:58:52Z",
+      "updatedAt": "2026-01-24T13:58:52Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Aethersailor"
+      },
+      "replies": []
+    },
+    {
+      "id": "DC_kwDOLAxyNs4A7p42",
+      "body": "我也遇到了，是按照本项目wiki的IPv6设置和DNS设置（使用第三方DoT）。发现在OC设置中取消IPv6流量代理和DNS解析就能成功下载了，可能IPv6解析有问题？",
+      "bodyHTML": "<p dir=\"auto\">我也遇到了，是按照本项目wiki的IPv6设置和DNS设置（使用第三方DoT）。发现在OC设置中取消IPv6流量代理和DNS解析就能成功下载了，可能IPv6解析有问题？</p>",
+      "createdAt": "2026-01-29T09:20:58Z",
+      "updatedAt": "2026-01-29T09:20:58Z",
+      "isAnswer": false,
+      "author": {
+        "login": "httSlayQueen"
+      },
+      "replies": []
+    },
+    {
+      "id": "DC_kwDOLAxyNs4A7qRB",
+      "body": "经多方测试复现了问题\r\nSteam_CDN_Classical 是直连规则，默认使用 nameserver 解析，国内 DNS 对某些地区用户的 Steam 域名解析存在问题\r\n",
+      "bodyHTML": "<p dir=\"auto\">经多方测试复现了问题<br>\nSteam_CDN_Classical 是直连规则，默认使用 nameserver 解析，国内 DNS 对某些地区用户的 Steam 域名解析存在问题</p>",
+      "createdAt": "2026-01-29T12:04:56Z",
+      "updatedAt": "2026-01-29T12:04:56Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Aethersailor"
+      },
+      "replies": []
+    }
+  ]
+}

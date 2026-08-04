@@ -1,0 +1,21 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4AiDPn",
+    "number": 305,
+    "title": "新版本找不到绕过指定区域 IPv4 黑名单了",
+    "body": "新版本找不到绕过指定区域 IPv4 黑名单了，请教下大佬应该怎么设置",
+    "bodyHTML": "<p dir=\"auto\">新版本找不到绕过指定区域 IPv4 黑名单了，请教下大佬应该怎么设置</p>",
+    "createdAt": "2025-09-21T15:46:08Z",
+    "updatedAt": "2025-09-21T15:46:09Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/305",
+    "author": {
+      "login": "zhangdp"
+    },
+    "category": {
+      "name": "Q&A",
+      "slug": "q-a"
+    }
+  },
+  "comments": []
+}

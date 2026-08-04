@@ -1,0 +1,45 @@
+{
+  "discussion": {
+    "id": "D_kwDOLAxyNs4Aiy5b",
+    "number": 320,
+    "title": "请问大佬是否有尝试过 mwan3 和 OpenClash 一起使用，是否有推荐方案？",
+    "body": "Hi 大佬，感谢您的教程。目前我这边是两条电信的宽带一起拨号，然后用的是 openwrt 的 mwan3 去管理多 wan，按照教程配置完后无法上网，但是把 dns 转发那里从 dnsmasq 转发改为防火墙转发似乎就可以，但是不太理解原因。\r\n\r\n请问大佬是否有尝试过 mwan3 多wan口拨号和 OpenClash 一起使用，是否有推荐的最佳实践？",
+    "bodyHTML": "<p dir=\"auto\">Hi 大佬，感谢您的教程。目前我这边是两条电信的宽带一起拨号，然后用的是 openwrt 的 mwan3 去管理多 wan，按照教程配置完后无法上网，但是把 dns 转发那里从 dnsmasq 转发改为防火墙转发似乎就可以，但是不太理解原因。</p>\n<p dir=\"auto\">请问大佬是否有尝试过 mwan3 多wan口拨号和 OpenClash 一起使用，是否有推荐的最佳实践？</p>",
+    "createdAt": "2025-11-09T09:12:49Z",
+    "updatedAt": "2025-11-09T14:17:22Z",
+    "closedAt": null,
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions/320",
+    "author": {
+      "login": "zzsqwq"
+    },
+    "category": {
+      "name": "General",
+      "slug": "general"
+    }
+  },
+  "comments": [
+    {
+      "id": "DC_kwDOLAxyNs4A45fQ",
+      "body": "没有，我没这个需求，你可以折腾一下，分享一下经验",
+      "bodyHTML": "<p dir=\"auto\">没有，我没这个需求，你可以折腾一下，分享一下经验</p>",
+      "createdAt": "2025-11-09T13:53:47Z",
+      "updatedAt": "2025-11-09T13:53:47Z",
+      "isAnswer": false,
+      "author": {
+        "login": "Aethersailor"
+      },
+      "replies": [
+        {
+          "id": "DC_kwDOLAxyNs4A45hO",
+          "body": "好的谢谢大佬，我折腾下",
+          "bodyHTML": "<p dir=\"auto\">好的谢谢大佬，我折腾下</p>",
+          "createdAt": "2025-11-09T14:17:22Z",
+          "updatedAt": "2025-11-09T14:17:24Z",
+          "author": {
+            "login": "zzsqwq"
+          }
+        }
+      ]
+    }
+  ]
+}
